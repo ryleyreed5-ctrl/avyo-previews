@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>
+<title>Harbor &amp; Pine Hotel</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a full-bleed live 3D model of the property is the hero; the page below reads like a hotel brochure that the model drives. */
+:root {
+  --bg: #f3f5f2;
+  --surface: #ffffff;
+  --fg: #16231f;
+  --muted: #56655f;
+  --line: #d7ddd8;
+  --accent: #a8762b;      /* brass */
+  --accent-fg: #ffffff;
+  --deep: #12302b;        /* lake pine green */
+  --sample: #b8452c;
+  --f-display: "Italiana", "Didot", Georgia, serif;
+  --f-body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "DM Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e1715; --surface: #15211e; --fg: #e8eeea; --muted: #9aaaa3; --line: #26352f;
+    --accent: #d4a45a; --accent-fg: #16120a; --deep: #0a1f1b; --sample: #e0785e; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e1715; --surface: #15211e; --fg: #e8eeea; --muted: #9aaaa3; --line: #26352f;
+  --accent: #d4a45a; --accent-fg: #16120a; --deep: #0a1f1b; --sample: #e0785e; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font-family: var(--f-body); font-size: 16px; line-height: 1.55; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--f-display); font-weight: 400; text-wrap: balance; margin: 0; letter-spacing: 0.01em; }
+.eyebrow { font-family: var(--f-mono); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+
+.samplebar { background: var(--sample); color: #fff; font-size: 13px; text-align: center; padding-block: 6px; }
+.samplebar .wrap { display: block; }
+
+header.top { border-bottom: 1px solid var(--line); background: var(--surface); }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 14px; flex-wrap: wrap; }
+.brand { font-family: var(--f-display); font-size: 26px; }
+.brand small { display: block; font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); margin-top: -2px; }
+.btn { appearance: none; border: 1px solid var(--accent); background: var(--accent); color: var(--accent-fg); font: 500 15px var(--f-body); padding: 10px 18px; border-radius: 999px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+.btn.ghost { background: transparent; color: var(--fg); border-color: var(--line); }
+.btn:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Hero viewer */
+.viewer { position: relative; height: clamp(460px, 68vh, 680px); background: #9fc3d6; overflow: hidden; touch-action: none; }
+.viewer canvas { display: block; width: 100%; height: 100%; cursor: grab; }
+.viewer canvas:active { cursor: grabbing; }
+.overlay-title { position: absolute; left: max(16px, env(safe-area-inset-left, 0px)); top: 20px; color: #fff; text-shadow: 0 2px 18px rgba(0,0,0,.35); pointer-events: none; max-width: 520px; }
+.overlay-title h1 { font-size: clamp(34px, 6vw, 60px); line-height: 1.02; }
+.overlay-title p { margin: 8px 0 0; font-size: 15px; opacity: .95; }
+.hot { position: absolute; left: 0; top: 0; transform: translate(-50%, -50%); background: rgba(18,48,43,.86); color: #fff; border: 1px solid rgba(255,255,255,.4); border-radius: 999px; font: 500 13px var(--f-body); padding: 6px 12px 6px 8px; display: flex; align-items: center; gap: 6px; cursor: pointer; white-space: nowrap; backdrop-filter: blur(4px); }
+.hot::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #e7b765; box-shadow: 0 0 0 4px rgba(231,183,101,.35); }
+.hot.active { background: #a8762b; }
+.controls { position: absolute; right: max(16px, env(safe-area-inset-right, 0px)); bottom: 16px; display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+.controls button { appearance: none; border: 1px solid rgba(255,255,255,.5); background: rgba(10,24,22,.72); color: #fff; font: 500 13px var(--f-body); padding: 8px 14px; border-radius: 999px; cursor: pointer; backdrop-filter: blur(4px); }
+.controls button[aria-pressed="true"] { background: #a8762b; border-color: #a8762b; }
+.hint { position: absolute; left: max(16px, env(safe-area-inset-left, 0px)); bottom: 18px; color: #fff; font: 12px var(--f-mono); letter-spacing: .06em; opacity: .85; pointer-events: none; text-shadow: 0 1px 6px rgba(0,0,0,.5); }
+.panel { position: absolute; right: max(16px, env(safe-area-inset-right, 0px)); top: 20px; width: min(300px, calc(100% - 32px)); background: var(--surface); color: var(--fg); border-radius: 14px; padding: 16px 18px; box-shadow: 0 12px 40px rgba(0,0,0,.22); }
+.panel h3 { font-size: 26px; margin-top: 4px; }
+.panel p { margin: 6px 0 12px; color: var(--muted); font-size: 14px; }
+.panel .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; border-top: 1px solid var(--line); padding-top: 10px; }
+.panel .price { font-family: var(--f-mono); font-variant-numeric: tabular-nums; font-size: 15px; }
+.panel .close { position: absolute; right: 10px; top: 8px; background: none; border: 0; color: var(--muted); font-size: 20px; cursor: pointer; line-height: 1; padding: 4px; }
+.fallback { position: absolute; inset: 0; display: grid; place-items: center; color: #fff; text-align: center; padding: 24px; background: linear-gradient(#5d8fa8, #1d3b36); }
+@media (max-width: 640px) {
+  .panel { top: auto; bottom: 64px; }
+  .overlay-title p { display: none; }
+  .hint { display: none; }
+}
+
+section { padding-block: 64px; }
+.intro { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: end; }
+.intro h2 { font-size: clamp(32px, 4.5vw, 48px); line-height: 1.08; margin-top: 8px; }
+.intro p { color: var(--muted); max-width: 60ch; margin: 0; }
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-top: 40px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.facts div { padding-block: 18px; padding-right: 16px; }
+.facts div + div { border-left: 1px solid var(--line); padding-left: 18px; }
+.facts b { display: block; font-family: var(--f-display); font-size: 34px; font-weight: 400; }
+.facts span { color: var(--muted); font-size: 13px; }
+
+.rooms { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 28px; }
+.room { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+.room .art { aspect-ratio: 16 / 10; max-width: 100%; }
+.room .body { padding: 18px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.room h3 { font-size: 26px; }
+.room p { margin: 0; color: var(--muted); font-size: 14px; flex: 1; }
+.room .meta { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; gap: 8px; flex-wrap: wrap; }
+.room .price { font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
+.linkbtn { background: none; border: 0; color: var(--accent); font: 500 14px var(--f-body); cursor: pointer; padding: 0; }
+
+.amen { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; margin-top: 28px; }
+.amen h3 { font-size: 22px; margin-bottom: 4px; }
+.amen p { margin: 0; color: var(--muted); font-size: 14px; }
+
+.book { background: var(--deep); color: #eef3f0; }
+.book .wrap { display: grid; grid-template-columns: 1fr 1.1fr; gap: 40px; align-items: center; }
+.book h2 { font-size: clamp(30px, 4vw, 44px); }
+.book p { color: #b9c9c2; }
+.book form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.book label { display: grid; gap: 4px; font: 12px var(--f-mono); letter-spacing: .1em; text-transform: uppercase; color: #b9c9c2; }
+.book input, .book select { font: 15px var(--f-body); padding: 10px 12px; border-radius: 10px; border: 1px solid #3a5650; background: #0f2622; color: #fff; color-scheme: dark; width: 100%; }
+.book .full { grid-column: 1 / -1; }
+.book .note { font-size: 13px; color: #e7b765; min-height: 1.4em; margin: 0; }
+
+footer { padding-block: 28px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); }
+footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+@media (max-width: 860px) {
+  .intro, .book .wrap { grid-template-columns: 1fr; gap: 24px; }
+  .rooms { grid-template-columns: 1fr; }
+  .amen { grid-template-columns: 1fr 1fr; }
+  .facts { grid-template-columns: 1fr 1fr; }
+  .facts div:nth-child(3) { border-left: 0; padding-left: 0; }
+  .facts div:nth-child(n+3) { border-top: 1px solid var(--line); }
+}
+@media (max-width: 480px) {
+  .amen { grid-template-columns: 1fr; }
+  .book form { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<div class="samplebar"><div class="wrap">Sample demo by Avyo. Harbor &amp; Pine is a made-up hotel used to show what a 3D property site can do.</div></div>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">Harbor &amp; Pine<small>Lakeside Hotel</small></div>
+    <a class="btn" href="#book">Check availability</a>
+  </div>
+</header>
+
+<div class="viewer" id="viewer">
+  <div class="overlay-title">
+    <div class="eyebrow" style="color:#fff;opacity:.9">Explore the property in 3D</div>
+    <h1>Walk the building before you book</h1>
+    <p>Drag to spin, pinch or scroll to zoom, and tap any floor to see what's on it.</p>
+  </div>
+  <div id="hots"></div>
+  <div class="panel" id="panel" hidden>
+    <button class="close" id="panelClose" aria-label="Close floor details">×</button>
+    <div class="eyebrow" id="pFloor">Floor</div>
+    <h3 id="pName">Name</h3>
+    <p id="pDesc">Description</p>
+    <div class="row"><span class="eyebrow" id="pLabel">From</span><span class="price" id="pPrice"></span></div>
+  </div>
+  <div class="hint" id="hint">Drag · Zoom · Tap a floor</div>
+  <div class="controls">
+    <button id="tour" type="button">Start tour</button>
+    <button id="night" type="button" aria-pressed="false">Night view</button>
+    <button id="reset" type="button">Reset view</button>
+  </div>
+</div>
+
+<main>
+  <section>
+    <div class="wrap">
+      <div class="intro">
+        <div>
+          <div class="eyebrow">On the north shore</div>
+          <h2>Seven floors of lake air, pine shade and a rooftop at sunset</h2>
+        </div>
+        <p>Every room faces the water or the garden. The lobby café opens at 6 AM, the pool deck runs along the shoreline, and the rooftop lounge is the best seat in town for sunset. Spin the model above to find the room you want.</p>
+      </div>
+      <div class="facts">
+        <div><b>84</b><span>rooms and suites</span></div>
+        <div><b>7</b><span>floors, lobby to rooftop</span></div>
+        <div><b>60 ft</b><span>heated shoreline pool</span></div>
+        <div><b>2 min</b><span>walk to the marina</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="eyebrow">Rooms</div>
+      <div class="rooms" id="rooms"></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="eyebrow">Amenities</div>
+      <div class="amen">
+        <div><h3>Rooftop lounge</h3><p>Small plates and drinks on floor 7, open 4 PM to midnight.</p></div>
+        <div><h3>Shoreline pool</h3><p>Heated year-round, with cabanas you can reserve at the front desk.</p></div>
+        <div><h3>Lobby café</h3><p>Espresso, pastries and grab-and-go breakfast from 6 AM.</p></div>
+        <div><h3>Free parking</h3><p>Covered parking behind the building, with EV chargers.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="book" id="book">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow" style="color:#b9c9c2">Reserve</div>
+        <h2>Pick your dates</h2>
+        <p>Choose a room type and we'll hold it for you. You can also call the front desk any time.</p>
+      </div>
+      <form id="bookForm" novalidate>
+        <label>Check in<input id="cin" type="date" required></label>
+        <label>Check out<input id="cout" type="date" required></label>
+        <label>Guests<select id="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+        <label>Room<select id="roomSel"></select></label>
+        <div class="full"><button class="btn" type="submit">Check availability</button></div>
+        <p class="note full" id="bookNote" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Harbor &amp; Pine is a fictional hotel. Sample site built by Avyo.</span>
+    <span>avyo.net</span>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+(function () {
+  const FLOORS = [
+    { n: 'Ground floor', name: 'Lobby & Café', desc: 'Check-in, the lobby café and a fireplace lounge that opens onto the pool deck.', label: 'Open', price: '24 hours' },
+    { n: 'Floor 2', name: 'Garden Queen', desc: 'Two queen beds, garden views and a walk-in shower. Good for families.', label: 'From', price: '$189 / night' },
+    { n: 'Floor 3', name: 'Garden King', desc: 'One king bed, a work desk and a window seat over the pine garden.', label: 'From', price: '$209 / night' },
+    { n: 'Floor 4', name: 'Lake View King', desc: 'Floor-to-ceiling glass facing the water and a private balcony.', label: 'From', price: '$249 / night' },
+    { n: 'Floor 5', name: 'Lake View Double', desc: 'Two queens with full lake views and a balcony for morning coffee.', label: 'From', price: '$259 / night' },
+    { n: 'Floor 6', name: 'Shoreline Suites', desc: 'A separate living room, soaking tub and corner windows on two sides.', label: 'From', price: '$389 / night' },
+    { n: 'Floor 7', name: 'Rooftop Lounge', desc: 'Drinks and small plates with a 270° view of the lake. Open 4 PM to midnight.', label: 'Hours', price: '4 PM – 12 AM' }
+  ];
+  const ROOMS = [
+    { name: 'Garden King', floor: 2, price: '$209', desc: 'One king bed, a work desk and a window seat over the pine garden.', hue: ['#6f8f5e', '#d8c7a1'] },
+    { name: 'Lake View King', floor: 3, price: '$249', desc: 'Floor-to-ceiling glass facing the water and a private balcony.', hue: ['#3f7896', '#e6d6b4'] },
+    { name: 'Shoreline Suite', floor: 5, price: '$389', desc: 'A separate living room, soaking tub and corner windows on two sides.', hue: ['#24453f', '#c99a52'] }
+  ];
+
+  // Room cards with simple drawn "photos"
+  const roomsEl = document.getElementById('rooms');
+  const roomSel = document.getElementById('roomSel');
+  ROOMS.forEach((r) => {
+    const card = document.createElement('article');
+    card.className = 'room';
+    card.innerHTML =
+      '<svg class="art" viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' +
+      '<rect width="160" height="100" fill="' + r.hue[1] + '"/>' +
+      '<rect x="18" y="12" width="70" height="52" fill="' + r.hue[0] + '"/>' +
+      '<rect x="18" y="12" width="70" height="52" fill="none" stroke="#fff" stroke-width="3"/>' +
+      '<line x1="53" y1="12" x2="53" y2="64" stroke="#fff" stroke-width="2"/>' +
+      '<rect x="70" y="58" width="74" height="26" rx="3" fill="#f7f3ea"/>' +
+      '<rect x="70" y="50" width="74" height="10" rx="3" fill="#ffffff"/>' +
+      '<rect x="76" y="44" width="20" height="10" rx="3" fill="#ece5d6"/><rect x="118" y="44" width="20" height="10" rx="3" fill="#ece5d6"/>' +
+      '<rect x="0" y="84" width="160" height="16" fill="rgba(0,0,0,.12)"/>' +
+      '</svg>' +
+      '<div class="body"><div class="eyebrow">Floor ' + (r.floor + 1) + '</div><h3>' + r.name + '</h3><p>' + r.desc + '</p>' +
+      '<div class="meta"><span class="price">' + r.price + ' / night</span><button class="linkbtn" type="button">Show in 3D ↑</button></div></div>';
+    card.querySelector('button').addEventListener('click', () => {
+      document.getElementById('viewer').scrollIntoView({ behavior: 'smooth' });
+      if (window.__selectFloor) window.__selectFloor(r.floor, true);
+    });
+    roomsEl.appendChild(card);
+    const o = document.createElement('option'); o.textContent = r.name; roomSel.appendChild(o);
+  });
+
+  document.getElementById('bookForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    document.getElementById('bookNote').textContent = 'This is a sample site, so no booking was made. On a real site this would check live availability.';
+  });
+
+  const viewer = document.getElementById('viewer');
+  if (!window.THREE || !THREE.OrbitControls) {
+    const f = document.createElement('div'); f.className = 'fallback';
+    f.textContent = 'The 3D model could not load here. On a live site it would appear in this space.';
+    viewer.appendChild(f); return;
+  }
+
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let renderer;
+  try { renderer = new THREE.WebGLRenderer({ antialias: true }); } catch (err) {
+    const f = document.createElement('div'); f.className = 'fallback';
+    f.textContent = 'This device could not start 3D. On a live site, a photo tour would show here instead.';
+    viewer.appendChild(f); return;
+  }
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.outputEncoding = THREE.sRGBEncoding;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  viewer.insertBefore(renderer.domElement, viewer.firstChild);
+
+  const scene = new THREE.Scene();
+  const DAY_SKY = new THREE.Color('#a9cde0'), NIGHT_SKY = new THREE.Color('#0c1626');
+  scene.background = DAY_SKY.clone();
+  scene.fog = new THREE.Fog(DAY_SKY.clone(), 70, 160);
+
+  const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 500);
+  const HOME = { pos: new THREE.Vector3(30, 17, 34), target: new THREE.Vector3(0, 5.5, 0) };
+  camera.position.copy(HOME.pos);
+
+  const controls = new THREE.OrbitControls(camera, renderer.domElement);
+  controls.target.copy(HOME.target);
+  controls.enableDamping = true;
+  controls.dampingFactor = 0.08;
+  controls.minDistance = 12;
+  controls.maxDistance = 80;
+  controls.maxPolarAngle = Math.PI * 0.48;
+  controls.autoRotate = !reduce;
+  controls.autoRotateSpeed = 0.6;
+  controls.enablePan = false;
+
+  const hemi = new THREE.HemisphereLight('#dff1ff', '#55704a', 0.6);
+  scene.add(hemi);
+  const sun = new THREE.DirectionalLight('#fff3dc', 0.95);
+  sun.position.set(30, 40, 18);
+  sun.castShadow = true;
+  sun.shadow.mapSize.set(2048, 2048);
+  Object.assign(sun.shadow.camera, { left: -40, right: 40, top: 40, bottom: -40, near: 1, far: 120 });
+  scene.add(sun);
+
+  // Ground, lake, deck
+  const ground = new THREE.Mesh(new THREE.PlaneGeometry(240, 240), new THREE.MeshStandardMaterial({ color: '#7fa36a', roughness: 1 }));
+  ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+  const lake = new THREE.Mesh(new THREE.PlaneGeometry(240, 90), new THREE.MeshStandardMaterial({ color: '#3d7fa3', roughness: 0.25, metalness: 0.2 }));
+  lake.rotation.x = -Math.PI / 2; lake.position.set(0, 0.02, 66); scene.add(lake);
+  const shore = new THREE.Mesh(new THREE.PlaneGeometry(240, 4), new THREE.MeshStandardMaterial({ color: '#d9c9a3', roughness: 1 }));
+  shore.rotation.x = -Math.PI / 2; shore.position.set(0, 0.03, 20); scene.add(shore);
+  const deck = new THREE.Mesh(new THREE.BoxGeometry(30, 0.3, 12), new THREE.MeshStandardMaterial({ color: '#cbb58e', roughness: 0.9 }));
+  deck.position.set(0, 0.15, 11); deck.receiveShadow = true; scene.add(deck);
+  const pool = new THREE.Mesh(new THREE.BoxGeometry(18, 0.12, 5), new THREE.MeshStandardMaterial({ color: '#4fc3d9', roughness: 0.1, metalness: 0.1, emissive: '#1b8fb0', emissiveIntensity: 0.15 }));
+  pool.position.set(-2, 0.34, 11.5); scene.add(pool);
+  const poolMat = pool.material;
+
+  // Lounge chairs & umbrellas
+  function umbrella(x, z, parent, y) {
+    const g = new THREE.Group();
+    const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 2.2, 6), new THREE.MeshStandardMaterial({ color: '#eee' }));
+    pole.position.y = 1.1; g.add(pole);
+    const top = new THREE.Mesh(new THREE.ConeGeometry(1.3, 0.6, 8), new THREE.MeshStandardMaterial({ color: '#f1e6cf', roughness: 0.8 }));
+    top.position.y = 2.2; top.castShadow = true; g.add(top);
+    g.position.set(x, y || 0.3, z); (parent || scene).add(g);
+  }
+  [-9, -4, 1, 6].forEach((x) => umbrella(x, 15.2));
+  umbrella(10.5, 9); umbrella(10.5, 13);
+
+  // Trees
+  const trunkMat = new THREE.MeshStandardMaterial({ color: '#6b4e33' });
+  const pineMat = new THREE.MeshStandardMaterial({ color: '#2f5a3a', roughness: 0.9 });
+  function pine(x, z, s) {
+    const g = new THREE.Group();
+    const t = new THREE.Mesh(new THREE.CylinderGeometry(0.2 * s, 0.25 * s, 1.6 * s, 6), trunkMat); t.position.y = 0.8 * s; t.castShadow = true; g.add(t);
+    for (let i = 0; i < 3; i++) {
+      const c = new THREE.Mesh(new THREE.ConeGeometry((1.6 - i * 0.35) * s, 2.2 * s, 8), pineMat);
+      c.position.y = (2 + i * 1.2) * s; c.castShadow = true; g.add(c);
+    }
+    g.position.set(x, 0, z); scene.add(g);
+  }
+  [[-20, -6, 1.3], [-23, 2, 1.1], [-18, 6, 0.9], [20, -8, 1.2], [23, 0, 1.4], [19, 5, 1], [-6, -14, 1.2], [5, -15, 1.4], [14, -13, 1], [-14, -13, 1.1], [-28, -12, 1.5], [28, -14, 1.3]].forEach((p) => pine(p[0], p[2] ? p[1] : p[1], p[2]));
+
+  // Facade textures (day & night) drawn on canvas
+  function facade(cols, opts) {
+    const c = document.createElement('canvas'); c.width = 1024; c.height = 128;
+    const x = c.getContext('2d');
+    x.fillStyle = opts.night ? '#000' : '#e9e2d3'; x.fillRect(0, 0, 1024, 128);
+    const w = 1024 / cols;
+    for (let i = 0; i < cols; i++) {
+      const lit = opts.night ? Math.random() < 0.62 : false;
+      if (opts.glass) {
+        x.fillStyle = opts.night ? '#ffd28a' : '#7aa2b2';
+        x.fillRect(i * w + 4, 10, w - 8, 118);
+      } else {
+        x.fillStyle = opts.night ? (lit ? (Math.random() < 0.3 ? '#ffe7b8' : '#ffc673') : '#000') : '#5f8294';
+        x.fillRect(i * w + w * 0.18, 26, w * 0.64, 78);
+        if (!opts.night) { x.fillStyle = 'rgba(255,255,255,.25)'; x.fillRect(i * w + w * 0.18, 26, w * 0.2, 78); }
+        if (!opts.night) { x.fillStyle = '#8a6a3f'; x.fillRect(i * w + w * 0.1, 104, w * 0.8, 6); }
+      }
+    }
+    const t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; t.anisotropy = 4; return t;
+  }
+
+  const W = 18, D = 9, H = 1.7;
+  const floorMeshes = [];
+  const slabMat = new THREE.MeshStandardMaterial({ color: '#cfc5b2', roughness: 0.8 });
+  for (let i = 0; i < 6; i++) {
+    const glass = i === 0;
+    const longDay = facade(glass ? 9 : 12, { glass }), longNight = facade(glass ? 9 : 12, { glass, night: true });
+    const shortDay = facade(glass ? 5 : 6, { glass }), shortNight = facade(glass ? 5 : 6, { glass, night: true });
+    const mk = (day, night) => new THREE.MeshStandardMaterial({ map: day, emissiveMap: night, emissive: new THREE.Color('#ffffff'), emissiveIntensity: 0, roughness: glass ? 0.3 : 0.75, metalness: glass ? 0.2 : 0 });
+    const cap = new THREE.MeshStandardMaterial({ color: '#d8cfbd' });
+    const mats = [mk(shortDay, shortNight), mk(shortDay, shortNight), cap, cap, mk(longDay, longNight), mk(longDay, longNight)];
+    const m = new THREE.Mesh(new THREE.BoxGeometry(W, H, D), mats);
+    m.position.y = H / 2 + i * H + (i > 0 ? 0.6 : 0);
+    if (i === 0) { m.scale.y = (H + 0.6) / H; m.position.y = (H + 0.6) / 2; }
+    m.castShadow = true; m.receiveShadow = true;
+    m.userData.floor = i;
+    scene.add(m); floorMeshes.push(m);
+    const slab = new THREE.Mesh(new THREE.BoxGeometry(W + 0.5, 0.14, D + 0.5), slabMat);
+    slab.position.y = i === 0 ? H + 0.6 : H + 0.6 + i * H; slab.castShadow = true; scene.add(slab);
+  }
+  // Balconies on lake side (floors 4-6)
+  const railMat = new THREE.MeshStandardMaterial({ color: '#2c3b38', metalness: 0.4, roughness: 0.5 });
+  for (let i = 3; i < 6; i++) {
+    for (let k = 0; k < 4; k++) {
+      const b = new THREE.Mesh(new THREE.BoxGeometry(3.4, 0.5, 1.1), railMat);
+      b.position.set(-6.6 + k * 4.4, 0.6 + i * H + 0.35, D / 2 + 0.55); b.castShadow = true; scene.add(b);
+    }
+  }
+  // Entrance canopy
+  const canopy = new THREE.Mesh(new THREE.BoxGeometry(6, 0.2, 3), new THREE.MeshStandardMaterial({ color: '#a8762b', metalness: 0.5, roughness: 0.4 }));
+  canopy.position.set(0, 2.1, -D / 2 - 1.5); canopy.castShadow = true; scene.add(canopy);
+
+  // Rooftop lounge (floor index 6)
+  const roofY = 0.6 + 6 * H + 0.07;
+  const roof = new THREE.Group(); roof.position.y = roofY; scene.add(roof);
+  const roofDeck = new THREE.Mesh(new THREE.BoxGeometry(W, 0.12, D), new THREE.MeshStandardMaterial({ color: '#b99a6c', roughness: 0.9 }));
+  roofDeck.position.y = 0.06; roofDeck.receiveShadow = true; roof.add(roofDeck);
+  const glassRail = new THREE.MeshStandardMaterial({ color: '#bfe3ef', transparent: true, opacity: 0.35, roughness: 0.1 });
+  [[0, D / 2, W, 0.08], [0, -D / 2, W, 0.08]].forEach((r) => { const g = new THREE.Mesh(new THREE.BoxGeometry(r[2], 1, r[3]), glassRail); g.position.set(r[0], 0.6, r[1]); roof.add(g); });
+  [[W / 2, 0], [-W / 2, 0]].forEach((r) => { const g = new THREE.Mesh(new THREE.BoxGeometry(0.08, 1, D), glassRail); g.position.set(r[0], 0.6, r[1]); roof.add(g); });
+  const bar = new THREE.Mesh(new THREE.BoxGeometry(6, 2.4, 3), new THREE.MeshStandardMaterial({ color: '#24453f', roughness: 0.6, emissive: '#ffb35c', emissiveIntensity: 0 }));
+  bar.position.set(-5, 1.3, -1.8); bar.castShadow = true; roof.add(bar);
+  [-0.5, 3.5, 7].forEach((x) => umbrella(x, 1.5, roof, 0.1));
+  const stringLights = [];
+  for (let i = 0; i < 14; i++) {
+    const l = new THREE.Mesh(new THREE.SphereGeometry(0.09, 6, 6), new THREE.MeshBasicMaterial({ color: '#6b6b6b' }));
+    l.position.set(-8 + i * 1.2, 2.3 - Math.sin((i / 13) * Math.PI) * 0.4, 3.9); roof.add(l); stringLights.push(l);
+  }
+  const roofHit = new THREE.Mesh(new THREE.BoxGeometry(W, 2.6, D), new THREE.MeshBasicMaterial({ visible: false }));
+  roofHit.position.y = 1.3; roofHit.userData.floor = 6; roof.add(roofHit);
+  const pickables = floorMeshes.concat([roofHit]);
+
+  // Selection highlight
+  const hlMat = new THREE.MeshBasicMaterial({ color: '#e7b765', transparent: true, opacity: 0.28, depthWrite: false });
+  const hl = new THREE.Mesh(new THREE.BoxGeometry(W + 0.7, 1, D + 0.7), hlMat);
+  const hlEdges = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(W + 0.7, 1, D + 0.7)), new THREE.LineBasicMaterial({ color: '#e7b765' }));
+  hl.add(hlEdges); hl.visible = false; scene.add(hl);
+
+  function floorBox(i) {
+    if (i === 6) return { y: roofY + 1.3, h: 2.6 };
+    if (i === 0) return { y: (H + 0.6) / 2, h: H + 0.6 };
+    return { y: 0.6 + i * H + H / 2, h: H };
+  }
+
+  // Hotspots
+  const HOTS = [
+    { label: 'Rooftop lounge', floor: 6, at: new THREE.Vector3(-5, roofY + 3.2, -1.8) },
+    { label: 'Suites', floor: 5, at: new THREE.Vector3(W / 2 + 0.4, 0.6 + 5 * H + H / 2, D / 2) },
+    { label: 'Lake view rooms', floor: 3, at: new THREE.Vector3(-W / 2 - 0.4, 0.6 + 3 * H + H / 2, D / 2) },
+    { label: 'Pool deck', floor: null, at: new THREE.Vector3(-2, 1.6, 11.5), cam: new THREE.Vector3(-14, 9, 30), target: new THREE.Vector3(-2, 0.5, 11) },
+    { label: 'Lobby', floor: 0, at: new THREE.Vector3(0, 3.2, -D / 2 - 1.5) }
+  ];
+  const hotsEl = document.getElementById('hots');
+  HOTS.forEach((h, idx) => {
+    const b = document.createElement('button'); b.className = 'hot'; b.type = 'button'; b.textContent = h.label;
+    b.addEventListener('click', (e) => { e.stopPropagation(); tourRunningGuard = false; stopTour(); if (h.floor === null) { flyTo(h.cam, h.target); showPanel(null, h); } else selectFloor(h.floor, true); });
+    hotsEl.appendChild(b); h.el = b;
+  });
+
+  // Camera fly
+  let fly = null;
+  function flyTo(pos, target, dur) {
+    controls.autoRotate = false; stopTour(true);
+    if (reduce) { camera.position.copy(pos); controls.target.copy(target); return; }
+    fly = { p0: camera.position.clone(), t0: controls.target.clone(), p1: pos.clone(), t1: target.clone(), start: performance.now(), dur: dur || 1400 };
+  }
+  function camForFloor(i) {
+    const b = floorBox(i);
+    const dir = new THREE.Vector3().subVectors(camera.position, controls.target).setY(0).normalize();
+    if (dir.lengthSq() < 0.01) dir.set(0.7, 0, 0.7);
+    const dist = i === 6 ? 20 : 24;
+    return { pos: new THREE.Vector3(dir.x * dist, b.y + (i === 6 ? 9 : 4), dir.z * dist), target: new THREE.Vector3(0, b.y, 0) };
+  }
+
+  const panel = document.getElementById('panel');
+  let selected = null;
+  function showPanel(i, special) {
+    if (i === null && special) {
+      document.getElementById('pFloor').textContent = 'Outdoors';
+      document.getElementById('pName').textContent = 'Shoreline Pool Deck';
+      document.getElementById('pDesc').textContent = 'A heated 60 ft pool along the water, with cabanas and lounge chairs.';
+      document.getElementById('pLabel').textContent = 'Open';
+      document.getElementById('pPrice').textContent = '7 AM – 10 PM';
+      hl.visible = false; selected = null;
+    } else {
+      const f = FLOORS[i];
+      document.getElementById('pFloor').textContent = f.n;
+      document.getElementById('pName').textContent = f.name;
+      document.getElementById('pDesc').textContent = f.desc;
+      document.getElementById('pLabel').textContent = f.label;
+      document.getElementById('pPrice').textContent = f.price;
+    }
+    panel.hidden = false;
+    HOTS.forEach((h) => h.el.classList.toggle('active', special ? h === special : h.floor === i));
+  }
+  function selectFloor(i, move) {
+    selected = i;
+    const b = floorBox(i);
+    hl.visible = true; hl.position.y = b.y; hl.scale.y = b.h + 0.06;
+    showPanel(i);
+    if (move) { const c = camForFloor(i); flyTo(c.pos, c.target); }
+  }
+  window.__selectFloor = selectFloor;
+  document.getElementById('panelClose').addEventListener('click', () => {
+    panel.hidden = true; hl.visible = false; selected = null; HOTS.forEach((h) => h.el.classList.remove('active'));
+  });
+
+  // Picking (tap without drag)
+  const ray = new THREE.Raycaster(), ptr = new THREE.Vector2();
+  let downAt = null;
+  renderer.domElement.addEventListener('pointerdown', (e) => { downAt = { x: e.clientX, y: e.clientY }; controls.autoRotate = false; stopTour(true); fly = null; });
+  renderer.domElement.addEventListener('pointerup', (e) => {
+    if (!downAt) return;
+    const moved = Math.hypot(e.clientX - downAt.x, e.clientY - downAt.y); downAt = null;
+    if (moved > 6) return;
+    const r = renderer.domElement.getBoundingClientRect();
+    ptr.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+    ray.setFromCamera(ptr, camera);
+    const hit = ray.intersectObjects(pickables, false)[0];
+    if (hit) selectFloor(hit.object.userData.floor, false);
+  });
+
+  // Night mode
+  let night = false;
+  const nightBtn = document.getElementById('night');
+  function setNight(on) {
+    night = on; nightBtn.setAttribute('aria-pressed', String(on));
+    nightBtn.textContent = on ? 'Day view' : 'Night view';
+    scene.background.copy(on ? NIGHT_SKY : DAY_SKY); scene.fog.color.copy(scene.background);
+    sun.intensity = on ? 0.12 : 0.95; sun.color.set(on ? '#9fb4ff' : '#fff3dc');
+    hemi.intensity = on ? 0.22 : 0.6;
+    floorMeshes.forEach((m) => m.material.forEach((mt) => { if (mt.emissiveMap) mt.emissiveIntensity = on ? 1.15 : 0; }));
+    bar.material.emissiveIntensity = on ? 0.35 : 0;
+    poolMat.emissiveIntensity = on ? 0.9 : 0.15;
+    stringLights.forEach((l) => l.material.color.set(on ? '#ffd58a' : '#6b6b6b'));
+    viewer.style.background = on ? '#0c1626' : '#9fc3d6';
+  }
+  nightBtn.addEventListener('click', () => setNight(!night));
+
+  // Guided tour
+  const tourBtn = document.getElementById('tour');
+  let tourTimer = null, tourStep = 0;
+  const TOUR = [0, 3, 5, 6, 'pool'];
+  function runTourStep() {
+    const s = TOUR[tourStep % TOUR.length]; tourStep++;
+    if (s === 'pool') { const h = HOTS[3]; fly = null; flyTo(h.cam, h.target); showPanel(null, h); }
+    else { selectFloor(s, false); const c = camForFloor(s); flyTo(c.pos, c.target); }
+    tourActive = true; tourBtn.textContent = 'Stop tour';
+    tourTimer = setTimeout(runTourStep, 4200);
+  }
+  let tourActive = false;
+  function stopTour(silent) {
+    if (!tourActive && !tourTimer) return;
+    if (silent && tourActive && tourRunningGuard) return;
+    clearTimeout(tourTimer); tourTimer = null; tourActive = false; tourBtn.textContent = 'Start tour';
+  }
+  let tourRunningGuard = false;
+  tourBtn.addEventListener('click', () => {
+    if (tourActive) { tourRunningGuard = false; stopTour(); return; }
+    tourStep = 0; tourRunningGuard = true; runTourStep();
+  });
+  renderer.domElement.addEventListener('pointerdown', () => { tourRunningGuard = false; stopTour(); });
+
+  document.getElementById('reset').addEventListener('click', () => {
+    tourRunningGuard = false; stopTour();
+    panel.hidden = true; hl.visible = false; HOTS.forEach((h) => h.el.classList.remove('active'));
+    flyTo(HOME.pos, HOME.target);
+    setTimeout(() => { if (!reduce) controls.autoRotate = true; }, 1500);
+  });
+
+  // Resize
+  function resize() {
+    const w = viewer.clientWidth, h = viewer.clientHeight;
+    renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = camera.aspect < 0.8 ? 58 : camera.aspect < 1.2 ? 48 : 38; camera.updateProjectionMatrix();
+    renderer.domElement.style.width = '100%'; renderer.domElement.style.height = '100%';
+  }
+  window.addEventListener('resize', resize); resize();
+
+  // Loop
+  const v = new THREE.Vector3();
+  const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+  function tick(now) {
+    if (fly) {
+      const t = Math.min(1, (now - fly.start) / fly.dur), k = ease(t);
+      camera.position.lerpVectors(fly.p0, fly.p1, k);
+      controls.target.lerpVectors(fly.t0, fly.t1, k);
+      if (t >= 1) fly = null;
+    }
+    controls.update();
+    if (hl.visible) hlMat.opacity = 0.2 + Math.sin(now / 400) * 0.08;
+    const w = viewer.clientWidth, h = viewer.clientHeight;
+    HOTS.forEach((hs) => {
+      v.copy(hs.at).project(camera);
+      const behind = v.z > 1;
+      hs.el.style.transform = 'translate(-50%,-50%) translate(' + ((v.x * 0.5 + 0.5) * w).toFixed(1) + 'px,' + ((-v.y * 0.5 + 0.5) * h).toFixed(1) + 'px)';
+      hs.el.style.visibility = behind ? 'hidden' : 'visible';
+    });
+    renderer.render(scene, camera);
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>
