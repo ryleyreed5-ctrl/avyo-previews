@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prim Salon | Hair salon in Sonora, CA</title>
+<meta name="description" content="Prim Salon in Sonora, CA. Hair salon. Call (209) 396-1195.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--c1:#6b2d5c;--c2:#f3e4ef;--ink:#14161a;--soft:#5b616b;--bg:#f6f4ef;--card:#fff;--line:#e6e2d8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:76px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.ribbon{background:#111;color:#f3e9c9;font-size:12.5px;text-align:center;padding:7px 12px;letter-spacing:.2px}
+.ribbon b{color:#fff}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.brand{font-family:Archivo,sans-serif;font-weight:800;font-size:18px;line-height:1.1;text-decoration:none}
+.brand small{display:block;font:500 11.5px Inter,sans-serif;color:var(--soft);letter-spacing:.3px;text-transform:uppercase}
+nav{display:none;gap:22px;font-size:14.5px;font-weight:500}
+nav a{text-decoration:none;color:var(--soft)}nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--c1);color:#fff;text-decoration:none;font-weight:600;border-radius:999px;padding:12px 20px;font-size:15px;white-space:nowrap;border:0}
+.btn.sm{padding:9px 15px;font-size:14px}
+.btn.ghost{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.5)}
+.btn svg{width:17px;height:17px}
+.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;background:#222}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.35) 40%,rgba(0,0,0,.82) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-top:90px;padding-bottom:40px}
+.chip{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:5px 12px;border-radius:999px;font-size:13px;margin-bottom:14px}
+.chip .st{color:#ffd166}
+h1{font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(34px,8.5vw,62px);line-height:1.02;letter-spacing:-.5px;margin-bottom:12px}
+.hero p{font-size:17px;max-width:560px;opacity:.94;margin-bottom:22px}
+.hero .row{display:flex;flex-wrap:wrap;gap:10px}
+section{padding:56px 0}
+h2{font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(26px,5.5vw,38px);line-height:1.1;margin-bottom:8px}
+.sub{color:var(--soft);margin-bottom:26px;max-width:620px}
+.eyebrow{font-size:12.5px;font-weight:600;letter-spacing:1.4px;text-transform:uppercase;color:var(--c1);margin-bottom:8px}
+.svc{list-style:none;display:grid;gap:12px}
+.svc li{display:flex;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.ck{flex:none;width:30px;height:30px;border-radius:50%;background:var(--c2);color:var(--c1);display:grid;place-items:center;font-weight:800}
+.svc b{font-size:16.5px}.svc p{color:var(--soft);font-size:15px}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gal figure{position:relative;border-radius:14px;overflow:hidden;background:#ddd;aspect-ratio:4/3}
+.gal figure:only-child{grid-column:1/-1;aspect-ratio:16/9}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;font-size:12px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.band{background:var(--ink);color:#fff}
+.band .sub{color:#b9bec7}
+.grid2{display:grid;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.band .card{background:#1d2026;border-color:#2c3038}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+td{padding:9px 0;border-bottom:1px solid #2c3038}
+td:last-child{text-align:right;font-weight:600}
+.note{font-size:13px;color:#9aa0aa;margin-top:10px}
+.map{border:0;width:100%;height:260px;border-radius:14px;margin-top:14px;filter:grayscale(.2)}
+.big{font-family:Archivo,sans-serif;font-size:26px;font-weight:800;text-decoration:none;display:block;margin:6px 0 14px}
+.cta{text-align:center}
+.cta h2{margin-bottom:10px}
+footer{padding:28px 0 36px;font-size:13px;color:var(--soft);text-align:center}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);display:flex;gap:10px}
+.callbar .btn{flex:1;padding:14px}
+.callbar .btn.alt{background:var(--ink)}
+@media(min-width:760px){
+ body{padding-bottom:0}.callbar{display:none}nav{display:flex}
+ .svc{grid-template-columns:1fr 1fr}.gal{grid-template-columns:repeat(3,1fr)}
+ .grid2{grid-template-columns:1fr 1fr}
+ section{padding:80px 0}
+}
+</style>
+</head>
+<body>
+<div class="ribbon"><b>Free preview</b> built by Avyo for Prim Salon. Not live yet. Details to confirm with the owner.</div>
+<header><div class="wrap">
+ <a class="brand" href="#top">Prim Salon<small>Sonora, CA</small></a>
+ <nav><a href="#services">Services</a><a href="#photos">Photos</a><a href="#visit">Hours &amp; location</a></nav>
+ <a class="btn sm" href="tel:+12093961195" aria-label="Call Prim Salon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call</a>
+</div></header>
+<main id="top">
+<section class="hero">
+ <img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TdJ7cOTSg8WV-U3bISIMMq16QpVM51r7QYeROh-_qZLzhri8sDPVhNbLZ5DMnpPhuDv0rMFqZV3ggIPOyIvFHyfkK_AfI30lmWOtjvMx45M3GgCCh8wrMSJ5xjKbPqPltkW6r9Pg=w1600-h1100-k-no" alt="Prim Salon in Sonora">
+ <div class="wrap">
+  <span class="chip"><span class="st">&#9733;</span> 4.7 on Google · 52 reviews</span>
+  <h1>Prim Salon</h1>
+  <p>Haircuts and styling on Mono Way in Sonora. Open 7 days a week.</p>
+  <div class="row">
+   <a class="btn" href="tel:+12093961195"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call to book: (209) 396-1195</a>
+   <a class="btn ghost" href="#visit">Hours &amp; directions</a>
+  </div>
+ </div>
+</section>
+<section id="services"><div class="wrap">
+ <div class="eyebrow">Hair salon</div>
+ <h2>What we do</h2>
+ <p class="sub">On Mono Way in Sonora. Open every day, including Sundays.</p>
+ <ul class="svc"><li><span class="ck">&#10003;</span><div><b>Haircuts</b><p>Cuts for women and men.</p></div></li><li><span class="ck">&#10003;</span><div><b>Fades and clean-ups</b><p>Sharp fades and tidy-ups.</p></div></li><li><span class="ck">&#10003;</span><div><b>Styling</b><p>Leave looking put together.</p></div></li><li><span class="ck">&#10003;</span><div><b>Open 7 days</b><p>Monday to Saturday 9 to 5, Sunday 10 to 5.</p></div></li></ul>
+ 
+</div></section>
+<section id="photos" style="padding-top:0"><div class="wrap">
+ <div class="eyebrow">Real photos</div>
+ <h2>See the work</h2>
+ <p class="sub">Photos from the Prim Salon Google listing.</p>
+ <div class="gal"><figure><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TdJ7cOTSg8WV-U3bISIMMq16QpVM51r7QYeROh-_qZLzhri8sDPVhNbLZ5DMnpPhuDv0rMFqZV3ggIPOyIvFHyfkK_AfI30lmWOtjvMx45M3GgCCh8wrMSJ5xjKbPqPltkW6r9Pg=w900-h700-k-no" alt="Inside Prim Salon"><figcaption>Inside Prim Salon</figcaption></figure><figure><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RIASU49Eieu0V8IGyr1_rSJPR-zhAzIVJTKeEhiiYzdtDhkhkW9Z-5smjs7o2Lnr06AIh34IrRCdf0yMZ4pPWjxz9xCia4alBV8VFSyBJz4gcxIbHiHTnBFW6NEKjDvS9Ld-QWow=w900-h700-k-no" alt="A styling station"><figcaption>A styling station</figcaption></figure><figure><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QX5RotbuvbOpR_q4rZL_g43sF-jfdA1nrcnnzmtD9w2-GrjQc9W9ZKzA18608R35CCJZXJA-cSK0ordaKyhjexfVqMf_lFSGM7l--htDIM-lpk73m5jVKs2TVHP99gfKppvzPt=w900-h700-k-no" alt="The salon"><figcaption>The salon</figcaption></figure><figure><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RumqtCVR1Su1PGeYHLOCIcHdcM7noVPPOYIPsDZdjacRTrj0TkL9-j7oCpJ-NcLVjhFCMSsSFNDrvUXDv5Qhr47RLynBEGS6XZkdDDaVGfM4GPPODhMc33UxJlpEZcOruK0kvETA=w900-h700-k-no" alt="Stations"><figcaption>Stations</figcaption></figure><figure><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S3iyF51pF34zpE9jE-V8H6kdVi6rcIwuw17oTXgH6hh1eO0VbzW4RUnO7xcos9Q3dL2YuYtFtURoK3Q7Lgsos9cPBuS2M83-ayiuGOlcdXHJywbx_JzMV-cmo_ZxsS2154Fbe3Hg=w900-h700-k-no" alt="The salon"><figcaption>The salon</figcaption></figure><figure><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SztJp-3531bOtHJSyGrDfOvI2zTc5KkXTtastn-eXL70gIiBbD0ZIxMNOpB5EYUJ5GK9K_qxRno7K8yfMUvwWrkHv-p9BUFwU-lgYwKdzkCcfxk2qQIa747aih6-kjAyRIhsOM=w900-h700-k-no" alt="Inside"><figcaption>Inside</figcaption></figure><figure><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RmWx9GJ2E45u7gfYRZFmrs0Ri3J8hIFNPTmWDQm7ITNPxPVHqOF4d0UbheSY6PTgV3mnAb-zLeRnsKNUyRMXv3zmjCKPt49KvESgLBNb-eI5B7EGErIcG0OI0j0NEcbIsDnNwkNQ=w900-h700-k-no" alt="On the wall"><figcaption>On the wall</figcaption></figure><figure><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TtiHpt_DijWuPzIduwOl9y1SzK8_RAu6vDaVM7oAKZmc_UqSV67tTnClDnBxFAonbqN1EnVd5PH4lJfIoQWwcSEDLcPli80tjJ0yLFxfNhaVc1mG9kqJi1QM0Nujq14pJKORdyyQ=w900-h700-k-no" alt="Prim Salon art"><figcaption>Prim Salon art</figcaption></figure><figure><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QQcuY5Y_fbf9a2gNTNbIX3ysHDPqpTDhksQwLJKlq8HitUSBz0ZNW7UzXX7YYBpBGsbm_FJ8sGgJqYJpCHii2VVhE6BlTTL3PADHykZf2l_a46H9Qt_31I6yOerG8bPbATA11tBQ=w900-h700-k-no" alt="Prim Salon"><figcaption>Prim Salon</figcaption></figure></div>
+</div></section>
+<section id="visit" class="band"><div class="wrap">
+ <div class="eyebrow" style="color:#fff;opacity:.7">Visit or call</div>
+ <h2>Hours &amp; location</h2>
+ <p class="sub">14813 Mono Way, Sonora, CA 95370</p>
+ <div class="grid2">
+  <div class="card"><table><tr><td>Mon</td><td>9 AM – 5 PM</td></tr><tr><td>Tue</td><td>9 AM – 5 PM</td></tr><tr><td>Wed</td><td>9 AM – 5 PM</td></tr><tr><td>Thu</td><td>9 AM – 5 PM</td></tr><tr><td>Fri</td><td>9 AM – 5 PM</td></tr><tr><td>Sat</td><td>9 AM – 5 PM</td></tr><tr><td>Sun</td><td>10 AM – 5 PM</td></tr></table><p class="note"></p></div>
+  <div class="card">
+   <div style="font-size:14px;color:#9aa0aa">Call</div>
+   <a class="big" href="tel:+12093961195">(209) 396-1195</a>
+   <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=14813+Mono+Way,+Sonora,+CA+95370" target="_blank" rel="noopener">Get directions</a>
+   <iframe class="map" loading="lazy" title="Map to Prim Salon" src="https://www.google.com/maps?q=14813+Mono+Way,+Sonora,+CA+95370&amp;output=embed"></iframe>
+  </div>
+ </div>
+</div></section>
+<section class="cta"><div class="wrap">
+ <h2>Need Prim Salon?</h2>
+ <p class="sub" style="margin:0 auto 20px">Call and talk to a real person in Sonora.</p>
+ <a class="btn" href="tel:+12093961195">Call to book: (209) 396-1195</a>
+</div></section>
+</main>
+<footer>&copy; Prim Salon &middot; 14813 Mono Way, Sonora, CA 95370<br>Preview site by <a href="https://avyo.net">Avyo</a></footer>
+<div class="callbar"><a class="btn" href="tel:+12093961195">Call to book</a><a class="btn alt" href="https://www.google.com/maps/dir/?api=1&amp;destination=14813+Mono+Way,+Sonora,+CA+95370" target="_blank" rel="noopener">Directions</a></div>
+</body>
+</html>
