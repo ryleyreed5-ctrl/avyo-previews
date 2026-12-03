@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>Text Liberty Auto Works</title>
+<style>
+body{margin:0;font:17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;background:#162C23;color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;box-sizing:border-box}
+main{width:100%;max-width:440px}
+h1{font-size:24px;margin:0 0 4px} .to{color:#c9d3cd;margin:0 0 18px}
+.bubble{background:#2f7df6;border-radius:20px 20px 4px 20px;padding:14px 16px;white-space:pre-wrap;word-break:break-word;font-size:16px}
+a.btn,button{display:flex;align-items:center;justify-content:center;width:100%;min-height:58px;margin-top:16px;border-radius:999px;font:700 19px system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer}
+a.btn{background:#E8A33D;color:#161A18} button{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.4);font-size:16px;min-height:50px}
+.note{font-size:14px;color:#c9d3cd;margin-top:18px} .note a{color:#E8A33D}
+</style></head><body><main>
+<h1>Text Liberty Auto Works</h1>
+<p class="to">To the shop line: (209) 736-4957</p>
+<div class="bubble" id="msg">Hi, it&#x27;s Ryley with Avyo, following up on our call. Here&#x27;s the free website preview I built for Liberty Auto Works from your shop photos and Google reviews: https://ryleyreed5-ctrl.github.io/avyo-previews/liberty-auto-works.html
+It&#x27;s a demo, so if you&#x27;re interested we&#x27;d customize it together. You only pay if you like it.</div>
+<a class="btn" href="sms:+12097364957?&amp;body=Hi%2C%20it%27s%20Ryley%20with%20Avyo%2C%20following%20up%20on%20our%20call.%20Here%27s%20the%20free%20website%20preview%20I%20built%20for%20Liberty%20Auto%20Works%20from%20your%20shop%20photos%20and%20Google%20reviews%3A%20https%3A%2F%2Fryleyreed5-ctrl.github.io%2Favyo-previews%2Fliberty-auto-works.html%0AIt%27s%20a%20demo%2C%20so%20if%20you%27re%20interested%20we%27d%20customize%20it%20together.%20You%20only%20pay%20if%20you%20like%20it.">Open in Messages</a>
+<button type="button" id="copy">Copy message</button>
+<p class="note">If Messages says the number can't get texts, it's a landline. Call instead: <a href="tel:+12097364957">(209) 736-4957</a>.<br>Preview: <a href="https://ryleyreed5-ctrl.github.io/avyo-previews/liberty-auto-works.html">liberty-auto-works.html</a></p>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click',function(){var b=this,t=document.getElementById('msg').textContent;
+(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';}).catch(function(){var r=document.createRange();r.selectNodeContents(document.getElementById('msg'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, tap Copy';});});
+</script></body></html>
