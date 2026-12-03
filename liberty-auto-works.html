@@ -116,29 +116,38 @@ header{position:sticky;top:0;z-index:50;background:rgba(22,44,35,.96);backdrop-f
 
 /* services */
 .services{background:var(--paper)}
-.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
-.svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;position:relative;transition:transform .2s ease, box-shadow .2s ease}
+.svc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:48px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease, box-shadow .2s ease}
 .svc:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-.svc-ic{width:52px;height:52px;border-radius:12px;background:var(--cream);color:var(--brick);display:grid;place-items:center;margin-bottom:18px}
-.svc-ic svg{width:28px;height:28px}
-.svc p{color:var(--muted);margin-top:10px;font-size:16px}
-.svc .from{margin-top:14px;font-size:14px;font-weight:600;color:var(--forest);border-top:1px dashed var(--line);padding-top:12px}
-@media(max-width:940px){.svc-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:620px){.svc-grid{grid-template-columns:1fr}}
+.svc-img{aspect-ratio:16/9;overflow:hidden;background:var(--cream)}
+.svc-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.svc:hover .svc-img img{transform:scale(1.04)}
+.svc-body{padding:26px 28px 28px;display:flex;flex-direction:column;flex:1}
+.svc h3{font-size:30px}
+.svc p{color:#3d4642;margin-top:12px;font-size:16.5px}
+.svc-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;margin-top:18px}
+.svc-list li{display:flex;gap:8px;align-items:flex-start;font-weight:600;font-size:15px;line-height:1.4}
+.svc-list svg{width:18px;height:18px;color:var(--brick);flex:none;margin-top:1px}
+.svc .from{margin-top:auto;padding-top:18px;font-size:15px;font-style:italic;color:var(--forest);border-top:1px dashed var(--line);margin-bottom:0}
+.svc-list+.from{margin-top:20px}
+.svc .from cite{display:block;font-style:normal;font-weight:600;font-size:13px;color:var(--muted);margin-top:4px}
+@media(max-width:860px){.svc-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.svc-body{padding:22px 20px 24px}.svc-list{grid-template-columns:1fr}.svc h3{font-size:27px}}
 .svc-cta{margin-top:34px;display:flex;flex-wrap:wrap;align-items:center;gap:16px;color:var(--muted)}
 
 /* gallery */
 .work{background:var(--ink);color:#fff}
 .work .eyebrow{color:var(--amber)}
 .work .lede{color:#b9b4a8}
-.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:12px;margin-top:44px}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:240px;gap:12px;margin-top:44px}
 .gal figure{position:relative;border-radius:12px;overflow:hidden;background:#222}
 .gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
 .gal figure:hover img{transform:scale(1.05)}
 .gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;font-size:14px;font-weight:600;background:linear-gradient(transparent,rgba(0,0,0,.8))}
+.gal .big{grid-column:span 2;grid-row:span 2}
 .gal .tall{grid-row:span 2}
 .gal .wide{grid-column:span 2}
-@media(max-width:860px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:180px}}
+@media(max-width:760px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:190px}.gal .big{grid-row:span 1}.gal .tall{grid-row:span 1}}
 
 /* reviews */
 .reviews{background:var(--cream)}
@@ -182,7 +191,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(22,44,35,.96);backdrop-f
 .towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 .towns span{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 14px;font-size:15px;font-weight:500}
 /* 3D map */
-.m3{position:relative;margin-top:36px;height:clamp(420px,62vh,600px);border-radius:18px;overflow:hidden;background:linear-gradient(#8DBBE2,#E9DFC9 70%);box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.12)}
+.m3{position:relative;margin-top:36px;height:clamp(420px,62vh,600px);border-radius:18px;overflow:hidden;background:#0f1f18;box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.12)}
 #map3d{position:absolute;inset:0}
 #map3d iframe{width:100%;height:100%;border:0;display:block}
 .m3-load{position:absolute;inset:0;background:#0f1f18;z-index:1;display:flex;align-items:center;justify-content:center;gap:12px;font-weight:600;color:#c9d3cd;pointer-events:none;transition:opacity .6s ease}
@@ -301,7 +310,7 @@ footer a:hover{color:var(--amber)}
         Call (209) 736-4957</a>
       <a class="btn btn-ghost" href="#contact">Request an appointment</a>
     </div>
-    <div class="open-now" aria-live="polite"><span class="dot" id="openDot"></span><span id="openText">Mon–Fri 7:30–5:30 · Sat 8:30–1:30</span><a href="#visit" class="see3d">See the shop in 3D ↓</a></div>
+    <div class="open-now" aria-live="polite"><span class="dot" id="openDot"></span><span id="openText">Mon–Fri 7:30–5:30 · Sat 8:30–1:30</span><a href="#visit" class="see3d">See where we are ↓</a></div>
   </div>
 </section>
 
@@ -318,43 +327,61 @@ footer a:hover{color:var(--amber)}
   <div class="wrap">
     <span class="eyebrow">What we fix</span>
     <h2>Repairs &amp; Service</h2>
-    <p class="lede">From a check-engine light to a full engine swap in a diesel truck. Not sure what's wrong? Bring it in and we'll find out.</p>
+    <p class="lede">From a check-engine light to a full engine swap in a diesel truck, here's what we do every day. Not sure what's wrong? Bring it in and we'll find out.</p>
     <div class="svc-grid">
       <article class="svc reveal">
-        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg></div>
-        <h3>Diagnostics</h3>
-        <p>Check-engine lights, squeals, grinding, warning lights and sensors. We track down the real cause and explain it in plain words.</p>
-        <p class="from">"He even figured out our annoying door ajar sensor."</p>
+        <div class="svc-img"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QuVdM8O5rgaS1nwO35YHQZ_zqP8TkTxWBASGLmZuL5Osug_O_soStkYcZ2hngcEJmGHYOQzW66MBejqXPqthLe177N_QAha0Nyy4bpGhndpi34qBtBwrjj0hea8jFA8tQZWp49Si5T4VXX=w1200-h1200-k-no" alt="Inside the engine bay of a vehicle being diagnosed at Liberty Auto Works"></div>
+        <div class="svc-body">
+          <h3>Diagnostics</h3>
+          <p>Check-engine light on? A squeal, grind or warning light you can't make sense of? We don't guess and throw parts at it. We test until we find the real cause, then call you and explain it in plain words: what's wrong, what it takes to fix, and what can wait. One customer's dealer wanted $174 just to look for a coolant leak. He dropped the car off with us at 8:10 and had a call with the answer by 9:04.</p>
+          <ul class="svc-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Check-engine and warning lights</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Squeals, grinding and other noises</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Sensors and dash alerts that won't quit</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>A clear explanation before any work starts</li></ul>
+          <blockquote class="from">"He even figured out our annoying door ajar sensor that was sticking."<cite>Chelsea A. · Google review</cite></blockquote>
+        </div>
       </article>
       <article class="svc reveal">
-        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3s-6 6.5-6 11a6 6 0 0012 0c0-4.5-6-11-6-11z"/><path d="M9.5 14.5a2.5 2.5 0 002.5 2.5"/></svg></div>
-        <h3>Cooling &amp; Overheating</h3>
-        <p>Coolant leaks, water pumps, thermostats, radiators and hoses. Don't keep driving it hot. Call us.</p>
-        <p class="from">"They put a new water pump in it. New thermostat."</p>
+        <div class="svc-img"><img loading="lazy" src="https://images.unsplash.com/photo-1745513945238-8f058b67f265?w=1000&h=640&fit=crop&q=70&auto=format" alt="Driver checking under the hood of a car pulled over on the roadside"></div>
+        <div class="svc-body">
+          <h3>Cooling &amp; Overheating</h3>
+          <p>Overheating can turn a small leak into a ruined engine fast, especially on the climbs up Highway 4 and 49. If your temperature gauge is creeping up, you see steam, or you smell sweet coolant, pull over and call us. We check the whole cooling system, find the leak, and replace only what has actually failed. One family's car overheated on the way to the snow because a clip was left off a coolant line. We found it and had them back on the road to finish their trip.</p>
+          <ul class="svc-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Coolant leaks found and fixed</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Water pumps and thermostats</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Radiators, hoses and clamps</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Temperature gauge climbing? Call before you drive on</li></ul>
+          <blockquote class="from">"They put a new water pump in it. New thermostat. They put a new radiator and hoses on it."<cite>Jeffrey R. · Google review</cite></blockquote>
+        </div>
       </article>
       <article class="svc reveal">
-        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div>
-        <h3>Maintenance</h3>
-        <p>Oil changes, filters, differential fluid and scheduled service. Thorough work, and your car comes back clean.</p>
-        <p class="from">"They were thorough and careful."</p>
+        <div class="svc-img"><img loading="lazy" src="https://images.unsplash.com/photo-1771340742493-52fbd5476ccb?w=1000&h=640&fit=crop&q=70&auto=format" alt="Mechanic pouring fresh oil into a car engine during an oil change"></div>
+        <div class="svc-body">
+          <h3>Maintenance &amp; Oil Changes</h3>
+          <p>Regular service is the cheapest repair there is. We do oil and filter changes, fluid services (differentials included) and the mileage-based maintenance your owner's manual calls for. While your car is here, we look it over and tell you honestly what's wearing and what's fine, so you can plan ahead instead of getting stranded. No upselling on work you don't need, and your car comes back as clean as you left it.</p>
+          <ul class="svc-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Oil and filter changes</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Differential and other fluid services</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Scheduled mileage maintenance</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>An honest heads-up on what's wearing</li></ul>
+          <blockquote class="from">"Had a regular maintenance done and they were thorough and careful."<cite>Lauren C. · Google review</cite></blockquote>
+        </div>
       </article>
       <article class="svc reveal">
-        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="9" width="13" height="8" rx="1"/><path d="M15 12h4l3 3v2h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></div>
-        <h3>Diesel Trucks &amp; RVs</h3>
-        <p>Diesel pickups, motorhomes and work trucks, from routine service up to engine replacements.</p>
-        <p class="from">"I had them install a engine in my diesel truck."</p>
+        <div class="svc-img"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R1xGRrwrI2i3tDQBj4qwiUTrTnRG7fkqMWAVg7ZhQSMqMq9_aPw5t6Asf4DaL7kwinFfEuHXnrEgP1lX2vnsLI5HJT5_NtpvALXDPuh1Aysba0nxSjH7Ejw-KDwygxfuek2kThsChJjUKa=w1200-h1200-k-no" alt="Ford pickup up on a lift at Liberty Auto Works with its engine removed"></div>
+        <div class="svc-body">
+          <h3>Diesel Trucks &amp; RVs</h3>
+          <p>Diesel pickups, work trucks and motorhomes need a shop that's comfortable working on them. We handle diesel service and repairs all the way up to full engine replacements, and our lifts have room for full-size trucks. Customers trust us with everything from their brand-new diesel RVs to work trucks with plenty of miles on them. If your truck is how you make a living, we know it can't sit for long.</p>
+          <ul class="svc-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Diesel pickups and work trucks</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Motorhomes and RVs</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Engine replacements</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Lifts sized for full-size trucks</li></ul>
+          <blockquote class="from">"I had them install a engine in my diesel truck highly recommend liberty Auto works."<cite>Taco · Google review</cite></blockquote>
+        </div>
       </article>
       <article class="svc reveal">
-        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div>
-        <h3>Electrical &amp; Ignition</h3>
-        <p>Ignition switches, no-starts, sensors and electrical gremlins. Diagnosed quickly and correctly.</p>
-        <p class="from">"Quickly and correctly diagnosed my faulty ignition switch."</p>
+        <div class="svc-img"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SY6Clawddeqam20UCSK7R_83F1jdOtWZCBTMejdpqrWSqo8hxU5_BJVv6NoAkZ9TFa9nBXj4VudyVVO2-4pojDn87U-68jOMS81qQlMOpsMcOz1ZBD0MJqeQg2JonqCbwgrtyu7pvwEYSv=w1200-h1200-k-no" alt="Vehicle dashboard taken apart at Liberty Auto Works to reach an electrical fault"></div>
+        <div class="svc-body">
+          <h3>Electrical &amp; Ignition</h3>
+          <p>Today's vehicles run on wiring and sensors, and electrical problems are often the hardest to pin down. We handle no-starts, worn ignition switches, sensors that keep throwing warnings, and dash or accessory problems. We trace each fault back to its source instead of swapping parts until something works. You pay for the fix, not for guesswork, even when that means taking the dash apart to get there.</p>
+          <ul class="svc-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>No-starts and ignition problems</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Sensor and warning-light faults</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Dash and interior electrical</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Wiring traced to the source</li></ul>
+          <blockquote class="from">"They quickly and correctly diagnosed my vehicle's faulty ignition switch. The repair was made at a good price."<cite>Michael E. · Google review</cite></blockquote>
+        </div>
       </article>
       <article class="svc reveal">
-        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 17h2l1-5h7l2 5h6v-3l-3-1-2-4H9"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></div>
-        <h3>Hybrids, Tractors &amp; More</h3>
-        <p>Older hybrids other shops turn away, plus tractors and heavy equipment. If it has an engine, ask us.</p>
-        <p class="from">"My cars, trucks, tractors and my bulldozer!"</p>
+        <div class="svc-img"><img loading="lazy" src="https://images.unsplash.com/photo-1614977645540-7abd88ba8e56?w=1000&h=640&fit=crop&q=70&auto=format" alt="Green tractor parked inside a repair shop"></div>
+        <div class="svc-body">
+          <h3>Hybrids, Tractors &amp; More</h3>
+          <p>Plenty of shops turn away older hybrids, and plenty more won't touch a tractor. We will. One customer had been turned down on her 2010 Prius by shop after shop and was about to take out a loan for another car. We got it running great again. Others bring us their trucks, tractors and even a bulldozer. If it has an engine and you're not sure who to call, call us.</p>
+          <ul class="svc-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Older hybrids, Prius included</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Tractors and farm equipment</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Heavy equipment</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Not sure? Just call and ask</li></ul>
+          <blockquote class="from">"They are my choice for my cars, trucks, tractors and my bulldozer!"<cite>Gary · Google review</cite></blockquote>
+        </div>
       </article>
     </div>
     <div class="svc-cta">
@@ -368,15 +395,12 @@ footer a:hover{color:var(--amber)}
   <div class="wrap">
     <span class="eyebrow">Inside the shop</span>
     <h2>Real work, real shop</h2>
-    <p class="lede">A clean, well-equipped shop with room for cars and big trucks. Every photo here was taken at Liberty Auto Works.</p>
+    <p class="lede">A clean, well-equipped shop with room for cars and big trucks. Every photo in this section was taken at Liberty Auto Works.</p>
     <div class="gal">
-      <figure class="tall wide reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QZPaoGc-bkZLUM__K65txVkcZXz4akrEBTyen3Xa4OMNZezSt41ywwQox1SO3T7f9hOdFGBo2idOCItYnZbVEZg0PtUk7NAOsb1gbr8HgwvTnIkV9qSWUpX1s473AnICiLMUJSs04xu6s=w1400-h1400-k-no" alt="Clean shop floor with tool chests and open bay doors"><figcaption>Our shop floor</figcaption></figure>
-      <figure class="tall reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R1xGRrwrI2i3tDQBj4qwiUTrTnRG7fkqMWAVg7ZhQSMqMq9_aPw5t6Asf4DaL7kwinFfEuHXnrEgP1lX2vnsLI5HJT5_NtpvALXDPuh1Aysba0nxSjH7Ejw-KDwygxfuek2kThsChJjUKa=w1400-h1400-k-no" alt="Ford truck on a lift with the engine out"><figcaption>Truck engine job</figcaption></figure>
+      <figure class="big reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QZPaoGc-bkZLUM__K65txVkcZXz4akrEBTyen3Xa4OMNZezSt41ywwQox1SO3T7f9hOdFGBo2idOCItYnZbVEZg0PtUk7NAOsb1gbr8HgwvTnIkV9qSWUpX1s473AnICiLMUJSs04xu6s=w1400-h1400-k-no" alt="Clean shop floor with tool chests and open bay doors"><figcaption>Our shop floor</figcaption></figure>
       <figure class="tall reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tkg9ihDeQ9Te1u7m-kAYsVtDnzy2h6c-uljS5GgrT5bnZyp7uDGVo6mbiM2E8PZ_3XyOGGlotJnPvHq7Wm-_Bwd18we5q6_N8a_BwsjcgVHplz6bCCoNNn3m-9CPeNm7Vfl1lFRs5OnG3Q=w1400-h1400-k-no" alt="Pickup truck raised on a lift in an open service bay"><figcaption>Room for big trucks</figcaption></figure>
       <figure class="wide reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SDkr7igq2XaUCZpWBO6xQU6QYYn1ysBGvQ7AoyQeDYjt6-DtvQDZOGXwfYFNVf7nPeMKUDkvbyktAo1zl69nwJ71QjqSKqbMzd8dWoj3GuhyBMglCo3jz0tPKVB-2-EiTUmVGgetKY9qNc=w1400-h1400-k-no" alt="Blue sedan up on a lift with its engine on a stand"><figcaption>Engine out, on the stand</figcaption></figure>
-      <figure class="wide reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QuVdM8O5rgaS1nwO35YHQZ_zqP8TkTxWBASGLmZuL5Osug_O_soStkYcZ2hngcEJmGHYOQzW66MBejqXPqthLe177N_QAha0Nyy4bpGhndpi34qBtBwrjj0hea8jFA8tQZWp49Si5T4VXX=w1400-h1400-k-no" alt="Close-up of an engine bay during repair"><figcaption>Under the hood</figcaption></figure>
-      <figure class="wide reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SMox25V0tgYuPJdNynSx4s9Rz1lIitNoD6VQx1kxPPzG_62nJHexcSXBOxU4rIo7kwhzvODV2_mQcmUbFSmF6HghyEtPp37uEO7lwqBjWsrE6dVco6eL4YQGHZNyzNZZtMdy-s1dIap1jI=w1400-h1400-k-no" alt="Banks Monster-Ram diesel intake part on the shop floor"><figcaption>Diesel parts going in</figcaption></figure>
-      <figure class="wide reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SY6Clawddeqam20UCSK7R_83F1jdOtWZCBTMejdpqrWSqo8hxU5_BJVv6NoAkZ9TFa9nBXj4VudyVVO2-4pojDn87U-68jOMS81qQlMOpsMcOz1ZBD0MJqeQg2JonqCbwgrtyu7pvwEYSv=w1400-h1400-k-no" alt="Vehicle dashboard taken apart for a repair"><figcaption>Dash-out repairs</figcaption></figure>
+      <figure class="reveal"><img loading="lazy" src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SMox25V0tgYuPJdNynSx4s9Rz1lIitNoD6VQx1kxPPzG_62nJHexcSXBOxU4rIo7kwhzvODV2_mQcmUbFSmF6HghyEtPp37uEO7lwqBjWsrE6dVco6eL4YQGHZNyzNZZtMdy-s1dIap1jI=w1400-h1400-k-no" alt="Banks Monster-Ram diesel intake part on the shop floor"><figcaption>Diesel parts going in</figcaption></figure>
     </div>
   </div>
 </section>
@@ -468,13 +492,12 @@ footer a:hover{color:var(--amber)}
   <div class="wrap">
     <span class="eyebrow">Hours &amp; directions</span>
     <h2>Come see us on Main Street</h2>
-    <p class="lede" style="color:#c9d3cd">Right on Highway 49 in Angels Camp. Drag the map to look around the shop in 3D.</p>
+    <p class="lede" style="color:#c9d3cd">Right on Highway 49 in Angels Camp, between Altaville and downtown.</p>
     <div class="m3 reveal" id="m3">
-      <div id="map3d" role="region" aria-label="Interactive 3D map of Liberty Auto Works at 329 N Main St, Angels Camp"></div>
-      <div class="m3-load" id="m3load"><span class="spin" aria-hidden="true"></span>Loading 3D map…</div>
+      <div id="map3d" role="region" aria-label="Interactive map of Liberty Auto Works at 329 N Main St, Angels Camp"></div>
+      <div class="m3-load" id="m3load"><span class="spin" aria-hidden="true"></span>Loading map…</div>
       <div class="m3-tools">
         <button type="button" class="m3-btn" id="btnFly">Fly in again</button>
-        <button type="button" class="m3-btn" id="btnOrbit" aria-pressed="true">Pause spin</button>
       </div>
       <div class="m3-card">
         <strong>Liberty Auto Works</strong>
@@ -634,7 +657,7 @@ footer a:hover{color:var(--amber)}
   } else els.forEach(function(el){el.classList.add('in')});
 
 
-  // 3D map: loads only when the section gets close, falls back to a Google map if 3D can't run
+  // Fly-in map: loads only when the section gets close, falls back to a Google map if WebGL can't run
   var SHOP=[-120.565066,38.0850638], m3=document.getElementById('m3'), started=false;
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   function fallback(){
@@ -655,52 +678,35 @@ footer a:hover{color:var(--amber)}
   function hex(c,r){var pts=[],k=Math.cos(c[1]*Math.PI/180);for(var i=0;i<=12;i++){var a=i/12*2*Math.PI;pts.push([c[0]+r*Math.cos(a)/(111320*k),c[1]+r*Math.sin(a)/111320]);}return {type:'Feature',properties:{},geometry:{type:'Polygon',coordinates:[pts]}};}
   function init3D(){
     var touch=matchMedia('(pointer: coarse)').matches;
+    var START={center:[-120.5585,38.0745],zoom:12.2,pitch:0,bearing:0};
+    var END={center:SHOP,zoom:touch?17:17.6,pitch:0,bearing:0};
     var map=new maplibregl.Map({
-      container:'map3d', center:[-120.5585,38.0745], zoom:12.4, pitch:40, bearing:20, maxPitch:78, minZoom:10, maxZoom:19,
+      container:'map3d', center:START.center, zoom:START.zoom, pitch:0, bearing:0, maxPitch:0, minZoom:10, maxZoom:19,
+      dragRotate:false, pitchWithRotate:false, touchPitch:false,
       attributionControl:{compact:true}, cooperativeGestures:touch, fadeDuration:150,
       style:{version:8,
         sources:{
           sat:{type:'raster',tiles:['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'],tileSize:256,maxzoom:19,attribution:'Imagery © Esri, Maxar, Earthstar Geographics'},
-          roads:{type:'raster',tiles:['https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}'],tileSize:256,maxzoom:19},
-          dem:{type:'raster-dem',tiles:['https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'],tileSize:256,maxzoom:15,encoding:'terrarium',attribution:'Terrain: Mapzen, AWS Open Data'},
-          beacon:{type:'geojson',data:hex(SHOP,6)}
+          roads:{type:'raster',tiles:['https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}'],tileSize:256,maxzoom:19}
         },
         layers:[
           {id:'sat',type:'raster',source:'sat'},
-          {id:'roads',type:'raster',source:'roads',paint:{'raster-opacity':0.5}},
-          {id:'beacon',type:'fill-extrusion',source:'beacon',paint:{'fill-extrusion-color':'#E8A33D','fill-extrusion-height':34,'fill-extrusion-base':0,'fill-extrusion-opacity':0.8}}
-        ],
-        terrain:{source:'dem',exaggeration:1.35}
+          {id:'roads',type:'raster',source:'roads',paint:{'raster-opacity':0.5}}
+        ]
       }
     });
-    map.addControl(new maplibregl.NavigationControl({visualizePitch:true}),'top-right');
+    map.touchZoomRotate.disableRotation();
+    map.addControl(new maplibregl.NavigationControl({showCompass:false}),'top-right');
     var el=document.createElement('div'); el.className='pin';
     el.innerHTML='<b><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#E8A33D" d="M12 2.5l2.6 5.4 5.9.8-4.3 4.2 1 5.9L12 16l-5.2 2.8 1-5.9L3.5 8.7l5.9-.8z"/></svg>Liberty Auto Works</b><i></i><u></u>';
     new maplibregl.Marker({element:el,anchor:'bottom',offset:[0,7]}).setLngLat(SHOP).addTo(map);
-    var orbit=!reduce, phase='intro', visible=true, last=0, btnO=document.getElementById('btnOrbit');
-    var START={center:[-120.5585,38.0745],zoom:12.4,pitch:40,bearing:20};
-    var END={center:SHOP,zoom:touch?16.9:17.3,pitch:66,bearing:-30};
-    function setOrbit(on){orbit=on;btnO.setAttribute('aria-pressed',on);btnO.textContent=on?'Pause spin':'Spin around';}
-    function tick(t){
-      requestAnimationFrame(tick);
-      var dt=last?Math.min(t-last,50):0; last=t;
-      if(phase!=='ready'||!orbit||!visible||document.hidden||map.isMoving()) return;
-      map.setBearing(map.getBearing()-dt*0.0035);
-    }
     function flyIn(){
-      phase='flying';
-      if(reduce){map.jumpTo(END);phase='ready';return;}
-      map.flyTo(Object.assign({},END,{duration:6500,curve:1.4,essential:true}));
-      map.once('moveend',function(){phase='ready';});
+      if(reduce){map.jumpTo(END);return;}
+      map.flyTo(Object.assign({},END,{duration:5500,curve:1.5,essential:true}));
     }
-    ['dragstart','zoomstart','pitchstart','rotatestart'].forEach(function(ev){map.on(ev,function(e){ if(e.originalEvent && orbit) setOrbit(false); });});
-    map.getCanvas().addEventListener('wheel',function(){ if(orbit) setOrbit(false); },{passive:true});
-    map.once('load',function(){ document.getElementById('m3load').classList.add('done'); setTimeout(flyIn,400); requestAnimationFrame(tick); });
+    map.once('load',function(){ document.getElementById('m3load').classList.add('done'); setTimeout(flyIn,400); });
     map.on('error',function(e){ if(e && e.error) console.warn('map:',e.error.message||e.error); });
-    document.getElementById('btnFly').addEventListener('click',function(){ phase='flying'; map.stop(); map.jumpTo(START); setTimeout(flyIn,60); });
-    btnO.addEventListener('click',function(){ setOrbit(!orbit); });
-    if(reduce) setOrbit(false);
-    if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ visible=es[0].isIntersecting; }).observe(m3); }
+    document.getElementById('btnFly').addEventListener('click',function(){ map.stop(); map.jumpTo(START); setTimeout(flyIn,60); });
     window.__map3d=map;
   }
   if('IntersectionObserver' in window){
