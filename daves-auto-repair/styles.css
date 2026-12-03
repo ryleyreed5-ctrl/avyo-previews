@@ -54,7 +54,7 @@ p{margin:0 0 14px}
 .dots button{width:44px;height:44px;border:0;background:none;cursor:pointer;display:grid;place-items:center;padding:0}
 .dots button::before{content:"";width:34px;height:4px;border-radius:4px;background:rgba(255,255,255,.35);transition:background .3s}
 .dots button[aria-current=true]::before{background:var(--red2)}
-.caption{position:absolute;z-index:3;bottom:40px;left:max(5vw,18px);color:#bdb7ad;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.caption{position:absolute;z-index:3;bottom:84px;right:max(5vw,18px);text-align:right;color:#bdb7ad;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
 @media(max-width:700px){.hero::after{background:linear-gradient(0deg,rgba(8,9,10,.95) 10%,rgba(8,9,10,.55) 60%,rgba(8,9,10,.35))}.caption{display:none}.hero .wrap{justify-content:flex-end;padding-bottom:110px}}
 /* page hero */
 .phero{position:relative;padding:150px 0 70px;overflow:hidden;background:#000}
