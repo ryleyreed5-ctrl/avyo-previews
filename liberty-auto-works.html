@@ -182,10 +182,10 @@ header{position:sticky;top:0;z-index:50;background:rgba(22,44,35,.96);backdrop-f
 .towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 .towns span{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 14px;font-size:15px;font-weight:500}
 /* 3D map */
-.m3{position:relative;margin-top:36px;height:clamp(420px,62vh,600px);border-radius:18px;overflow:hidden;background:#0f1f18;box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.12)}
+.m3{position:relative;margin-top:36px;height:clamp(420px,62vh,600px);border-radius:18px;overflow:hidden;background:linear-gradient(#8DBBE2,#E9DFC9 70%);box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.12)}
 #map3d{position:absolute;inset:0}
 #map3d iframe{width:100%;height:100%;border:0;display:block}
-.m3-load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:12px;font-weight:600;color:#c9d3cd;pointer-events:none;transition:opacity .6s ease}
+.m3-load{position:absolute;inset:0;background:#0f1f18;z-index:1;display:flex;align-items:center;justify-content:center;gap:12px;font-weight:600;color:#c9d3cd;pointer-events:none;transition:opacity .6s ease}
 .m3-load.done{opacity:0}
 .spin{width:22px;height:22px;border-radius:50%;border:3px solid rgba(255,255,255,.2);border-top-color:var(--amber);animation:spin 1s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -670,33 +670,37 @@ footer a:hover{color:var(--amber)}
           {id:'roads',type:'raster',source:'roads',paint:{'raster-opacity':0.5}},
           {id:'beacon',type:'fill-extrusion',source:'beacon',paint:{'fill-extrusion-color':'#E8A33D','fill-extrusion-height':34,'fill-extrusion-base':0,'fill-extrusion-opacity':0.8}}
         ],
-        terrain:{source:'dem',exaggeration:1.35},
-        sky:{'sky-color':'#7FB2DE','horizon-color':'#E9DFC9','fog-color':'#E9DFC9','sky-horizon-blend':0.5,'horizon-fog-blend':0.6,'fog-ground-blend':0.25}
+        terrain:{source:'dem',exaggeration:1.35}
       }
     });
     map.addControl(new maplibregl.NavigationControl({visualizePitch:true}),'top-right');
     var el=document.createElement('div'); el.className='pin';
     el.innerHTML='<b><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#E8A33D" d="M12 2.5l2.6 5.4 5.9.8-4.3 4.2 1 5.9L12 16l-5.2 2.8 1-5.9L3.5 8.7l5.9-.8z"/></svg>Liberty Auto Works</b><i></i><u></u>';
     new maplibregl.Marker({element:el,anchor:'bottom',offset:[0,7]}).setLngLat(SHOP).addTo(map);
-    var orbit=!reduce, flying=false, visible=true, btnO=document.getElementById('btnOrbit');
-    function setOrbit(on){orbit=on;btnO.setAttribute('aria-pressed',on);btnO.textContent=on?'Pause spin':'Spin around';if(on)spin();else map.stop();}
-    function spin(){ if(!orbit||flying||!visible) return; map.easeTo({bearing:map.getBearing()-40,duration:9000,easing:function(t){return t}}); }
-    function flyIn(){
-      flying=true;
-      var opts={center:SHOP,zoom:touch?16.9:17.4,pitch:68,bearing:-30};
-      if(reduce){map.jumpTo(opts);flying=false;return;}
-      map.flyTo(Object.assign(opts,{duration:6500,curve:1.5,essential:true}));
-      map.once('moveend',function(){flying=false;spin();});
+    var orbit=!reduce, phase='intro', visible=true, last=0, btnO=document.getElementById('btnOrbit');
+    var START={center:[-120.5585,38.0745],zoom:12.4,pitch:40,bearing:20};
+    var END={center:SHOP,zoom:touch?16.9:17.3,pitch:66,bearing:-30};
+    function setOrbit(on){orbit=on;btnO.setAttribute('aria-pressed',on);btnO.textContent=on?'Pause spin':'Spin around';}
+    function tick(t){
+      requestAnimationFrame(tick);
+      var dt=last?Math.min(t-last,50):0; last=t;
+      if(phase!=='ready'||!orbit||!visible||document.hidden||map.isMoving()) return;
+      map.setBearing(map.getBearing()-dt*0.0035);
     }
-    map.on('moveend',function(e){ if(!flying && orbit && !e.originalEvent) spin(); });
+    function flyIn(){
+      phase='flying';
+      if(reduce){map.jumpTo(END);phase='ready';return;}
+      map.flyTo(Object.assign({},END,{duration:6500,curve:1.4,essential:true}));
+      map.once('moveend',function(){phase='ready';});
+    }
     ['dragstart','zoomstart','pitchstart','rotatestart'].forEach(function(ev){map.on(ev,function(e){ if(e.originalEvent && orbit) setOrbit(false); });});
     map.getCanvas().addEventListener('wheel',function(){ if(orbit) setOrbit(false); },{passive:true});
-    map.once('load',function(){ document.getElementById('m3load').classList.add('done'); setTimeout(flyIn,400); });
+    map.once('load',function(){ document.getElementById('m3load').classList.add('done'); setTimeout(flyIn,400); requestAnimationFrame(tick); });
     map.on('error',function(e){ if(e && e.error) console.warn('map:',e.error.message||e.error); });
-    document.getElementById('btnFly').addEventListener('click',function(){ map.stop(); map.jumpTo({center:[-120.5585,38.0745],zoom:12.4,pitch:40,bearing:20}); setTimeout(flyIn,60); });
+    document.getElementById('btnFly').addEventListener('click',function(){ phase='flying'; map.stop(); map.jumpTo(START); setTimeout(flyIn,60); });
     btnO.addEventListener('click',function(){ setOrbit(!orbit); });
     if(reduce) setOrbit(false);
-    if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ visible=es[0].isIntersecting; if(visible) spin(); else if(orbit && !flying) map.stop(); }).observe(m3); }
+    if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ visible=es[0].isIntersecting; }).observe(m3); }
     window.__map3d=map;
   }
   if('IntersectionObserver' in window){
