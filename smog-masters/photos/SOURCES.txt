@@ -1,0 +1,4 @@
+g1.jpg https://lh3.googleusercontent.com/grass-cs/AABkmLcEhdudq4nRS8nmCm1Ngd8VDJUET7gwJw9oRWJUHtmT9D0PZyeHCHi7aMTIkDsp2_LRpkYjni39_gHSEjFqVLRkLIdvVmA1Z2CF-xspOsAanFmso6knBcexS9JcqlWjL1MWtQQy
+g5.jpg https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SDAvmg5DJtgjdAMQKtsKI75HwRnHVDyz_bSq2EFE4tZ2ubASI_M-twdICKP3tqfNUTu-9AdExV4PVHqgBmbxS6jhtaJJZJOGpzkyEXifIuK_51c1mdkNkC_wOYZg_1FQdl_0Q
+g6.jpg https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SLCQeYIPWJqFvAw_gdRqFePfv_2vQ7O7UsbJfWS4L42KsYV26MNkfQWrLWevhHlkljDSkreCprGdBeZHdzbUDImT37IHF2mAOtem_hCpTQ6dnxoCr_HYOR9ykOhbOK9yQ9v-QD
+hero.jpg crop (x 0-975) of g6.jpg, removes the photographer's car mirror
