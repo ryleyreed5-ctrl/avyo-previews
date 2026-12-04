@@ -22,7 +22,8 @@ Review quote used (verbatim, first name only):
 
 ## Facts NOT used, and why
 - **More review quotes:** the Yelp listing is mixed (3.8 from 26 reviews) and I could only read the 5 reviews MapQuest shows; the other 4 are negative. I couldn't open Google reviews. So only one quote, next to the 4.7 Google rating.
-- **Photos:** the Yelp photos (bays, office, mechanic at work) are from when the shop was called "Inner-City Auto Repair & Tires" and several show that old logo. Not used, so the page has no photos.
+- **Yelp photos:** the Yelp photos (bays, office, mechanic at work) are from when the shop was called "Inner-City Auto Repair & Tires" and several show that old logo. Not used. The page now uses the shop's own Google listing photos instead (see Photos below).
+- **Google photo g1** (mechanic working on a Challenger): shows a readable customer license plate, so it was skipped and the file deleted. URL is still in `photos/SOURCES.txt` line 1.
 - **RepairPal license number 314839:** couldn't confirm it on the state BAR/DCA lookup (bot-protected). Left out.
 - **RepairPal 4.8 / 15 reviews, MapQuest 4 / 26:** used only the Google rating given in the task.
 - **Years in business:** the LLC was filed Sept 2, 2025 (bizprofile.net, from CA Secretary of State data), but the shop operated earlier under other names. No year claim made.
@@ -34,6 +35,11 @@ Review quote used (verbatim, first name only):
 ## Heads-up for Ryley
 - The shop has been renamed. A Yelp reviewer says "Inner-City Auto Repair & Tires (now renamed as Prime Time Auto)", and MapQuest's description still calls it "Stallions Auto Repair & Tires". The Yelp listing is titled "Prime Time Auto".
 - Yelp reviews are mixed (complaints about price increases). Google is much stronger (4.7 / 235), so the site leans on Google.
+
+## Photos
+From the shop's own Google listing, stored in `photos/` (URLs in `photos/SOURCES.txt`), no hotlinking:
+- `g3.jpg` (storefront with AAA Approved Auto Repair sign, car on a lift): hero background behind a violet overlay, and in the "Our shop" strip in the Find us section.
+- `g2.jpg` (technician with an engine on a hoist; a phone screenshot, so the strip crops off its black bars and corner icon): "Our shop" strip.
 
 ## Email
 None found. Checked AAA, RepairPal, Snap Finance, MapQuest/Yelp, bizprofile.net and Waze. No Facebook page or BBB profile found. **Email: ""**

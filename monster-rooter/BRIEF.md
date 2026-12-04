@@ -37,8 +37,14 @@ If Ryley can confirm the discount and swamp-cooler work with the owner (or from 
 - **Homeyou service tags** (well pump replacement, frozen pipes, garbage disposal, sewage leak): unclaimed, auto-generated listing. Left out.
 - **SepticCosts 206 reviews, VerifiedNode 20/100 score**: unreliable aggregators. Left out.
 - **Gilbert / Gil**: named in several reviews as the plumber who did the work. Not used as a staff name in our own copy (only inside verbatim quotes), because no listing says who he is.
-- **Business photos**: Yelp has a few photos (one is a business card) but nothing confirmed as the business's own job photos. No photos used; the art is all SVG.
+- **Yelp photos**: Yelp has a few photos (one is a business card) but nothing confirmed as the business's own job photos. Not used. The page now uses the business's own Google listing photos (see Photos below).
+- **Google photo g3** (swamp cooler on a roof): skipped and file deleted, because swamp cooler work was removed from the page in the audit. It's a job photo on the business's own Google listing, so it may confirm swamp cooler work; Ryley can decide. URL kept in `photos/SOURCES.txt` line 3.
 - **Years in business**: license issued Nov 2021 (BBB: "Business Started 11/23/2021"). Not featured; it's not a selling point yet.
+
+## Photos
+From the business's own Google listing, stored in `photos/` (URLs in `photos/SOURCES.txt`), no hotlinking:
+- `g2.jpg` (Navien tankless water heater install): hero background behind a charcoal overlay. Chosen over g1 because g1 is only 414x414 px, too small for a full-width hero.
+- `g1.jpg` (tankless water heater install) and `g4.jpg` (pressure regulator on new copper pipe): "Our work" strip in the services section.
 
 ## Email
 

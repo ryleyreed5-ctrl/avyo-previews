@@ -61,7 +61,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(238,244,230,.95);backdro
 @media(max-width:470px){.brand small{display:none}.nav .btn span{display:none}.nav .btn{padding:11px 13px}}
 
 /* hero: valley fields + gauge */
-.hero{position:relative;color:#fff;background:linear-gradient(180deg,#123222 0%,#1b4a31 60%,#245d3b 100%);overflow:hidden}
+.hero{position:relative;color:#fff;background-color:#123222;background-image:linear-gradient(90deg,rgba(18,50,34,.92) 0%,rgba(18,50,34,.84) 55%,rgba(27,74,49,.6) 100%),url(photos/g1.jpg);background-size:cover;background-position:center,50% 60%;background-repeat:no-repeat;overflow:hidden}
 .rows{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:150px;display:block;z-index:1}
 .hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding-top:66px;padding-bottom:150px}
 .badge{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 14px;font-weight:600;font-size:.88rem}
@@ -76,7 +76,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(238,244,230,.95);backdro
 .needle{transform-origin:200px 200px;transform:rotate(-80deg);animation:sweep 1.6s cubic-bezier(.2,.9,.25,1.15) .3s forwards}
 @keyframes sweep{to{transform:rotate(52deg)}}
 @media(prefers-reduced-motion:reduce){.needle{animation:none;transform:rotate(52deg)}}
-@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:26px;padding-top:46px;padding-bottom:130px}.gauge{max-width:340px}}
+@media(max-width:900px){.hero{background-image:linear-gradient(180deg,rgba(18,50,34,.86),rgba(27,74,49,.86)),url(photos/g1.jpg)}.hero .wrap{grid-template-columns:1fr;gap:26px;padding-top:46px;padding-bottom:130px}.gauge{max-width:340px}}
 
 /* strip */
 .strip{background:var(--card);border-bottom:1px solid var(--line)}
@@ -98,11 +98,11 @@ section{padding:84px 0}
 .step.fix .dot{background:var(--pass);color:var(--ink)}
 .step h3{font-size:1.2rem}
 .step p{color:var(--muted);margin-top:4px}
-.sign{position:relative;border-radius:var(--r);overflow:hidden;background:#d9d9d2;border:6px solid var(--card);box-shadow:0 26px 50px -30px rgba(22,38,28,.6);max-width:380px;justify-self:center;width:100%}
-.sign img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.sign{position:relative;border-radius:var(--r);overflow:hidden;background:#d9d9d2;border:6px solid var(--card);box-shadow:0 26px 50px -30px rgba(22,38,28,.6);max-width:460px;justify-self:center;width:100%}
+.sign img{width:100%;height:auto;aspect-ratio:768/489;object-fit:cover;object-position:50% 60%}
 .sign figcaption{background:var(--field);color:#fff;padding:11px 14px;font-size:.88rem;font-weight:600;line-height:1.45}
 .sign figcaption b{color:var(--pass)}
-@media(max-width:860px){.smog-grid{grid-template-columns:1fr}.sign{max-width:300px}}
+@media(max-width:860px){.smog-grid{grid-template-columns:1fr}.sign{max-width:460px}}
 
 /* services */
 .svc-wrap{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -253,7 +253,7 @@ footer b,footer a{color:#fff}
       </div>
     </div>
     <figure class="sign">
-      <img src="https://s3-media4.fl.yelpcdn.com/bphoto/ZngWLhcr3fFC2I-bcsu4WQ/o.jpg" alt="State of California Licensed Smog Check Inspection and Repair Station sign at Advanced Auto &amp; Smog" width="750" height="1000" loading="lazy">
+      <img src="photos/g1.jpg" alt="The Advanced Auto &amp; Smog shop with both bay doors open and a classic car parked out front" width="768" height="489" loading="lazy">
       <figcaption>Licensed by the <b>Bureau of Automotive Repair</b>, station #254066</figcaption>
     </figure>
   </div>
