@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>T &amp; M Automotive | Family Auto Repair in Lancaster, CA</title>
+<meta name="description" content="Family-owned auto repair in Lancaster for over 35 years. Engines, brakes, A/C, transmissions and maintenance for all makes and models. 4.4 stars from 226 Google reviews. Call (661) 949-8338.">
+<meta property="og:title" content="T &amp; M Automotive · Lancaster (sample design)">
+<meta property="og:description" content="A free sample website made for T &amp; M Automotive by Ryley Reed.">
+<meta property="og:image" content="https://ryleyreed5-ctrl.github.io/avyo-previews/t-m-automotive/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://ryleyreed5-ctrl.github.io/avyo-previews/t-m-automotive/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#f6ead2; --cream2:#efdcb9; --card:#fff8ea; --ink:#2e1b10; --muted:#6c5443; --line:#e2cda6;
+  --rust:#b44a16; --rust-d:#a2410f; --mustard:#e4a928; --brown:#5b3520; --brown-d:#2e1b10; --sand:#f2c77a;
+  --r:14px; --max:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{font-family:"Archivo",system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+h1,h2{font-family:"Shrikhand",Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:.005em}
+h2{font-size:clamp(2rem,4.8vw,3rem)}
+h3{font-weight:800;line-height:1.2}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--rust-d);margin-bottom:12px}
+.kicker::before{content:"";width:34px;height:9px;flex:none;background:linear-gradient(180deg,var(--rust) 0 33%,var(--mustard) 33% 66%,var(--brown) 66%)}
+.lead{color:var(--muted);font-size:1.08rem;max-width:620px;margin-top:12px}
+:focus-visible{outline:3px solid var(--mustard);outline-offset:3px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:800;font-size:1rem;letter-spacing:.02em;text-decoration:none;border-radius:999px;padding:15px 26px;border:3px solid var(--brown-d);transition:transform .15s,box-shadow .15s;cursor:pointer}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-rust{background:var(--rust);color:#fff8ea;box-shadow:4px 4px 0 var(--brown-d)}
+.btn-rust:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--brown-d)}
+.btn-rust:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--brown-d)}
+.btn-plain{background:var(--card);color:var(--ink);box-shadow:4px 4px 0 var(--brown-d)}
+.btn-plain:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--brown-d)}
+
+.sample{background:var(--brown-d);color:var(--sand);font-size:.82rem;font-weight:700;text-align:center;padding:7px 14px}
+
+header{position:sticky;top:0;z-index:50;background:rgba(246,234,210,.95);backdrop-filter:blur(10px);border-bottom:3px solid var(--brown-d)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.badge{width:48px;height:48px;flex:none}
+.brand b{display:block;font:400 1.4rem/1 "Shrikhand",serif;color:var(--rust-d)}
+.brand small{display:block;font-size:.7rem;color:var(--muted);margin-top:4px;letter-spacing:.14em;text-transform:uppercase;font-weight:800}
+.links{display:flex;gap:24px}
+.links a{text-decoration:none;font-weight:700;font-size:.94rem;color:var(--muted)}
+.links a:hover{color:var(--ink)}
+.nav .btn{padding:10px 18px;font-size:.95rem;box-shadow:3px 3px 0 var(--brown-d)}
+@media(max-width:880px){.links{display:none}}
+@media(max-width:460px){.brand small{display:none}.nav .btn span{display:none}.nav .btn{padding:10px 13px}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--cream)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:24px;align-items:center;padding-top:64px;padding-bottom:150px}
+.tag{display:inline-flex;align-items:center;gap:10px;border:2px solid var(--brown-d);background:var(--card);border-radius:999px;padding:6px 14px;font-weight:800;font-size:.84rem;letter-spacing:.06em;text-transform:uppercase}
+.tag i{width:10px;height:10px;border-radius:50%;background:var(--rust)}
+.hero h1{font-size:clamp(2.6rem,6.6vw,4.6rem);color:var(--brown-d);margin-top:18px;max-width:13ch}
+.hero h1 em{font-style:normal;color:var(--rust)}
+.hero p.sub{font-size:1.14rem;max-width:540px;margin-top:16px;color:var(--muted)}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.stars{display:flex;align-items:center;gap:10px;margin-top:26px;font-weight:700}
+.stars span{color:var(--rust);letter-spacing:2px;font-size:1.1rem}
+.sunset{width:100%;max-width:470px;justify-self:end;display:block}
+.stripes{position:absolute;left:0;right:0;bottom:0;width:100%;height:130px;z-index:1;display:block}
+@media(max-width:820px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:44px;padding-bottom:110px;gap:10px}
+  .sunset{max-width:330px;justify-self:center;margin-top:10px}
+  .stripes{height:90px}
+}
+
+/* trust */
+.trust{background:var(--brown-d);color:var(--cream)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.trust div{padding:22px 18px;border-right:1px solid rgba(246,234,210,.18)}
+.trust div:last-child{border-right:0}
+.trust b{display:block;font:400 1.55rem/1.15 "Shrikhand",serif;color:var(--mustard)}
+.trust span{font-size:.9rem;color:#e2d2b5}
+@media(max-width:760px){.trust .wrap{grid-template-columns:1fr 1fr}.trust div:nth-child(2){border-right:0}.trust div:nth-child(-n+2){border-bottom:1px solid rgba(246,234,210,.18)}}
+
+section{padding:86px 0}
+@media(max-width:600px){section{padding:62px 0}}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:38px}
+.svc{background:var(--card);border:2px solid var(--brown-d);border-radius:var(--r);padding:20px 20px 20px 22px;box-shadow:5px 5px 0 var(--cream2);position:relative;overflow:hidden}
+.svc::after{content:"";position:absolute;right:-20px;top:16px;width:70px;height:12px;transform:rotate(-35deg);background:linear-gradient(180deg,var(--rust) 0 33%,var(--mustard) 33% 66%,var(--brown) 66%);opacity:.9}
+.svc h3{font-size:1.12rem;padding-right:34px}
+.svc p{color:var(--muted);margin-top:6px;font-size:.97rem}
+@media(max-width:900px){.svc-grid{grid-template-columns:1fr 1fr}}@media(max-width:560px){.svc-grid{grid-template-columns:1fr}}
+.makes{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.makes b{font-weight:800;margin-right:4px}
+.makes span{border:2px dashed var(--line);border-radius:999px;padding:5px 13px;font-weight:700;font-size:.9rem;color:var(--muted)}
+.note{margin-top:20px;color:var(--muted)}
+.note a{color:var(--rust-d);font-weight:800}
+
+/* stripe divider */
+.rule{display:block;width:100%;height:26px}
+
+/* why */
+.why{background:var(--rust);color:#fff8ea;position:relative;overflow:hidden}
+.why h2{color:#fff8ea}
+.why .lead{color:#fff1d6}
+.why .kicker{color:#fff1d6}
+.why .kicker::before{background:linear-gradient(180deg,#fff1d6 0 33%,var(--mustard) 33% 66%,var(--brown-d) 66%)}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:38px}
+.why-grid div{background:rgba(46,27,16,.18);border:2px solid rgba(255,248,234,.35);border-radius:var(--r);padding:22px}
+.why-grid h3{font-size:1.18rem;color:#fff1d6}
+.why-grid p{margin-top:6px;color:#fde8d4}
+.why-grid .n{font:400 2rem/1 "Shrikhand",serif;color:var(--mustard);display:block;margin-bottom:8px}
+
+/* reviews */
+.rev-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:end}
+.score{background:var(--mustard);border:3px solid var(--brown-d);border-radius:50%;width:170px;height:170px;display:grid;place-content:center;text-align:center;box-shadow:5px 5px 0 var(--brown-d);transform:rotate(-6deg)}
+.score .big{font:400 3rem/1 "Shrikhand",serif;color:var(--brown-d)}
+.score .st{color:var(--brown-d);letter-spacing:2px}
+.score small{display:block;font-weight:800;font-size:.74rem;color:var(--brown-d);max-width:110px;margin:2px auto 0;line-height:1.25}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+blockquote{background:var(--card);border:2px solid var(--brown-d);border-radius:var(--r);padding:24px;box-shadow:5px 5px 0 var(--mustard)}
+blockquote .st{color:var(--rust);letter-spacing:2px}
+blockquote p{font-size:1.04rem}
+blockquote::before{content:"\201C";display:block;font:400 3rem/.8 "Shrikhand",serif;color:var(--rust);margin-bottom:6px}
+blockquote footer{margin-top:14px;font-weight:800;color:var(--muted);font-size:.9rem}
+.revnote{margin-top:24px;color:var(--muted)}
+.revnote a{color:var(--rust-d);font-weight:800}
+@media(max-width:900px){.quotes{grid-template-columns:1fr}.rev-top{grid-template-columns:1fr}.score{justify-self:start;width:160px;height:160px}}
+
+/* visit */
+.visit{background:var(--cream2)}
+.visit-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;margin-top:36px}
+.box{background:var(--card);border:2px solid var(--brown-d);border-radius:var(--r);padding:26px}
+.box h3{font-size:1.25rem}
+.box p{color:var(--muted);margin-top:6px}
+table{width:100%;border-collapse:collapse;margin-top:10px}
+td{padding:9px 0;border-bottom:1px dashed var(--line);font-weight:600}
+td:last-child{text-align:right}
+tr.off td{color:var(--muted);font-weight:400}
+.box .btn{margin-top:18px}
+.pay{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pay span{background:var(--cream);border:1px solid var(--line);border-radius:8px;padding:5px 11px;font-weight:700;font-size:.88rem}
+@media(max-width:820px){.visit-grid{grid-template-columns:1fr}}
+
+/* form */
+.req-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:start}
+form{background:var(--card);border:3px solid var(--brown-d);border-radius:18px;padding:26px;display:grid;gap:14px;box-shadow:8px 8px 0 var(--rust)}
+label{display:grid;gap:6px;font-weight:800;font-size:.92rem}
+input,select,textarea{font:inherit;font-weight:400;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--rust);box-shadow:0 0 0 3px rgba(196,83,28,.18)}
+textarea{min-height:86px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{width:100%;margin-top:4px}
+.done{display:none;background:#fdf0d4;border:2px solid var(--mustard);border-radius:10px;padding:14px;font-weight:800;color:var(--brown)}
+.callbox{margin-top:24px;display:grid;gap:8px}
+.callbox a.tel{font:400 2.2rem/1 "Shrikhand",serif;color:var(--rust-d);text-decoration:none}
+.callbox span{color:var(--muted);font-weight:600}
+@media(max-width:820px){.req-grid{grid-template-columns:1fr}}
+@media(max-width:460px){.two{grid-template-columns:1fr}}
+
+.foot{background:var(--brown-d);color:#e2d2b5;padding:0 0 112px;font-size:.93rem}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;padding-top:34px}
+.foot b{color:var(--sand);font-family:"Shrikhand",serif;font-weight:400;font-size:1.08rem}
+.foot a{color:var(--sand)}
+@media(min-width:761px){.foot{padding-bottom:36px}}
+
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;padding:10px 12px calc(12px + env(safe-area-inset-bottom,0px));background:rgba(46,27,16,.97);border-top:4px solid var(--mustard)}
+.callbar a{flex:1;padding:14px;border-color:#fff1d6;box-shadow:none}
+@media(max-width:760px){.callbar{display:flex}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="sample">Sample design by Ryley Reed. Not the official site.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="T &amp; M Automotive, home">
+      <svg class="badge" viewBox="0 0 48 48" aria-hidden="true">
+        <defs><clipPath id="badgeclip"><circle cx="24" cy="24" r="22.5"/></clipPath></defs>
+        <circle cx="24" cy="24" r="22.5" fill="#e4a928"/>
+        <g clip-path="url(#badgeclip)"><path d="M0 27h48v4H0z" fill="#c4531c"/><path d="M0 31h48v3.5H0z" fill="#5b3520"/></g>
+        <circle cx="24" cy="24" r="22.5" fill="none" stroke="#2e1b10" stroke-width="3"/>
+        <text x="24" y="24.5" text-anchor="middle" font-family="Shrikhand, Georgia, serif" font-size="13" fill="#2e1b10">T&amp;M</text>
+      </svg>
+      <span><b>T &amp; M Automotive</b><small>Auto repair · Lancaster, CA</small></span>
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="#services">Services</a><a href="#why">Why us</a><a href="#reviews">Reviews</a><a href="#visit">Hours</a><a href="#request">Request service</a>
+    </nav>
+    <a class="btn btn-rust" href="tel:+16619498338"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>(661) 949-8338</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="tag"><i></i>Family-owned · 35+ years</span>
+      <h1>Keeping the Aerospace Valley <em>rolling.</em></h1>
+      <p class="sub">Honest auto repair on Pondera Street in Lancaster. Engines, brakes, A/C, transmissions and everyday maintenance, for all makes and models. Give us a call or bring it by.</p>
+      <div class="ctas">
+        <a class="btn btn-rust" href="tel:+16619498338"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (661) 949-8338</a>
+        <a class="btn btn-plain" href="#request">Request service</a>
+      </div>
+      <div class="stars"><span aria-hidden="true">★★★★☆</span>4.4 stars from 226 Google reviews</div>
+    </div>
+    <!-- retro banded sunset over the high desert, with a jet streaking past: a nod to the Aerospace Valley -->
+    <svg class="sunset" viewBox="0 0 460 360" role="img" aria-label="Retro striped sunset over desert hills with a jet flying past">
+      <defs><clipPath id="sun"><circle cx="230" cy="250" r="160"/></clipPath><clipPath id="arch"><path d="M40 344 V230 A190 190 0 0 1 420 230 V344 Z"/></clipPath></defs>
+      <path d="M50 354 V240 A190 190 0 0 1 430 240 V354 Z" fill="#2e1b10"/>
+      <path d="M40 344 V230 A190 190 0 0 1 420 230 V344 Z" fill="#fff8ea"/>
+      <g clip-path="url(#arch)">
+      <g clip-path="url(#sun)">
+        <rect x="60" y="80" width="340" height="60" fill="#e4a928"/>
+        <rect x="60" y="140" width="340" height="40" fill="#e08a24"/>
+        <rect x="60" y="180" width="340" height="36" fill="#c4531c"/>
+        <rect x="60" y="216" width="340" height="40" fill="#a2410f"/>
+        <g fill="#fff8ea"><rect x="60" y="150" width="340" height="6"/><rect x="60" y="186" width="340" height="8"/><rect x="60" y="222" width="340" height="10"/></g>
+      </g>
+      <path d="M0 262 L60 236 L104 248 L150 214 L196 240 L238 226 L282 246 L330 208 L380 236 L420 222 L460 240 V360 H0Z" fill="#5b3520"/>
+      <path d="M0 296 C90 276 170 290 250 284 S390 270 460 282 V360 H0Z" fill="#2e1b10"/>
+      <!-- joshua tree -->
+      <g stroke="#2e1b10" stroke-width="6" stroke-linecap="round" fill="none"><path d="M88 290 v-46 M88 262 l-14 -12 M88 256 l12 -14 M74 250 l-4 -10 M100 242 l5 -9"/></g>
+      <g fill="#2e1b10"><circle cx="70" cy="238" r="6"/><circle cx="105" cy="231" r="6"/><circle cx="88" cy="244" r="5"/></g>
+      </g>
+      <path d="M40 344 V230 A190 190 0 0 1 420 230 V344 Z" fill="none" stroke="#2e1b10" stroke-width="4"/>
+      <!-- contrails in racing-stripe colors -->
+      <g stroke-linecap="round" fill="none">
+        <path d="M20 96 Q170 78 300 58" stroke="#c4531c" stroke-width="7"/>
+        <path d="M20 108 Q170 90 302 69" stroke="#e4a928" stroke-width="7"/>
+        <path d="M20 120 Q170 102 304 80" stroke="#5b3520" stroke-width="7"/>
+      </g>
+      <!-- delta-wing jet -->
+      <g transform="translate(300 40) rotate(-9)">
+        <path d="M0 30 L78 22 C88 21 94 24 96 28 C94 32 88 35 78 34 Z" fill="#2e1b10"/>
+        <path d="M24 30 L56 0 L66 0 L54 30Z" fill="#2e1b10"/>
+        <path d="M24 30 L56 58 L66 58 L54 31Z" fill="#2e1b10"/>
+        <path d="M6 29 L14 14 L20 14 L18 29Z" fill="#2e1b10"/>
+        <path d="M80 25 C86 25 90 27 91 28 C88 29 84 29 80 29Z" fill="#f2c77a"/>
+      </g>
+    </svg>
+  </div>
+  <!-- signature: 70s racing stripes sweeping across the bottom -->
+  <svg class="stripes" viewBox="0 0 1440 130" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 40 H760 C860 40 900 110 1000 110 H1440 V130 H0Z" fill="#c4531c"/>
+    <path d="M0 64 H740 C840 64 880 130 980 130 H1440 V130 H0Z" fill="#e4a928"/>
+    <path d="M0 88 H720 C800 88 830 130 880 130 H0Z" fill="#5b3520"/>
+  </svg>
+</section>
+
+<div class="trust" aria-label="At a glance">
+  <div class="wrap">
+    <div><b>35+ years</b><span>Family-owned in Lancaster</span></div>
+    <div><b>4.4 ★</b><span>226 Google reviews</span></div>
+    <div><b>BAR #248793</b><span>Licensed auto repair dealer</span></div>
+    <div><b>Mon–Fri</b><span>8:00 AM – 6:00 PM</span></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <span class="kicker">What we work on</span>
+    <h2>From oil changes to engine work.</h2>
+    <p class="lead">Routine maintenance or a tricky problem. Bring it to T &amp; M.</p>
+    <div class="svc-grid">
+      <div class="svc"><h3>Engine repair &amp; diagnostics</h3><p>Check engine light, rough running, drivability problems. We track down the cause.</p></div>
+      <div class="svc"><h3>Brake service</h3><p>Squeaks, grinding or a soft pedal. Inspection and repair.</p></div>
+      <div class="svc"><h3>Oil changes &amp; maintenance</h3><p>Oil, belts, hoses and filters. The stuff that keeps a car going.</p></div>
+      <div class="svc"><h3>Tune-ups</h3><p>Regular tune-ups to keep your engine running right.</p></div>
+      <div class="svc"><h3>A/C &amp; heating</h3><p>Antelope Valley summers are no joke. We fix car A/C and heat.</p></div>
+      <div class="svc"><h3>Electrical systems</h3><p>Dead batteries, charging problems and electrical diagnosis.</p></div>
+      <div class="svc"><h3>Transmission service</h3><p>Slipping, hard shifts or just due for service.</p></div>
+      <div class="svc"><h3>Suspension &amp; alignment</h3><p>Shocks, struts, control arms and alignment.</p></div>
+      <div class="svc"><h3>Pre-purchase inspections</h3><p>Buying a used car? Have us look it over first.</p></div>
+    </div>
+    <div class="makes"><b>All makes &amp; models, domestic and import:</b><span>Ford</span><span>Chevy</span><span>Dodge</span><span>Toyota</span><span>Honda</span><span>Nissan</span><span>Hyundai</span><span>Kia</span><span>Subaru</span><span>Mazda</span><span>VW</span><span>Lexus</span><span>Mercedes</span><span>Audi</span><span>BMW</span></div>
+    <p class="note">Don't see your problem? Call <a href="tel:+16619498338">(661) 949-8338</a> and ask.</p>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <span class="kicker">Why T &amp; M</span>
+    <h2>The family shop on Pondera Street.</h2>
+    <p class="lead">No corporate chain, no call center. A family-owned local shop that treats you like a neighbor.</p>
+    <div class="why-grid">
+      <div><span class="n">35+</span><h3>Years in business</h3><p>Fixing Antelope Valley cars since the late '80s.</p></div>
+      <div><span class="n">J</span><h3>Owner-run</h3><p>Owned by Jorge Fajardo and run like a family business.</p></div>
+      <div><span class="n">✓</span><h3>State licensed</h3><p>Registered with the California Bureau of Automotive Repair, #248793.</p></div>
+      <div><span class="n">✦</span><h3>Easy to visit</h3><p>Wheelchair accessible shop. Cash, credit and debit cards accepted.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="rev-top">
+      <div>
+        <span class="kicker">From our customers</span>
+        <h2>What Lancaster says about us.</h2>
+        <p class="lead">A few words from Google reviews.</p>
+      </div>
+      <div class="score"><div class="big">4.4</div><div class="st" aria-label="4.4 out of 5 stars">★★★★☆</div><small>226 Google reviews</small></div>
+    </div>
+    <div class="quotes">
+      <blockquote><p>These guy are great! They shoot straight and are there to try and help you.</p><footer>Linda · Google</footer></blockquote>
+      <blockquote><p>George &amp; Charles was such a great help they fixed my AC within a hour and was very nice and reliable.</p><footer>Ericca · Google</footer></blockquote>
+      <blockquote><p>Jorge is great guy his auto shop is the best I've been too</p><footer>John · Google</footer></blockquote>
+    </div>
+    <p class="revnote">Read all 226 reviews on <a href="https://www.google.com/maps/place/?q=place_id:ChIJLyZXWr5awoAR8RX0SAWJo7U" target="_blank" rel="noopener">Google Maps →</a></p>
+  </div>
+</section>
+
+<svg class="rule" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><rect y="0" width="1440" height="8" fill="#c4531c"/><rect y="9" width="1440" height="8" fill="#e4a928"/><rect y="18" width="1440" height="8" fill="#5b3520"/></svg>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <span class="kicker">Hours &amp; location</span>
+    <h2>Come see us on Pondera.</h2>
+    <div class="visit-grid">
+      <div class="box">
+        <h3>Shop hours</h3>
+        <table>
+          <tr><td>Monday – Friday</td><td>8:00 AM – 6:00 PM</td></tr>
+          <tr class="off"><td>Saturday</td><td>Closed</td></tr>
+          <tr class="off"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+        <div class="pay"><span>Cash</span><span>Credit</span><span>Debit</span></div>
+      </div>
+      <div class="box">
+        <h3>T &amp; M Automotive</h3>
+        <p>227 W Pondera St<br>Lancaster, CA 93534</p>
+        <p><a href="tel:+16619498338" style="font-weight:800;color:var(--ink)">(661) 949-8338</a></p>
+        <a class="btn btn-rust" href="https://www.google.com/maps/place/?q=place_id:ChIJLyZXWr5awoAR8RX0SAWJo7U" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Get directions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="request">
+  <div class="wrap req-grid">
+    <div>
+      <span class="kicker">Request service</span>
+      <h2>What's your car doing?</h2>
+      <p class="lead">Tell us what's going on and we'll call you back to set up a time. Need us now? Calling is fastest.</p>
+      <div class="callbox">
+        <a class="tel" href="tel:+16619498338">(661) 949-8338</a>
+        <span>Mon–Fri 8:00 AM – 6:00 PM · 227 W Pondera St, Lancaster</span>
+      </div>
+    </div>
+    <form id="f" novalidate>
+      <div class="two">
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      </div>
+      <label>What do you need?
+        <select name="need"><option>Check engine light / diagnostics</option><option>Brakes</option><option>Oil change or maintenance</option><option>A/C or heating</option><option>Transmission</option><option>Electrical / battery</option><option>Suspension or alignment</option><option>Pre-purchase inspection</option><option>Something else</option></select>
+      </label>
+      <label>Year, make &amp; what it's doing<textarea name="msg" placeholder="e.g. 2014 Camry, A/C blowing warm"></textarea></label>
+      <label>Preferred day<input name="day" type="date"></label>
+      <button class="btn btn-rust" type="submit">Send request</button>
+      <p class="done" id="done" role="status">Preview only: on your live site this goes straight to your phone and email.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <svg class="rule" viewBox="0 0 1440 26" preserveAspectRatio="none" aria-hidden="true"><rect y="0" width="1440" height="8" fill="#c4531c"/><rect y="9" width="1440" height="8" fill="#e4a928"/><rect y="18" width="1440" height="8" fill="#5b3520"/></svg>
+  <div class="wrap">
+    <span><b>T &amp; M Automotive</b> · 227 W Pondera St, Lancaster, CA 93534 · <a href="tel:+16619498338">(661) 949-8338</a> · BAR #248793</span>
+    <span>Sample design by Ryley Reed</span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-rust" href="tel:+16619498338"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call (661) 949-8338</a>
+</div>
+
+<script>
+document.getElementById('f').addEventListener('submit', function (e) { e.preventDefault(); document.getElementById('done').style.display = 'block'; });
+</script>
+</body>
+</html>
