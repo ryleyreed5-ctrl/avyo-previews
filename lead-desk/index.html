@@ -7,290 +7,337 @@
 <meta name="description" content="Every call your crew missed, with the job details, ready to call back.">
 <meta name="theme-color" content="#14181f">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Lead Desk">
 <meta name="robots" content="noindex">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f4f5f7;--card:#fff;--ink:#14181f;--soft:#5b6472;--line:#e3e6eb;--top:#14181f;--brand:#f0602f;--go:#1d9a5b;--go-ink:#fff;
---em:#d92d20;--em-bg:#fdecea;--hot:#e0620e;--hot-bg:#fff1e6;--warm:#b7791f;--warm-bg:#fdf6e3;--cold:#667085;--cold-bg:#f0f2f5;--pro:#6941c6;--pro-bg:#f2edfd}
-@media (prefers-color-scheme:dark){:root{--bg:#0d1015;--card:#171b22;--ink:#eef0f3;--soft:#9aa3b2;--line:#262c36;--top:#0a0c10;--em-bg:#3a1513;--hot-bg:#3a2010;--warm-bg:#33280f;--cold-bg:#20252e;--pro-bg:#251b3d}}
+/* Lead Desk tokens: one ink, one brand orange, one action green; score colours only on lead badges */
+:root{--bg:#f4f5f7;--card:#fff;--ink:#14181f;--soft:#5b6472;--faint:#8a93a3;--line:#e3e6eb;--top:#14181f;--brand:#f0602f;--go:#1d9a5b;--r:16px;
+--em:#d92d20;--em-bg:#fdecea;--hot:#d1580b;--hot-bg:#fff1e6;--warm:#a16a12;--warm-bg:#fdf6e3;--cold:#5b6472;--cold-bg:#eef0f3;--pro:#6941c6;--pro-bg:#f2edfd;
+--sh:0 1px 2px rgba(16,24,40,.06),0 1px 3px rgba(16,24,40,.04)}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1015;--card:#161a21;--ink:#eef0f3;--soft:#a3acba;--faint:#7c8595;--line:#272d37;--top:#0a0c10;--em-bg:#3a1513;--hot-bg:#3a2010;--warm-bg:#33280f;--cold-bg:#20252e;--pro-bg:#251b3d;--sh:none}}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.45 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
-button{font:inherit;cursor:pointer}
+body{background:var(--bg);color:var(--ink);font:16px/1.45 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button{font:inherit;cursor:pointer;color:inherit}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+[hidden]{display:none!important}
+.view{min-height:100vh;min-height:100dvh}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
 
-/* top bar */
-.top{background:var(--top);color:#fff;padding:calc(14px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left));position:sticky;top:0;z-index:5}
-.row1{display:flex;align-items:center;gap:12px;max-width:720px;margin:0 auto}
-.logo{width:40px;height:40px;flex:none;border-radius:10px}
+<style>
+#boot{display:grid;place-items:center;background:var(--top)}
+#boot img{width:64px;height:64px;animation:breathe 1.6s ease-in-out infinite}
+@keyframes breathe{50%{opacity:.55;transform:scale(.96)}}
+</style>
+<section id="boot" class="view"><img src="icon.svg" alt="Loading Lead Desk"></section>
+
+<style>
+#signin{display:flex;flex-direction:column;background:var(--top);color:#fff}
+.si-hero{flex:1;display:flex;flex-direction:column;justify-content:center;padding:calc(40px + env(safe-area-inset-top)) 24px 24px;max-width:460px;width:100%;margin:0 auto}
+.si-mark{display:flex;align-items:center;gap:12px;margin-bottom:40px}
+.si-mark img{width:52px;height:52px}
+.si-mark b{font-size:20px;display:block;line-height:1.2}
+.si-mark span{font-size:14px;color:#aab2bf}
+.si-hero h1{font-size:34px;line-height:1.1;margin:0 0 12px;letter-spacing:-.01em;text-wrap:balance}
+.si-hero p{color:#c4cad4;margin:0 0 28px;font-size:17px}
+.gbtn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;height:54px;border-radius:14px;border:0;background:#fff;color:#1f1f1f;font-size:17px;font-weight:600;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.gbtn svg{width:22px;height:22px}
+.gbtn:disabled{opacity:.7}
+.trust{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px;color:#c4cad4;font-size:15px}
+.trust li{display:flex;gap:10px;align-items:flex-start}
+.trust svg{flex:none;width:20px;height:20px;color:#3ccf8e;margin-top:1px}
+.si-err{background:#3a1513;color:#ffb4ab;border-radius:12px;padding:10px 12px;font-size:14px;margin-top:14px}
+.si-foot{padding:18px 24px calc(18px + env(safe-area-inset-bottom));text-align:center;color:#8a93a3;font-size:13px}
+.si-foot a{color:#c4cad4}
+</style>
+<section id="signin" class="view" hidden>
+  <div class="si-hero">
+    <div class="si-mark"><img src="icon.svg" alt=""><div><b>Lead Desk</b><span>by Avyo</span></div></div>
+    <h1>Every call you missed, ready to call back.</h1>
+    <p>Sign in to see the jobs your phone line took for you.</p>
+    <button class="gbtn" id="google" type="button">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.7c4.3-4 6.9-9.9 6.9-17.1z"/><path fill="#FBBC05" d="M10.6 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C1 16.6 0 20.2 0 24s1 7.4 2.7 10.7l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.7c-2.1 1.4-4.8 2.3-8.5 2.3-6.2 0-11.5-4.1-13.4-9.8l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg>
+      Continue with Google</button>
+    <div class="si-err" id="siErr" hidden></div>
+    <ul class="trust">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Private to your company. Only the Google accounts you approve can see your leads.</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>No new password to remember. Google handles the sign-in.</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Every lead is saved, so nothing gets lost.</li>
+    </ul>
+  </div>
+  <div class="si-foot">Need help? Call Avyo at <a href="tel:+12098014891">209-801-4891</a></div>
+</section>
+
+<section id="noaccess" class="view" hidden style="display:grid;place-items:center;padding:24px">
+  <div style="max-width:420px;text-align:center">
+    <img src="icon.svg" alt="" style="width:56px;height:56px;margin-bottom:16px">
+    <h1 style="font-size:24px;margin:0 0 8px">This account isn’t linked yet</h1>
+    <p style="color:var(--soft);margin:0 0 6px">You’re signed in as <b id="naEmail"></b>.</p>
+    <p style="color:var(--soft);margin:0 0 22px">Ask Avyo to add this Google account to your Lead Desk, or sign in with the account you gave us.</p>
+    <a href="tel:+12098014891" style="display:flex;align-items:center;justify-content:center;height:50px;border-radius:14px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none;margin-bottom:10px">Call Avyo · 209-801-4891</a>
+    <button type="button" class="signout" style="width:100%;height:50px;border-radius:14px;border:1px solid var(--line);background:var(--card);font-weight:600">Use a different account</button>
+  </div>
+</section>
+
+<style>
+.top{background:var(--top);color:#fff;padding:calc(12px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left));position:sticky;top:0;z-index:5}
+.row1{display:flex;align-items:center;gap:12px;max-width:760px;margin:0 auto}
+.logo{width:40px;height:40px;flex:none}
 .who{flex:1}
 .co{font-weight:700;font-size:18px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sub{font-size:13px;color:#aab2bf;display:flex;align-items:center;gap:6px}
 .dot{width:8px;height:8px;border-radius:50%;background:#8a93a3;flex:none}
-.dot.on{background:#22c27a;box-shadow:0 0 0 0 rgba(34,194,122,.6);animation:pulse 2.4s infinite}
+.dot.on{background:#22c27a;animation:pulse 2.4s infinite}
 .dot.off{background:#f5a524}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,194,122,.55)}70%{box-shadow:0 0 0 8px rgba(34,194,122,0)}100%{box-shadow:0 0 0 0 rgba(34,194,122,0)}}
-.bell{background:#252b35;border:0;color:#fff;border-radius:10px;height:40px;padding:0 12px;display:flex;align-items:center;gap:6px;font-size:14px;font-weight:600}
-.bell svg{width:18px;height:18px}
-.tabs{display:flex;gap:4px;max-width:720px;margin:14px auto 0}
+.me{width:40px;height:40px;border-radius:50%;border:2px solid #2b323d;background:#2b323d;color:#fff;font-weight:700;padding:0;overflow:hidden;flex:none}
+.me img{width:100%;height:100%;object-fit:cover}
+.tabs{display:flex;max-width:760px;margin:12px auto 0}
 .tab{flex:1;background:none;border:0;color:#aab2bf;padding:10px 0 12px;font-size:15px;font-weight:600;border-bottom:3px solid transparent}
 .tab[aria-selected=true]{color:#fff;border-color:var(--brand)}
 .tab b{display:inline-block;min-width:22px;padding:0 6px;margin-left:6px;border-radius:11px;background:#2b323d;color:#fff;font-size:12px;line-height:20px}
 .tab[aria-selected=true] b{background:var(--brand)}
-</style>
-</head>
-<body>
-<header class="top">
-  <div class="row1">
-    <img class="logo" src="icon.svg" alt="">
-    <div class="who">
-      <div class="co" id="co">Lead Desk</div>
-      <div class="sub"><span class="dot" id="dot"></span><span id="status">Connecting…</span></div>
-    </div>
-    <button class="bell" id="bell" type="button" aria-label="Phone alerts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>Alerts</button>
-  </div>
-  <div class="tabs" role="tablist">
-    <button class="tab" role="tab" data-v="new" aria-selected="true">To call<b id="nNew">0</b></button>
-    <button class="tab" role="tab" data-v="done" aria-selected="false">Called<b id="nDone">0</b></button>
-    <button class="tab" role="tab" data-v="all" aria-selected="false">All<b id="nAll">0</b></button>
-  </div>
-</header>
-
-<style>
-main{max-width:720px;margin:0 auto;padding:16px max(14px,env(safe-area-inset-left)) calc(40px + env(safe-area-inset-bottom))}
+main{max-width:760px;margin:0 auto;padding:16px max(14px,env(safe-area-inset-left)) calc(40px + env(safe-area-inset-bottom))}
 .sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:16px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-.stat .n{font-size:26px;font-weight:700;line-height:1.1}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;box-shadow:var(--sh)}
+.stat .n{font-size:26px;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
 .stat .l{font-size:13px;color:var(--soft)}
 .stat.em .n{color:var(--em)}
-.lead{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:12px;overflow:hidden;box-shadow:0 1px 2px rgba(16,24,40,.05)}
+.day{font-size:13px;font-weight:600;color:var(--soft);margin:18px 4px 8px}
+.day:first-child{margin-top:0}
+</style>
+<div id="app" class="view" hidden>
+  <header class="top">
+    <div class="row1">
+      <img class="logo" src="icon.svg" alt="">
+      <div class="who">
+        <div class="co" id="co">Lead Desk</div>
+        <div class="sub"><span class="dot" id="dot"></span><span id="status">Connecting…</span></div>
+      </div>
+      <button class="me" id="meBtn" type="button" aria-label="Account"></button>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" data-v="new" aria-selected="true">To call<b id="nNew">0</b></button>
+      <button class="tab" role="tab" data-v="called" aria-selected="false">Called<b id="nDone">0</b></button>
+      <button class="tab" role="tab" data-v="all" aria-selected="false">All<b id="nAll">0</b></button>
+    </div>
+  </header>
+  <main>
+    <section class="sum" aria-label="Summary">
+      <div class="stat"><div class="n" id="sToday">0</div><div class="l">Leads today</div></div>
+      <div class="stat em"><div class="n" id="sEm">0</div><div class="l">Emergencies open</div></div>
+      <div class="stat"><div class="n" id="sOpen">0</div><div class="l">Still to call</div></div>
+    </section>
+    <section id="list" aria-live="polite"></section>
+    <p style="text-align:center;font-size:13px;color:var(--faint);padding-top:16px">Lead Desk by <a href="https://avyo.net" style="color:var(--faint)">Avyo</a> · Help: <a href="tel:+12098014891" style="color:var(--faint)">209-801-4891</a></p>
+  </main>
+</div>
+
+<style>
+.lead{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin-bottom:12px;overflow:hidden;box-shadow:var(--sh)}
 .lead.isnew{animation:arrive .6s ease-out}
 @keyframes arrive{from{transform:translateY(-8px);opacity:0}to{transform:none;opacity:1}}
 .lead.em{border-color:var(--em);box-shadow:0 0 0 1px var(--em)}
-.lead.done{opacity:.72}
+.lead.done .lb,.lead.done .lh{opacity:.7}
+.open{display:block;width:100%;text-align:left;background:none;border:0;padding:0}
 .lh{padding:14px 16px 0;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.badge{font-size:12px;font-weight:700;letter-spacing:.02em;padding:3px 9px;border-radius:999px;white-space:nowrap}
-.b-EMERGENCY{background:var(--em-bg);color:var(--em)}
-.b-HOT{background:var(--hot-bg);color:var(--hot)}
-.b-WARM{background:var(--warm-bg);color:var(--warm)}
-.b-COLD{background:var(--cold-bg);color:var(--cold)}
-.b-ROOFER{background:var(--pro-bg);color:var(--pro)}
+.badge{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;white-space:nowrap;display:inline-block}
+.b-EMERGENCY{background:var(--em-bg);color:var(--em)}.b-HOT{background:var(--hot-bg);color:var(--hot)}.b-WARM{background:var(--warm-bg);color:var(--warm)}.b-COLD{background:var(--cold-bg);color:var(--cold)}.b-ROOFER{background:var(--pro-bg);color:var(--pro)}
 .when{margin-left:auto;font-size:13px;color:var(--soft);white-space:nowrap}
 .lb{padding:8px 16px 12px}
 .nm{font-size:19px;font-weight:700;line-height:1.25}
-.pr{margin-top:4px;font-size:16px}
-.ad{text-decoration:none;margin-top:6px;font-size:15px;color:var(--soft);display:flex;gap:6px;align-items:flex-start}
+.pr{margin-top:3px}
+.ad{margin-top:6px;font-size:15px;color:var(--soft);display:flex;gap:6px}
 .ad svg{flex:none;width:16px;height:16px;margin-top:3px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .chip{font-size:13px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:3px 8px;color:var(--soft)}
 .chip b{color:var(--ink);font-weight:600}
-.note{margin-top:10px;font-size:14px;background:var(--bg);border-radius:10px;padding:8px 10px}
 .acts{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.9fr) minmax(0,1.3fr);gap:8px;padding:0 16px 14px}
 .btn{height:46px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:600;font-size:15px;display:flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;white-space:nowrap}
 .btn svg{width:18px;height:18px;flex:none}
-.btn.call{background:var(--go);border-color:var(--go);color:var(--go-ink)}
-.lf{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding:6px 8px 6px 16px}
+.btn.call{background:var(--go);border-color:var(--go);color:#fff}
+.btn[aria-disabled=true]{color:var(--faint)}
+.lf{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding:4px 8px 4px 16px}
 .num{font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums}
-.mark{background:none;border:0;color:var(--ink);font-weight:600;font-size:14px;padding:10px 10px;border-radius:10px;display:flex;align-items:center;gap:6px}
+.mark{background:none;border:0;font-weight:600;font-size:14px;padding:12px 10px;border-radius:10px;display:flex;align-items:center;gap:6px}
 .mark svg{width:18px;height:18px}
 .mark.undo{color:var(--soft)}
-.lf>span:last-child{display:flex;align-items:center}
-.copy{background:none;border:0;color:var(--soft);font-size:14px;padding:10px;border-radius:10px}
 .empty{text-align:center;padding:48px 20px;color:var(--soft)}
-.empty svg{width:64px;height:64px;margin-bottom:10px;opacity:.7}
+.empty svg{width:64px;height:64px;margin-bottom:10px;opacity:.6}
 .empty h2{color:var(--ink);font-size:19px;margin:0 0 6px}
 .empty p{margin:0 auto;max-width:34ch}
-.foot{text-align:center;font-size:13px;color:var(--soft);padding:20px 0 0}
-.foot a{color:var(--soft)}
-.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,120px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;font-weight:600;transition:transform .25s,visibility .25s;z-index:20;max-width:90vw;visibility:hidden}
-.toast.show{transform:translate(-50%,0);visibility:visible}
 @media(max-width:400px){.acts{grid-template-columns:1fr 1fr}.acts .call{grid-column:1/-1}.stat .n{font-size:22px}}
 </style>
-<main>
-  <section class="sum" aria-label="Summary">
-    <div class="stat"><div class="n" id="sToday">0</div><div class="l">Leads today</div></div>
-    <div class="stat em"><div class="n" id="sEm">0</div><div class="l">Emergencies open</div></div>
-    <div class="stat"><div class="n" id="sOpen">0</div><div class="l">Still to call</div></div>
-  </section>
-  <section id="list" aria-live="polite"></section>
-  <p class="foot">Lead Desk by <a href="https://avyo.net">Avyo</a> · Help: <a href="tel:+12098014891">209-801-4891</a></p>
-</main>
 
 <style>
 .sheet{position:fixed;inset:0;background:rgba(10,12,16,.55);display:none;align-items:flex-end;justify-content:center;z-index:30}
 .sheet.open{display:flex}
-.panel{background:var(--card);color:var(--ink);width:100%;max-width:520px;border-radius:20px 20px 0 0;padding:22px 20px calc(22px + env(safe-area-inset-bottom));max-height:90vh;overflow:auto}
-.panel h2{margin:0 0 6px;font-size:20px}
-.panel p{margin:0 0 12px;color:var(--soft)}
-.panel ol{padding-left:20px;margin:0 0 14px}
-.panel li{margin-bottom:8px}
-.code{display:flex;gap:8px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:6px 0 2px}
-.code code{flex:1;font-size:14px;overflow-wrap:anywhere}
-.pbtn{height:46px;border-radius:12px;border:0;background:var(--ink);color:var(--bg);font-weight:600;width:100%;margin-top:6px}
-.pbtn.alt{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
-.sm{height:34px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:600;font-size:13px}
+.panel{background:var(--card);color:var(--ink);width:100%;max-width:560px;border-radius:20px 20px 0 0;padding:8px 20px calc(20px + env(safe-area-inset-bottom));max-height:92vh;overflow:auto;animation:up .22s ease-out}
+@keyframes up{from{transform:translateY(30px);opacity:.4}}
+.grab{width:40px;height:5px;border-radius:3px;background:var(--line);margin:4px auto 14px}
+.panel h2{margin:8px 0 2px;font-size:22px;line-height:1.2}
+.dl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px 12px;margin:16px 0;font-size:15px}
+.dl dt{color:var(--soft)}
+.dl dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+.big{display:grid;gap:10px;margin-top:8px}
+.big .btn{height:52px;font-size:16px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pbtn{height:50px;border-radius:14px;border:1px solid var(--line);background:var(--card);font-weight:600;width:100%}
+.pbtn.dark{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.acct{display:flex;align-items:center;gap:12px;margin:8px 0 16px}
+.acct img,.acct .av{width:48px;height:48px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-weight:700;flex:none}
+.acct small{display:block;color:var(--soft)}
+.tip{background:var(--bg);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--soft);margin-bottom:12px}
+.tip b{color:var(--ink)}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,120px);visibility:hidden;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;font-weight:600;transition:transform .25s,visibility .25s;z-index:40;max-width:90vw}
+.toast.show{transform:translate(-50%,0);visibility:visible}
 </style>
-<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shT">
+<div class="sheet" id="detail" role="dialog" aria-modal="true" aria-labelledby="dName"><div class="panel" id="dBody"></div></div>
+<div class="sheet" id="account" role="dialog" aria-modal="true" aria-labelledby="aT">
   <div class="panel">
-    <h2 id="shT">Get every lead on your phone</h2>
-    <p>Your phone line sends each lead the moment the call ends. Set this up once:</p>
-    <ol>
-      <li><b>Keep this page on your home screen.</b> In Safari tap Share, then “Add to Home Screen”. On Android tap the ⋮ menu, then “Add to Home screen”.</li>
-      <li><b>Turn on instant alerts.</b> Install the free <a href="https://ntfy.sh/app" target="_blank" rel="noopener">ntfy</a> app, tap +, and add your private lead channel:
-        <div class="code"><code id="chan"></code><button class="sm" type="button" id="copyChan">Copy</button></div>
-        Each alert has a button to call the homeowner back.</li>
-    </ol>
-    <button class="pbtn" type="button" id="browserAlerts">Also alert me in this browser</button>
-    <button class="pbtn alt" type="button" id="closeSheet">Done</button>
+    <div class="grab"></div>
+    <h2 id="aT">Account</h2>
+    <div class="acct" id="acct"></div>
+    <div class="tip"><b>Keep Lead Desk on your home screen.</b> iPhone: tap Share, then “Add to Home Screen”. Android: tap ⋮, then “Add to Home screen”.</div>
+    <div class="tip"><b>Instant phone alerts.</b> Install the free ntfy app, tap +, and add your alert channel: <b id="chan">ask Avyo</b>. Each alert has a button to call the homeowner back.</div>
+    <button class="pbtn signout" type="button">Sign out</button>
+    <button class="pbtn" type="button" style="margin-top:10px" data-close>Close</button>
   </div>
 </div>
 <div class="toast" id="toast" role="status"></div>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <script>
 {
-const qs = new URLSearchParams(location.search);
-const TOPIC = (qs.get('c') || 'avyo-roof-leads-aababceab473').replace(/[^A-Za-z0-9_-]/g, '');
-const CO = (qs.get('co') || 'Avyo Roofing Demo').slice(0, 60);
-const KEY = 'ld:' + TOPIC;
+const SB_URL = 'https://hotclpewswackvlebfcc.supabase.co';
+const SB_KEY = 'sb_publishable_n7LJvehr21UEGG_t8Md0mA_tVuaGAql';
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const load = (k, d) => { try { return JSON.parse(localStorage.getItem(KEY + k)) || d; } catch { return d; } };
-const save = (k, v) => { try { localStorage.setItem(KEY + k, JSON.stringify(v)); } catch {} };
+const show = id => { for (const v of ['boot','signin','noaccess','app']) $(v).hidden = v !== id; };
 
-let leads = load(':leads', {});
-let done = load(':done', {});
-let view = 'new';
-let fresh = new Set();
-let booted = false;
-
-$('co').textContent = CO;
-document.title = CO + ' · Lead Desk';
-$('chan').textContent = TOPIC;
+let sb, user, client, leads = new Map(), view = 'new', fresh = new Set(), chan;
 
 const ICON = {
   call: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>',
   text: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>',
   nav: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 22 2l-9 19-2-8z"/></svg>',
-  map: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>',
+  pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>',
   check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>',
   house: '<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 32 32 12l24 20"/><path d="M16 28v24h32V28"/><path d="M27 52V40h10v12"/></svg>'
 };
-
-// Turn one alert into a lead
-function parse(m) {
-  const t = m.title || '';
-  let score = 'WARM', who = '';
-  const tm = t.match(/^\s*(EMERGENCY|HOT|WARM|COLD)\b[^:]*:\s*(.*)$/i);
-  if (tm) { score = tm[1].toUpperCase(); who = tm[2]; }
-  else if (/^\s*ROOFER INTERESTED/i.test(t)) { score = 'ROOFER'; who = t.replace(/^\s*ROOFER INTERESTED:?\s*/i, ''); }
-  else who = t;
-  const f = {};
-  for (const line of String(m.message || '').split(/\r?\n/)) {
-    const mm = line.match(/^\s*([A-Za-z ]{2,20}):\s*(.+)$/);
-    if (mm) f[mm[1].trim().toLowerCase()] = mm[2].trim();
-  }
-  let digits = '';
-  if (m.click && /^tel:/i.test(m.click)) digits = m.click.replace(/\D/g, '');
-  if (!digits && f.phone) digits = f.phone.replace(/\D/g, '');
-  if (digits.length === 10) digits = '1' + digits;
-  const clean = v => (v && !/^not given$/i.test(v) && !/^none$/i.test(v)) ? v : '';
-  return {
-    id: m.id, time: m.time || Math.floor(Date.now() / 1000), score,
-    name: clean(f.name) || who.split(',')[0] || 'Caller',
-    town: who.includes(',') ? who.split(',').slice(1).join(',').trim() : '',
-    phone: digits, address: clean(f.address), problem: clean(f.problem),
-    roof: clean(f.roof), insurance: clean(f.insurance), timing: clean(f.timing),
-    notes: clean(f.notes), company: clean(f.company), raw: m.message || ''
-  };
-}
-
-const prettyPhone = d => d.length === 11 ? `(${d.slice(1,4)}) ${d.slice(4,7)}-${d.slice(7)}` : d;
-function when(sec) {
-  const d = new Date(sec * 1000), now = new Date(), diff = (now - d) / 60000;
-  if (diff < 1) return 'Just now';
-  if (diff < 60) return Math.floor(diff) + ' min ago';
-  const time = d.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
-  if (d.toDateString() === now.toDateString()) return 'Today ' + time;
-  const y = new Date(now); y.setDate(now.getDate() - 1);
-  if (d.toDateString() === y.toDateString()) return 'Yesterday ' + time;
-  return d.toLocaleDateString([], { month: 'short', day: 'numeric' }) + ' ' + time;
-}
 const LABEL = { EMERGENCY: 'Emergency', HOT: 'Hot lead', WARM: 'Warm lead', COLD: 'Cold lead', ROOFER: 'Roofer interested' };
 const rank = l => l.score === 'EMERGENCY' ? 0 : l.score === 'HOT' ? 1 : 2;
+const ts = l => new Date(l.created_at).getTime();
+const prettyPhone = d => d && d.length === 11 ? `(${d.slice(1,4)}) ${d.slice(4,7)}-${d.slice(7)}` : (d || '');
+const dirUrl = a => 'https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=' + encodeURIComponent(a);
+function when(t) {
+  const d = new Date(t), mins = (Date.now() - d) / 60000;
+  if (mins < 1) return 'Just now';
+  if (mins < 60) return Math.floor(mins) + ' min ago';
+  return d.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+}
+function dayLabel(t) {
+  const d = new Date(t), now = new Date(), y = new Date(now); y.setDate(now.getDate() - 1);
+  if (d.toDateString() === now.toDateString()) return 'Today';
+  if (d.toDateString() === y.toDateString()) return 'Yesterday';
+  return d.toLocaleDateString([], { weekday: 'long', month: 'short', day: 'numeric' });
+}
+function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('show'), 2200); }
+
+function actions(l, big) {
+  const call = l.phone ? `<a class="btn call" href="tel:+${esc(l.phone)}">${ICON.call}Call back</a>` : `<span class="btn" aria-disabled="true">No number</span>`;
+  const text = l.phone ? `<a class="btn" href="sms:+${esc(l.phone)}">${ICON.text}Text</a>` : `<span class="btn" aria-disabled="true">${ICON.text}Text</span>`;
+  const dir = l.address ? `<a class="btn" href="${esc(dirUrl(l.address))}" target="_blank" rel="noopener">${ICON.nav}Directions</a>` : `<span class="btn" aria-disabled="true">${ICON.nav}No address</span>`;
+  return big ? `<div class="big">${call}<div class="row2">${text}${dir}</div></div>` : `<div class="acts">${call}${text}${dir}</div>`;
+}
 
 function card(l) {
-  const isDone = !!done[l.id];
-  const chips = [['Roof', l.roof], ['Insurance', l.insurance], ['Inspection', l.timing], ['Company', l.company]]
-    .filter(c => c[1]).map(c => `<span class="chip">${esc(c[0])}: <b>${esc(c[1])}</b></span>`).join('');
-  const tel = l.phone ? 'tel:+' + l.phone : '';
-  const maps = l.address ? 'https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=' + encodeURIComponent(l.address) : '';
-  return `<article class="lead${l.score === 'EMERGENCY' && !isDone ? ' em' : ''}${isDone ? ' done' : ''}${fresh.has(l.id) ? ' isnew' : ''}" data-id="${esc(l.id)}">
-    <div class="lh"><span class="badge b-${esc(l.score)}">${esc(LABEL[l.score] || l.score)}</span><span class="when">${esc(when(l.time))}</span></div>
-    <div class="lb">
-      <div class="nm">${esc(l.name)}${l.town ? ' · ' + esc(l.town) : ''}</div>
-      ${l.problem ? `<div class="pr">${esc(l.problem)}</div>` : ''}
-      ${l.address ? `<a class="ad" href="${esc(maps)}" target="_blank" rel="noopener">${ICON.map}<span>${esc(l.address)}</span></a>` : ''}
-      ${chips ? `<div class="chips">${chips}</div>` : ''}
-      ${l.notes ? `<div class="note">${esc(l.notes)}</div>` : ''}
-    </div>
-    <div class="acts">
-      ${tel ? `<a class="btn call" href="${esc(tel)}">${ICON.call}Call back</a><a class="btn" href="sms:+${esc(l.phone)}">${ICON.text}Text</a>` : `<span class="btn" aria-disabled="true">No number</span><span></span>`}
-      ${maps ? `<a class="btn" href="${esc(maps)}" target="_blank" rel="noopener">${ICON.nav}Directions</a>` : '<span></span>'}
-    </div>
+  const done = l.status === 'called';
+  const chips = [['Roof', l.roof], ['Insurance', l.insurance], ['Inspection', l.timing]].filter(c => c[1])
+    .map(c => `<span class="chip">${esc(c[0])}: <b>${esc(c[1])}</b></span>`).join('');
+  return `<article class="lead${l.score === 'EMERGENCY' && !done ? ' em' : ''}${done ? ' done' : ''}${fresh.has(l.id) ? ' isnew' : ''}">
+    <button class="open" type="button" data-open="${esc(l.id)}" aria-label="Open lead for ${esc(l.name)}">
+      <div class="lh"><span class="badge b-${esc(l.score)}">${esc(LABEL[l.score] || l.score)}</span><span class="when">${esc(when(l.created_at))}</span></div>
+      <div class="lb">
+        <div class="nm">${esc(l.name || 'Caller')}${l.town ? ' · ' + esc(l.town) : ''}</div>
+        ${l.problem ? `<div class="pr">${esc(l.problem)}</div>` : ''}
+        ${l.address ? `<div class="ad">${ICON.pin}<span>${esc(l.address)}</span></div>` : ''}
+        ${chips ? `<div class="chips">${chips}</div>` : ''}
+      </div>
+    </button>
+    ${actions(l)}
     <div class="lf"><span class="num">${esc(prettyPhone(l.phone))}</span>
-      <span><button class="copy" type="button" data-copy="${esc(l.id)}">Copy</button>
-      <button class="mark${isDone ? ' undo' : ''}" type="button" data-done="${esc(l.id)}">${isDone ? 'Move back' : ICON.check + 'Called'}</button></span></div>
+      <button class="mark${done ? ' undo' : ''}" type="button" data-done="${esc(l.id)}">${done ? 'Move back' : ICON.check + 'Called'}</button></div>
   </article>`;
 }
 
 function render() {
-  const all = Object.values(leads);
-  const open = all.filter(l => !done[l.id]);
+  const all = [...leads.values()];
+  const open = all.filter(l => l.status !== 'called');
   const today = new Date().toDateString();
   $('nNew').textContent = open.length;
   $('nDone').textContent = all.length - open.length;
   $('nAll').textContent = all.length;
-  $('sToday').textContent = all.filter(l => new Date(l.time * 1000).toDateString() === today).length;
+  $('sToday').textContent = all.filter(l => new Date(l.created_at).toDateString() === today).length;
   $('sEm').textContent = open.filter(l => l.score === 'EMERGENCY').length;
   $('sOpen').textContent = open.length;
-  let list = view === 'new' ? open : view === 'done' ? all.filter(l => done[l.id]) : all;
-  list = list.slice().sort((a, b) => view === 'new' ? (rank(a) - rank(b) || b.time - a.time) : b.time - a.time);
-  $('list').innerHTML = list.length ? list.map(card).join('') : `<div class="empty">${ICON.house}
-    <h2>${view === 'done' ? 'Nothing marked called yet' : view === 'new' ? 'All caught up' : 'No leads yet'}</h2>
-    <p>${view === 'done' ? 'Tap “Called” on a lead after you reach the homeowner.' : 'When your line answers a call, the job shows up here within seconds.'}</p></div>`;
+  let list = view === 'new' ? open : view === 'called' ? all.filter(l => l.status === 'called') : all;
+  if (view === 'new') {
+    list.sort((a, b) => rank(a) - rank(b) || ts(b) - ts(a));
+    $('list').innerHTML = list.map(card).join('');
+  } else {
+    list.sort((a, b) => ts(b) - ts(a));
+    let last = '', html = '';
+    for (const l of list) { const d = dayLabel(l.created_at); if (d !== last) { html += `<h3 class="day">${esc(d)}</h3>`; last = d; } html += card(l); }
+    $('list').innerHTML = html;
+  }
+  if (!list.length) $('list').innerHTML = `<div class="empty">${ICON.house}<h2>${view === 'called' ? 'Nothing marked called yet' : view === 'new' ? 'All caught up' : 'No leads yet'}</h2>
+    <p>${view === 'called' ? 'Tap “Called” on a lead after you reach the homeowner.' : 'When your line answers a call, the job shows up here within seconds.'}</p></div>`;
   fresh.clear();
 }
 
-function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('show'), 2200); }
-
-function add(m, live) {
-  if (!m || m.event !== 'message' || !m.id || leads[m.id]) return;
-  const l = parse(m);
-  leads[l.id] = l;
-  if (live) {
-    fresh.add(l.id);
-    toast('New ' + (LABEL[l.score] || 'lead').toLowerCase() + ': ' + l.name);
-    try { if (Notification.permission === 'granted' && document.hidden) new Notification((LABEL[l.score] || 'New lead') + ' · ' + l.name, { body: l.problem || l.address || '', icon: 'icon-192.png', tag: l.id }); } catch {}
-  }
+function openLead(id) {
+  const l = leads.get(id); if (!l) return;
+  const done = l.status === 'called';
+  const fmt = o => new Date(o).toLocaleString([], { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+  const rows = [['Phone', prettyPhone(l.phone)], ['Address', l.address], ['Problem', l.problem], ['Roof', l.roof], ['Insurance', l.insurance], ['Inspection', l.timing], ['Company', l.company], ['Notes', l.notes],
+    ['Came in', fmt(l.created_at)], ['Called', done && l.called_at ? fmt(l.called_at) : '']]
+    .filter(r => r[1]).map(r => `<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join('');
+  $('dBody').innerHTML = `<div class="grab"></div>
+    <span class="badge b-${esc(l.score)}">${esc(LABEL[l.score] || l.score)}</span>
+    <h2 id="dName">${esc(l.name || 'Caller')}${l.town ? ' · ' + esc(l.town) : ''}</h2>
+    <dl class="dl">${rows}</dl>
+    ${actions(l, true)}
+    <button class="pbtn${done ? '' : ' dark'}" type="button" style="margin-top:10px" data-done="${esc(l.id)}">${done ? 'Move back to To call' : 'Mark as called'}</button>
+    <button class="pbtn" type="button" style="margin-top:10px" data-close>Close</button>`;
+  $('detail').classList.add('open');
+  if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
+}
+function closeSheets() {
+  document.querySelectorAll('.sheet.open').forEach(s => s.classList.remove('open'));
+  if (location.hash) history.replaceState(null, '', location.pathname);
 }
 
-async function backfill() {
-  try {
-    const r = await fetch(`https://ntfy.sh/${TOPIC}/json?poll=1&since=all`);
-    const txt = await r.text();
-    for (const line of txt.split('\n')) { if (line.trim()) { try { add(JSON.parse(line), false); } catch {} } }
-    save(':leads', leads);
-  } catch {}
-  render();
+async function setCalled(id) {
+  const l = leads.get(id); if (!l) return;
+  const next = l.status === 'called' ? { status: 'new', called_at: null } : { status: 'called', called_at: new Date().toISOString() };
+  const before = { status: l.status, called_at: l.called_at };
+  Object.assign(l, next); render();
+  if ($('detail').classList.contains('open')) openLead(id);
+  const { error } = await sb.from('leads').update(next).eq('id', id);
+  if (error) { Object.assign(l, before); render(); toast('Couldn’t save. Check your connection.'); }
+  else toast(next.status === 'called' ? 'Marked as called' : 'Moved back to To call');
 }
 
 function setStatus(on) {
@@ -298,52 +345,82 @@ function setStatus(on) {
   $('status').textContent = on ? 'Live · answering your calls' : 'Reconnecting…';
 }
 
-function live() {
-  let es;
-  try { es = new EventSource(`https://ntfy.sh/${TOPIC}/sse`); } catch { setStatus(false); return; }
-  es.onopen = () => setStatus(true);
-  es.onerror = () => setStatus(false);
-  es.onmessage = e => { try { const m = JSON.parse(e.data); if (!leads[m.id]) { add(m, booted); save(':leads', leads); render(); } } catch {} };
+async function loadLeads() {
+  const { data, error } = await sb.from('leads').select('*').order('created_at', { ascending: false }).limit(500);
+  if (error) { toast('Couldn’t load leads'); return; }
+  leads = new Map(data.map(l => [l.id, l]));
+  render();
 }
 
+function subscribe() {
+  if (chan) sb.removeChannel(chan);
+  chan = sb.channel('leads-live')
+    .on('postgres_changes', { event: '*', schema: 'public', table: 'leads' }, p => {
+      const l = p.new;
+      if (p.eventType === 'INSERT' && l && l.client_id === client.id) {
+        leads.set(l.id, l); fresh.add(l.id); render();
+        toast('New ' + (LABEL[l.score] || 'lead').toLowerCase() + ': ' + (l.name || 'Caller'));
+        try { if (document.hidden && Notification.permission === 'granted') new Notification((LABEL[l.score] || 'New lead') + ' · ' + (l.name || ''), { body: l.problem || l.address || '', icon: 'icon-192.png', tag: l.id }); } catch {}
+      } else if (p.eventType === 'UPDATE' && l && leads.has(l.id)) { leads.set(l.id, l); render(); }
+    })
+    .subscribe(s => setStatus(s === 'SUBSCRIBED'));
+}
+
+async function enter(session) {
+  user = session.user;
+  const meta = user.user_metadata || {};
+  const { data, error } = await sb.from('clients').select('id, company, ntfy_topic').limit(1);
+  if (error || !data || !data.length) { $('naEmail').textContent = user.email || ''; show('noaccess'); return; }
+  client = data[0];
+  $('co').textContent = client.company;
+  document.title = client.company + ' · Lead Desk';
+  if (client.ntfy_topic) $('chan').textContent = client.ntfy_topic;
+  const initial = esc((meta.full_name || user.email || '?').trim()[0].toUpperCase());
+  const av = meta.avatar_url ? `<img src="${esc(meta.avatar_url)}" alt="" referrerpolicy="no-referrer">` : '';
+  $('meBtn').innerHTML = av || initial;
+  $('acct').innerHTML = `${av || `<span class="av">${initial}</span>`}<div><b>${esc(meta.full_name || 'Signed in')}</b><small>${esc(user.email || '')}</small><small>${esc(client.company)}</small></div>`;
+  show('app');
+  await loadLeads();
+  subscribe();
+  const h = location.hash.slice(1);
+  if (h && leads.has(h)) openLead(h);
+}
+
+document.addEventListener('click', e => {
+  const o = e.target.closest('[data-open]'); if (o) { openLead(o.dataset.open); return; }
+  const d = e.target.closest('[data-done]'); if (d) { setCalled(d.dataset.done); return; }
+  if (e.target.closest('[data-close]') || e.target.classList.contains('sheet')) { closeSheets(); return; }
+  if (e.target.closest('.signout')) { sb.auth.signOut().then(() => location.replace(location.pathname)); }
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheets(); });
 document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => {
   view = t.dataset.v;
   document.querySelectorAll('.tab').forEach(x => x.setAttribute('aria-selected', x === t));
   render(); window.scrollTo({ top: 0 });
 }));
-
-$('list').addEventListener('click', async e => {
-  const d = e.target.closest('[data-done]');
-  if (d) {
-    const id = d.dataset.done;
-    if (done[id]) { delete done[id]; toast('Moved back to To call'); } else { done[id] = Date.now(); toast('Marked as called'); }
-    save(':done', done); render(); return;
-  }
-  const c = e.target.closest('[data-copy]');
-  if (c) {
-    const l = leads[c.dataset.copy]; if (!l) return;
-    const txt = [`${LABEL[l.score] || ''}: ${l.name}${l.town ? ', ' + l.town : ''}`, l.raw].join('\n');
-    try { await navigator.clipboard.writeText(txt); toast('Lead copied'); } catch { toast('Copy not available here'); }
-  }
+$('meBtn').addEventListener('click', () => $('account').classList.add('open'));
+$('google').addEventListener('click', async () => {
+  $('google').disabled = true;
+  const { error } = await sb.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + location.pathname, queryParams: { prompt: 'select_account' } } });
+  if (error) { $('google').disabled = false; $('siErr').textContent = 'Google sign-in isn’t available right now. Please try again in a minute.'; $('siErr').hidden = false; }
 });
+document.addEventListener('visibilitychange', () => { if (!document.hidden && client) loadLeads(); });
+setInterval(() => { if (client) render(); }, 60000);
 
-const sheet = $('sheet');
-$('bell').addEventListener('click', () => sheet.classList.add('open'));
-$('closeSheet').addEventListener('click', () => sheet.classList.remove('open'));
-sheet.addEventListener('click', e => { if (e.target === sheet) sheet.classList.remove('open'); });
-document.addEventListener('keydown', e => { if (e.key === 'Escape') sheet.classList.remove('open'); });
-$('copyChan').addEventListener('click', async () => { try { await navigator.clipboard.writeText(TOPIC); toast('Channel copied'); } catch { toast('Copy not available here'); } });
-$('browserAlerts').addEventListener('click', async () => {
+(async () => {
   try {
-    if (!('Notification' in window)) { toast('This browser can’t show alerts'); return; }
-    const p = await Notification.requestPermission();
-    toast(p === 'granted' ? 'Browser alerts on while this page is open' : 'Alerts were not allowed');
-  } catch { toast('This browser can’t show alerts'); }
-});
-
-setInterval(render, 60000);
-render();
-backfill().then(() => { booted = true; live(); });
+    if (!window.supabase) throw new Error('offline');
+    sb = window.supabase.createClient(SB_URL, SB_KEY, { auth: { flowType: 'pkce', persistSession: true, autoRefreshToken: true, detectSessionInUrl: true } });
+    const p = new URLSearchParams(location.search);
+    if (p.get('error_description')) { $('siErr').textContent = p.get('error_description'); $('siErr').hidden = false; }
+    const { data } = await sb.auth.getSession();
+    if (location.search) history.replaceState(null, '', location.pathname + location.hash);
+    if (data.session) await enter(data.session); else show('signin');
+    sb.auth.onAuthStateChange((ev, s) => { if (ev === 'SIGNED_IN' && s && !client) enter(s); if (ev === 'SIGNED_OUT') show('signin'); });
+  } catch {
+    show('signin'); $('siErr').textContent = 'Can’t reach Lead Desk. Check your internet connection and reload.'; $('siErr').hidden = false;
+  }
+})();
 }
 </script>
 </body>
