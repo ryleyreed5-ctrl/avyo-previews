@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AJ Mobile Mechanic LLC · Mobile Mechanic in Raton, NM · (575) 707-8085</title>
+<meta name="description" content="AJ Mobile Mechanic LLC comes to you in Raton, NM and the surrounding area. Roadside repairs, radiators, brakes, tires, exhaust, diesel and semi work. Open 24 hours. Rated 4.8 on Google. Call (575) 707-8085.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0c;--bg2:#131416;--card:#18191c;--line:#2a2c30;--red:#d7141a;--red2:#b30f14;--silver:#c9ccd1;--mut:#9a9ea6;--txt:#f1f2f4;--gold:#f5b400}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip;padding-bottom:76px}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;text-transform:uppercase;line-height:1;margin:0;letter-spacing:.3px}
+h2{font-size:clamp(34px,5vw,52px)}
+h2 em{font-style:italic;color:var(--red)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.demo{background:var(--gold);color:#1b1400;text-align:center;font-size:13px;padding:6px 12px;font-weight:600}
+.kicker{display:inline-block;font:700 13px/1 Inter,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--red);margin-bottom:12px}
+section{padding:72px 0}
+.lead{color:var(--silver);font-size:18px;max-width:640px;margin:14px 0 0}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgba(11,11,12,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;min-height:66px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.brand img{width:74px;height:42px;object-fit:cover;border-radius:6px;border:1px solid #2f3136}
+.brand b{display:block;font:800 22px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;font-style:italic}
+.brand small{display:block;font-size:11px;color:var(--mut);letter-spacing:.8px;text-transform:uppercase;margin-top:3px}
+nav.main{display:flex;gap:2px}
+nav.main a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px;color:#cfd2d7}
+nav.main a:hover{background:#1d1f23;color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 22px;border-radius:10px;font-weight:700;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit;transition:background .15s,transform .15s}
+.btn:active{transform:scale(.98)}
+.btn.r{background:var(--red);color:#fff}.btn.r:hover{background:var(--red2)}
+.btn.o{background:transparent;color:#fff;border:2px solid #3a3d43}.btn.o:hover{border-color:#6b6f77}
+.btn svg{width:19px;height:19px;flex:none}
+#menuBtn{display:none;background:#1d1f23;color:#fff;border:1px solid var(--line);border-radius:10px;width:48px;height:48px;font-size:22px;cursor:pointer}
+.hcall{white-space:nowrap}
+
+/* hero */
+.hero{position:relative;padding:56px 0 64px;background:radial-gradient(900px 500px at 10% 0%,rgba(215,20,26,.22),transparent 60%),linear-gradient(180deg,#0e0e10,#0b0b0c)}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#1a1b1e;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600;color:#e4e6ea}
+.dot{width:9px;height:9px;border-radius:50%;background:#2ecc71;box-shadow:0 0 0 4px rgba(46,204,113,.18)}
+.hero h1{font-size:clamp(46px,7.4vw,88px);font-style:italic;margin:18px 0 0}
+.hero h1 span{color:var(--red)}
+.hero p.sub{font-size:19px;color:var(--silver);max-width:560px;margin:18px 0 26px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.stars{display:flex;align-items:center;gap:10px;margin-top:22px;color:var(--silver);font-size:15px}
+.stars .s{color:var(--gold);letter-spacing:2px;font-size:19px}
+.stars b{color:#fff}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;border:1px solid #26282c}
+.tag{position:absolute;left:-14px;bottom:26px;background:var(--red);color:#fff;border-radius:10px;padding:12px 16px;box-shadow:0 10px 30px rgba(0,0,0,.45);max-width:250px}
+.tag b{display:block;font:800 24px/1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.tag span{font-size:13px;opacity:.92}
+
+/* facts strip */
+.facts{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:0}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:22px 18px;border-left:1px solid var(--line);display:flex;gap:14px;align-items:center}
+.fact:first-child{border-left:0}
+.fact svg{width:30px;height:30px;flex:none;color:var(--red)}
+.fact b{display:block;font:800 22px/1.05 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.fact span{font-size:14px;color:var(--mut)}
+
+/* how */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 22px;position:relative}
+.step:before{counter-increment:s;content:counter(s);position:absolute;right:18px;top:12px;font:800 64px/1 "Barlow Condensed",sans-serif;color:#24262a}
+.step h3{font-size:26px;position:relative}
+.step p{color:var(--silver);margin:10px 0 0;position:relative}
+
+/* services */
+.services{background:var(--bg2)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column}
+.svc .ic{width:46px;height:46px;border-radius:10px;background:rgba(215,20,26,.14);color:#ff4a4f;display:grid;place-items:center;margin-bottom:14px}
+.svc .ic svg{width:24px;height:24px}
+.svc h3{font-size:25px}
+.svc p{color:var(--silver);margin:8px 0 0;font-size:15px}
+.svc q{display:block;margin-top:12px;padding-top:12px;border-top:1px dashed #33363b;color:var(--mut);font-size:14px;font-style:italic;quotes:"\201C" "\201D"}
+.note{margin-top:22px;color:var(--mut);font-size:15px}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split img{width:100%;border-radius:16px;border:1px solid #26282c;aspect-ratio:4/3;object-fit:cover}
+.checks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:14px}
+.checks li{display:flex;gap:12px;align-items:flex-start}
+.checks svg{width:22px;height:22px;flex:none;color:var(--red);margin-top:2px}
+.checks b{display:block}
+.checks span{color:var(--silver);font-size:15px}
+
+/* reviews */
+.reviews{background:linear-gradient(180deg,#0f0f11,#0b0b0c)}
+.rhead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px}
+.score{display:flex;align-items:center;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.score .big{font:800 54px/1 "Barlow Condensed",sans-serif}
+.score .s{color:var(--gold);font-size:20px;letter-spacing:2px}
+.score small{display:block;color:var(--mut);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{background:#1a1b1e;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;color:#d6d8dc}
+.chip b{color:var(--red);margin-left:4px}
+.rgrid{columns:3 320px;column-gap:16px;margin-top:30px}
+.rev{break-inside:avoid;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin:0 0 16px}
+.rev .s{color:var(--gold);letter-spacing:2px}
+.rev blockquote{margin:10px 0 14px;color:#e3e5e9;font-size:15.5px}
+.rev .who{display:flex;align-items:center;gap:10px;font-weight:700}
+.av{width:36px;height:36px;border-radius:50%;background:#2a2c31;display:grid;place-items:center;font-weight:700;color:#fff;font-size:15px}
+.rev .who small{display:block;font-weight:500;color:var(--mut);font-size:13px}
+.rev .tagx{display:inline-block;margin-top:12px;font-size:12px;color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:3px 8px}
+.pull{border-left:4px solid var(--red);padding:6px 0 6px 18px;font:700 italic 28px/1.15 "Barlow Condensed",sans-serif;text-transform:uppercase;color:#fff;margin:26px 0 0;max-width:820px}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:12px;margin-top:34px}
+.gal button{all:unset;cursor:zoom-in;position:relative;border-radius:12px;overflow:hidden;border:1px solid #26282c;background:#111}
+.gal button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.gal button:hover img{transform:scale(1.05)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;font-size:13px;font-weight:600;background:linear-gradient(transparent,rgba(0,0,0,.8))}
+.gal .w2{grid-column:span 2}.gal .h2{grid-row:span 2}
+#lb{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;padding:18px;flex-direction:column;gap:12px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:80vh;border-radius:10px}
+#lb p{margin:0;color:var(--silver);text-align:center}
+#lb .x{position:absolute;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:#222;color:#fff;font-size:26px;cursor:pointer}
+#lb .nv{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:#222;color:#fff;font-size:24px;cursor:pointer}
+#lb .pv{left:14px}#lb .nx{right:14px}
+
+/* area */
+.area{background:var(--bg2)}
+.area .split img{aspect-ratio:4/3}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.towns span{background:#1d1f23;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-weight:600;font-size:15px}
+.towns span.main{background:var(--red);border-color:var(--red)}
+.info{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.info div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.info small{display:block;color:var(--mut);font-size:13px;text-transform:uppercase;letter-spacing:1px}
+.info b{font-size:17px}
+.info a{text-decoration:none}
+
+/* faq */
+.faq{max-width:860px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-top:12px}
+summary{cursor:pointer;list-style:none;padding:18px 54px 18px 20px;font-weight:700;font-size:17px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:26px;color:var(--red);font-weight:400}
+details[open] summary:after{content:"–"}
+details p{margin:0;padding:0 20px 18px;color:var(--silver)}
+
+/* cta */
+.cta{background:linear-gradient(135deg,#a50e13,#d7141a 55%,#7c0a0e);text-align:center;padding:64px 0}
+.cta h2{font-size:clamp(38px,6vw,64px);font-style:italic}
+.cta p{font-size:18px;margin:12px auto 24px;max-width:620px;color:#ffe9e9}
+.cta .btn{background:#fff;color:#111;font-size:20px;min-height:58px;padding:0 30px}
+.cta .btn:hover{background:#f1f1f1}
+
+footer{padding:34px 0 26px;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+footer b{color:#fff}
+footer a{color:#e5e7ea}
+
+/* sticky mobile bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(11,11,12,.96);border-top:1px solid var(--line)}
+.mbar .btn{flex:1;min-height:52px}
+.mbar .btn.r{flex:2}
+
+@media (max-width:980px){
+ nav.main{display:none;position:absolute;top:66px;left:0;right:0;background:#0e0e10;border-bottom:1px solid var(--line);flex-direction:column;padding:8px 12px 14px}
+ nav.main.open{display:flex}
+ nav.main a{padding:14px 12px;font-size:17px}
+ #menuBtn{display:block}
+ .hero .grid,.split{grid-template-columns:1fr}
+ .hero-photo{max-width:520px}
+ .facts .wrap{grid-template-columns:1fr 1fr}
+ .fact:nth-child(3){border-left:0}
+ .fact:nth-child(n+3){border-top:1px solid var(--line)}
+ .svc-grid{grid-template-columns:1fr 1fr}
+ .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}
+}
+@media (max-width:640px){
+ section{padding:56px 0}
+ .hcall{display:none}
+ .brand img{width:62px;height:36px}
+ .brand b{font-size:19px}
+ .hero{padding:34px 0 46px}
+ .hero p.sub{font-size:17px}
+ .ctas .btn{flex:1 1 100%}
+ .tag{left:10px}
+ .facts .wrap{grid-template-columns:1fr}
+ .fact{border-left:0;border-top:1px solid var(--line)}
+ .fact:first-child{border-top:0}
+ .steps,.svc-grid{grid-template-columns:1fr}
+ .gal .w2{grid-column:span 2}
+ .info{grid-template-columns:1fr}
+ .pull{font-size:23px}
+ .mbar{display:flex}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="demo">Preview website made for AJ Mobile Mechanic by Avyo. Not the official site yet.</div>
+
+<header><div class="wrap bar">
+ <a class="brand" href="#top" aria-label="AJ Mobile Mechanic LLC, back to top"><img src="img/logo.jpg" alt="AJ Mobile Mechanic logo"><span><b>AJ Mobile Mechanic</b><small>LLC · Raton, New Mexico</small></span></a>
+ <nav class="main" id="nav" aria-label="Main">
+  <a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#photos">Photos</a><a href="#area">Service area</a><a href="#faq">FAQ</a>
+ </nav>
+ <a class="btn r hcall" href="tel:+15757078085"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>(575) 707-8085</a>
+ <button id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap grid">
+ <div>
+  <span class="pill"><span class="dot"></span>Open 24 hours · Mobile service</span>
+  <h1>Broke down?<br><span>AJ comes to you.</span></h1>
+  <p class="sub">AJ Mobile Mechanic LLC is a fully mobile repair service out of Raton, New Mexico. Cars, trucks, RVs, trailers and semis, fixed right where they stopped, so you don't need a tow to a shop.</p>
+  <div class="ctas">
+   <a class="btn r" href="tel:+15757078085"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call AJ: (575) 707-8085</a>
+   <a class="btn o" href="sms:+15757078085">Text instead</a>
+  </div>
+  <div class="stars"><span class="s" aria-hidden="true">★★★★★</span><span><b>4.8 stars</b> from 49 Google reviews</span></div>
+ </div>
+ <div class="hero-photo">
+  <img src="img/night-repair.jpg" alt="AJ working under the hood of a car at night with a work light" width="635" height="856">
+  <div class="tag"><b>Day or night</b><span>Roadside, at home, at the RV park or on the job site.</span></div>
+ </div>
+</div></section>
+
+<section class="facts" aria-label="Quick facts"><div class="wrap">
+ <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Open 24 hours</b><span>As listed on Google</span></div></div>
+ <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 17h2l2-6h10l2 6h2"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="16.5" cy="17.5" r="2"/></svg><div><b>Onsite service</b><span>He drives to your vehicle</span></div></div>
+ <div class="fact"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7 .7-5.3 4.7L18.2 21 12 17.3 5.8 21l1.5-7L2 9.3l7-.7z"/></svg><div><b>4.8 on Google</b><span>49 reviews</span></div></div>
+ <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><div><b>Cards accepted</b><span>Credit and debit</span></div></div>
+</div></section>
+
+<section id="how"><div class="wrap">
+ <span class="kicker">How it works</span>
+ <h2>No tow. No waiting room. <em>Just fixed.</em></h2>
+ <p class="lead">A mobile mechanic brings the shop to you. Here's what a call to AJ looks like.</p>
+ <div class="steps">
+  <div class="step"><h3>Call or text</h3><p>Tell AJ what happened, what you're driving and where you are. Roadside, a driveway, a truck stop or an RV park all work.</p></div>
+  <div class="step"><h3>He comes out</h3><p>AJ shows up in a service truck carrying a crane, an air compressor and a full tool chest, ready to diagnose on the spot.</p></div>
+  <div class="step"><h3>Back on the road</h3><p>He explains what's wrong, does the repair where you are, and you pay by card when it's done. Customers call his prices fair.</p></div>
+ </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+ <span class="kicker">Services</span>
+ <h2>What AJ <em>fixes</em></h2>
+ <p class="lead">Every service below is work AJ has done for real customers, taken from his Google reviews and job photos.</p>
+ <div class="svc-grid">
+  <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></div><h3>Roadside breakdowns</h3><p>Stuck on the shoulder? AJ comes to the vehicle and gets it running again where it sits.</p><q>Had me back on the road in no time.</q></div>
+  <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M11 4v16M15 4v16M19 4v16"/></svg></div><h3>Radiators &amp; cooling</h3><p>Radiator replacement and cooling system repair on cars, pickups and semi trucks, including water pumps and belts.</p><q>Fixing a radiator, and then showing up to help me.</q></div>
+  <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Brakes &amp; trailer brakes</h3><p>Brake diagnosis and repair, including trailer brakes on car haulers and enclosed trailers.</p><q>They diagnosed the problem right away, explained everything clearly.</q></div>
+  <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/></svg></div><h3>Tire help &amp; replacement</h3><p>Flats and tire trouble handled on the spot, even on a holiday, so you can keep your plans.</p><q>We had a tire issue on a holiday, and he came out to help us.</q></div>
+  <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h6l2-3h4l2 3h4"/><path d="M9 12v5M15 12v5"/></svg></div><h3>Exhaust &amp; fabrication</h3><p>Exhaust repair, and when the part can't be found, AJ has built it by hand to get you moving.</p><q>He took it upon himself to just build the part himself.</q></div>
+  <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="13" height="10" rx="1"/><path d="M15 10h4l3 3v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></div><h3>Diesel &amp; semi trucks</h3><p>Work on over-the-road trucks and diesel engines: turbos, cooling fans, radiators and more, done roadside.</p><q>You saved my load, saved my job.</q></div>
+  <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="6" width="20" height="11" rx="2"/><path d="M6 17v2M18 17v2M6 10h4M14 10h4"/></svg></div><h3>RVs &amp; motorhomes</h3><p>Help for travelers at RV parks and on the road, so a breakdown doesn't end the trip.</p><q>We were able to continue our journey and enjoy our mountain destination.</q></div>
+  <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="8" width="14" height="10" rx="1"/><path d="M8 8V5h8v3M3 12h2M19 12h2"/></svg></div><h3>Engine repair</h3><p>Bigger jobs too, from top-end engine work to front-end teardowns, done at your place.</p><q>Someone who actually knows his stuff.</q></div>
+  <div class="svc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 3h6v4H9zM12 7v4"/><circle cx="12" cy="16" r="5"/><path d="M12 14v2l1 1"/></svg></div><h3>Sensors &amp; diagnostics</h3><p>Sensor problems tracked down and fixed, with a clear explanation of what went wrong.</p></div>
+ </div>
+ <p class="note">Don't see your problem? Call <a href="tel:+15757078085">(575) 707-8085</a> and ask. If AJ can fix it where you are, he'll tell you straight.</p>
+</div></section>
+
+<section id="why"><div class="wrap split">
+ <img src="img/service-truck.jpg" alt="AJ's white Chevy service truck with a crane and tool body" width="1147" height="857" loading="lazy">
+ <div>
+  <span class="kicker">Why AJ</span>
+  <h2>One mechanic. <em>Real effort.</em></h2>
+  <p class="lead">When you call AJ Mobile Mechanic, you get AJ. Reviewers keep coming back to the same things.</p>
+  <ul class="checks">
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><div><b>Shows up fast, in any weather</b><span>One customer called him out on a Sunday afternoon during a hail and rain storm.</span></div></li>
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><div><b>Fair prices</b><span>Reviewers describe his charges as "fair" and "very reasonable."</span></div></li>
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><div><b>Goes above and beyond</b><span>He has driven hours to find a part and built one by hand when nobody had it.</span></div></li>
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><div><b>Explains everything</b><span>Clear answers on what broke and what he did, plus helpful tips along the way.</span></div></li>
+  </ul>
+ </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap">
+ <div class="rhead">
+  <div><span class="kicker">Reviews</span><h2>What customers <em>say</em></h2></div>
+  <div class="score"><span class="big">4.8</span><div><span class="s" aria-hidden="true">★★★★★</span><small>49 reviews on Google</small></div></div>
+ </div>
+ <div class="chips" aria-label="What reviews mention most">
+  <span class="chip">Quick response time<b>5</b></span><span class="chip">Going above and beyond<b>4</b></span><span class="chip">Radiator repair<b>3</b></span><span class="chip">Helpfulness<b>3</b></span><span class="chip">Affordable<b>2</b></span><span class="chip">Tire help<b>2</b></span><span class="chip">RV park<b>2</b></span><span class="chip">Quick fix<b>2</b></span>
+ </div>
+ <p class="pull">"If you're looking for help … call AJ."</p>
+ <div class="rgrid">
+  <article class="rev"><div class="s" aria-label="5 stars">★★★★★</div><blockquote>I blew a water pump and serpentine belt on a Sunday afternoon about three miles south of Clayton, NM, and AJ’s response in a driving hail and rain storm was nothing short of Herculean. By my own estimate, the parts were probably $400 - $500, so his total charge for labor and mileage were very fair and reasonable. Perhaps the best parts of the experience were AJ’s positive attitude and professionalism throughout the ordeal. An estimated 3 - 4 hour job was actually completed in about 2 hours. Don’t wish similar circumstances on anybody, but if you’re looking for help … call AJ.</blockquote><div class="who"><span class="av">D</span><span>David<small>Google review</small></span></div></article>
+  <article class="rev"><div class="s" aria-label="5 stars">★★★★★</div><blockquote>Excellent service! They fixed the brakes on my enclosed car hauler trailer quickly and professionally. They diagnosed the problem right away, explained everything clearly, and had me back on the road in no time. The price was fair, and the quality of the work was outstanding. As a professional car hauler, reliable trailer brakes are essential, and I’m very happy with the service. Highly recommend AJ Mobile Mechanic LLC!</blockquote><div class="who"><span class="av">G</span><span>GreenJob Pay<small>Google review</small></span></div></article>
+  <article class="rev"><div class="s" aria-label="5 stars">★★★★★</div><blockquote>We are extremely grateful for your help and extra effort. We won’t forget this. God bless you and your family and your company. Thank you so much! AJ saves the day again, and our trip… by hand fabricating an exhaust flange (very precisely) in order to reattach and secure the broken exhaust pipe to the turbo underneath our coach. After searching all day for the specific hard to find part and coming up empty, he took it upon himself to just build the part himself. His fix worked flawlessly. We were able to continue our journey and enjoy our mountain destination, and then drive home safely, no issues. None of which would have been possible if it weren’t for his tenacity. Much respect and appreciation. The price was fair and reasonable. Highly recommended.</blockquote><div class="who"><span class="av">C</span><span>Cody Roye<small>Google review</small></span></div><span class="tagx">Auto exhaust system repair</span></article>
+  <article class="rev"><div class="s" aria-label="5 stars">★★★★★</div><blockquote>Highly recommend! We had a tire issue on a holiday, and he came out to help us get back on the road. He worked hard, gave us a bunch of helpful tips along the way, and made sure everything was taken care of. His price was very reasonable, and he was a genuinely nice, easygoing guy. If you ever need a mobile mechanic, he’s definitely the one to call!</blockquote><div class="who"><span class="av">E</span><span>Eli A Law<small>Google review</small></span></div><span class="tagx">Auto tire replacement</span></article>
+  <article class="rev"><div class="s" aria-label="5 stars">★★★★★</div><blockquote>I gotta say, man - you're a straight-up legend. Going 6 hours out of your way to grab a part, fixing a radiator, and then showing up to help me when you were already dead tired? That's next-level man. You saved my load, saved my job, and kept me from losing my mind with these penalties. People like you are rare on the road. I owe you big time, brother. Nothing but the highest respect for you.THANK YOU FOR EVERYTHING!!! If you ever need someone who actually knows his stuff and goes above and beyond, this is your guy.</blockquote><div class="who"><span class="av">N</span><span>N E<small>Google review</small></span></div></article>
+  <article class="rev"><div class="s" aria-label="5 stars">★★★★★</div><blockquote>Great communication ~ Attention to detail and quick response time.</blockquote><div class="who"><span class="av">★</span><span>Google reviewer<small>Excerpt shown on Google</small></span></div></article>
+ </div>
+</div></section>
+
+<section id="photos"><div class="wrap">
+ <span class="kicker">Photos</span>
+ <h2>On the <em>job</em></h2>
+ <p class="lead">Real jobs from AJ's Google listing. Tap any photo to see it bigger.</p>
+ <div class="gal" id="gal">
+  <button class="w2 h2" data-i="0"><figure style="margin:0;height:100%"><img src="img/semi-radiator-snow.jpg" alt="Semi truck with its hood off on a snowy roadside and a new radiator ready to go in" loading="lazy"><figcaption>New radiator for a semi, roadside in the snow</figcaption></figure></button>
+  <button class="h2" data-i="1"><figure style="margin:0;height:100%"><img src="img/roadside-crane.jpg" alt="Service truck crane lifting a heavy wheel hub on the side of a highway" loading="lazy"><figcaption>Crane work on the highway shoulder</figcaption></figure></button>
+  <button class="h2" data-i="2"><figure style="margin:0;height:100%"><img src="img/turbo.jpg" alt="A removed diesel turbocharger on the tailgate of the service truck beside a semi" loading="lazy"><figcaption>Diesel turbo swap</figcaption></figure></button>
+  <button class="w2" data-i="3"><figure style="margin:0;height:100%"><img src="img/diesel-fan.jpg" alt="Large diesel engine cooling fan exposed with the radiator removed" loading="lazy"><figcaption>Semi cooling system job</figcaption></figure></button>
+  <button data-i="4"><figure style="margin:0;height:100%"><img src="img/v8-top-end.jpg" alt="V8 engine with valve covers removed showing the rocker arms" loading="lazy"><figcaption>V8 top-end work</figcaption></figure></button>
+  <button data-i="5"><figure style="margin:0;height:100%"><img src="img/truck-tools.jpg" alt="Open tool chest, compressor and generator in the bed of the service truck" loading="lazy"><figcaption>The rolling shop</figcaption></figure></button>
+  <button class="w2" data-i="6"><figure style="margin:0;height:100%"><img src="img/engine-bay.jpg" alt="Car with the front end taken apart and the engine bay exposed under a carport" loading="lazy"><figcaption>Front-end teardown</figcaption></figure></button>
+  <button class="w2" data-i="7"><figure style="margin:0;height:100%"><img src="img/service-truck.jpg" alt="AJ's white Chevy service truck with crane" loading="lazy"><figcaption>AJ's service truck</figcaption></figure></button>
+ </div>
+</div></section>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="x" aria-label="Close">×</button><button class="nv pv" aria-label="Previous photo">‹</button><img alt=""><p></p><button class="nv nx" aria-label="Next photo">›</button></div>
+
+<section class="area" id="area"><div class="wrap split">
+ <div>
+  <span class="kicker">Service area</span>
+  <h2>Raton &amp; <em>northeast New Mexico</em></h2>
+  <p class="lead">AJ is based in Raton and works as a service-area business, which means he comes to wherever your vehicle is. Customers have had him out on the highway, at RV parks and as far as Clayton.</p>
+  <div class="towns"><span class="main">Raton, NM</span><span>Surrounding area</span><span>Clayton, NM</span><span>Highways &amp; roadside</span><span>RV parks</span></div>
+  <div class="info">
+   <div><small>Phone</small><b><a href="tel:+15757078085">(575) 707-8085</a></b></div>
+   <div><small>Hours</small><b>Open 24 hours</b></div>
+   <div><small>Payment</small><b>Credit &amp; debit cards</b></div>
+   <div><small>Based in</small><b>Raton, NM 87740</b></div>
+  </div>
+  <p class="note">Not sure if you're in range? Call and tell AJ where you are.</p>
+ </div>
+ <img src="img/truck-tools.jpg" alt="Tools and equipment carried on AJ's service truck" width="1144" height="856" loading="lazy">
+</div></section>
+
+<section id="faq"><div class="wrap faq">
+ <span class="kicker">FAQ</span>
+ <h2>Good <em>questions</em></h2>
+ <details><summary>Do you really come to me?</summary><p>Yes. AJ Mobile Mechanic is a mobile, onsite service. AJ drives his service truck to your vehicle, whether that's the side of the road, your driveway, your work site or an RV park.</p></details>
+ <details><summary>What are your hours?</summary><p>The business is listed as open 24 hours. Customers have had AJ out on a Sunday afternoon and on a holiday. Call (575) 707-8085 any time.</p></details>
+ <details><summary>What areas do you cover?</summary><p>AJ is based in Raton, New Mexico and serves the surrounding area. One reviewer was helped about three miles south of Clayton, NM. If you're not sure, call and tell him where you are.</p></details>
+ <details><summary>Do you work on semis, RVs and trailers?</summary><p>Yes. AJ's reviews and photos include semi truck radiators and turbos, a motorhome exhaust repair and brakes on an enclosed car hauler trailer, as well as cars and pickups.</p></details>
+ <details><summary>How much does it cost?</summary><p>Every job is different, so call for a price on yours. Reviewers consistently describe AJ's prices as fair and reasonable for the labor and mileage.</p></details>
+ <details><summary>How can I pay?</summary><p>AJ accepts credit cards and debit cards.</p></details>
+ <details><summary>What should I tell AJ when I call?</summary><p>Your location, the year, make and model of your vehicle, and what happened or what you're seeing, like warning lights, noises, leaks or a flat. That helps him bring the right parts and tools.</p></details>
+</div></section>
+
+<section class="cta"><div class="wrap">
+ <h2>Stuck right now?</h2>
+ <p>Call AJ Mobile Mechanic. He'll come to you and get you back on the road.</p>
+ <a class="btn" href="tel:+15757078085"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>(575) 707-8085</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <div><b>AJ Mobile Mechanic LLC</b><br>Mobile mechanic · Raton, NM and surrounding area<br><a href="tel:+15757078085">(575) 707-8085</a> · Open 24 hours</div>
+ <div>Preview website by <a href="https://avyo.net" target="_blank" rel="noopener">Avyo</a>.<br>Photos and reviews from the business's Google listing.</div>
+</div></footer>
+
+<div class="mbar"><a class="btn r" href="tel:+15757078085"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call AJ</a><a class="btn o" href="sms:+15757078085">Text</a></div>
+
+<script>
+(function(){
+ var b=document.getElementById('menuBtn'),n=document.getElementById('nav');
+ b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'×':'☰'});
+ n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded',false);b.textContent='☰'})});
+ var items=[].slice.call(document.querySelectorAll('#gal button')),lb=document.getElementById('lb'),im=lb.querySelector('img'),cap=lb.querySelector('p'),cur=0,last=null;
+ function show(i){cur=(i+items.length)%items.length;var g=items[cur].querySelector('img');im.src=g.src;im.alt=g.alt;cap.textContent=items[cur].querySelector('figcaption').textContent}
+ function open(i){last=document.activeElement;show(i);lb.classList.add('on');document.body.style.overflow='hidden';lb.querySelector('.x').focus()}
+ function close(){lb.classList.remove('on');document.body.style.overflow='';if(last)last.focus()}
+ items.forEach(function(it,i){it.addEventListener('click',function(){open(i)})});
+ lb.querySelector('.x').addEventListener('click',close);
+ lb.querySelector('.pv').addEventListener('click',function(e){e.stopPropagation();show(cur-1)});
+ lb.querySelector('.nx').addEventListener('click',function(e){e.stopPropagation();show(cur+1)});
+ lb.addEventListener('click',function(e){if(e.target===lb)close()});
+ document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+})();
+</script>
+</body></html>
