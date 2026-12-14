@@ -39,7 +39,7 @@ header{background:linear-gradient(rgba(6,6,7,.92),rgba(6,6,7,.55));backdrop-filt
 .copy h2{font-size:clamp(38px,5.4vw,70px);font-style:italic}
 .copy h1 span,.copy h2 span{color:var(--red)}
 .copy p{color:var(--silver);font-size:18px;margin:16px 0 0;max-width:520px}
-.copy q{display:block;margin-top:16px;padding-left:14px;border-left:3px solid var(--red);color:#fff;font-style:italic;max-width:480px}
+.copy q{quotes:none;display:block;margin-top:16px;padding-left:14px;border-left:3px solid var(--red);color:#fff;font-style:italic;max-width:480px}
 .copy q small{display:block;font-style:normal;color:var(--mut);font-size:13px;margin-top:4px}
 .copy .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .rate{margin-top:16px;color:var(--silver);font-size:15px}.rate b{color:#fff}.rate .s{color:var(--gold);letter-spacing:2px}
@@ -145,7 +145,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mut);font-siz
     <span class="kick">01 · Any weather</span>
     <h2>Roadside,<br><span>rain or snow.</span></h2>
     <p>Radiators on semis, water pumps and belts, fixed on the shoulder.</p>
-    <q>AJ’s response in a driving hail and rain storm was nothing short of Herculean.<small>David, Google review</small></q>
+    <q>“AJ’s response in a driving hail and rain storm was nothing short of Herculean.”<small>David, Google review</small></q>
    </div>
   </article>
 
@@ -164,7 +164,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mut);font-siz
     <span class="kick">03 · Diesel &amp; semis</span>
     <h2>Big trucks,<br><span>back moving.</span></h2>
     <p>Turbos, cooling systems and radiators on over-the-road trucks.</p>
-    <q>You saved my load, saved my job.<small>N E, Google review</small></q>
+    <q>“You saved my load, saved my job.”<small>N E, Google review</small></q>
    </div>
   </article>
 
@@ -174,7 +174,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mut);font-siz
     <span class="kick">04 · Engine work</span>
     <h2>Real repairs,<br><span>not quick patches.</span></h2>
     <p>Top-end engine jobs and front-end teardowns, done at your place.</p>
-    <q>Someone who actually knows his stuff and goes above and beyond.<small>N E, Google review</small></q>
+    <q>“Someone who actually knows his stuff and goes above and beyond.”<small>N E, Google review</small></q>
    </div>
   </article>
 
@@ -184,7 +184,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mut);font-siz
     <span class="kick">05 · Trips saved</span>
     <h2>Brakes, tires,<br><span>exhaust.</span></h2>
     <p>Trailer brakes on a car hauler, a tire on a holiday, and an exhaust flange he built by hand when the part couldn't be found.</p>
-    <q>His fix worked flawlessly.<small>Cody Roye, Google review</small></q>
+    <q>“His fix worked flawlessly.”<small>Cody Roye, Google review</small></q>
    </div>
   </article>
 
@@ -264,7 +264,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mut);font-siz
   var idx0=Math.min(N-1,Math.max(0,Math.round(cam/GAP)));
   chaps.forEach(function(c,i){
    var p=c.querySelector('.plane'),rel=cam-i*GAP,x=mob?0:parseFloat(c.dataset.x),y=mob?-14:0,op;
-   if(rel>0)op=Math.max(0,1-rel/520);else op=Math.min(1,Math.max(0,(rel+1.6*GAP)/(0.9*GAP)));
+   if(rel>0)op=Math.max(0,1-rel/520);else op=Math.min(1,Math.max(0,(rel+GAP)/(0.5*GAP)));
    c.style.zIndex=i===idx0?3000:Math.round(1500+rel/10);
    if(i===N-1&&rel>0)op=1;
    var z=(i===N-1&&rel>0)?0:rel,ry=mob?0:(x>0?-12:12)*Math.min(1,Math.abs(rel)/GAP+.35);
