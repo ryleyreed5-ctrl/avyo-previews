@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Eaton's Tire Service | New &amp; Used Tires on Valley Blvd, Fontana, CA</title>
+<meta name="description" content="Family-owned tire shop in Fontana since 1981. New and used tires, custom wheels and tire repair for most cars and trucks at 15319 Valley Blvd. 4.6 stars from 352 Google reviews. Call (909) 350-9970.">
+<meta property="og:title" content="Eaton's Tire Service · Fontana (sample design)">
+<meta property="og:description" content="A free sample website made for Eaton's Tire Service by Avyo.">
+<meta property="og:url" content="https://ryleyreed5-ctrl.github.io/avyo-previews/eatons-tire-service/">
+<meta property="og:image" content="https://ryleyreed5-ctrl.github.io/avyo-previews/eatons-tire-service/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky:#2f7fc8; --sky-l:#cfe5f7; --sky-d:#174f84; --navy:#0f2747;
+  --red:#cf2230; --red-d:#9a1621; --orange:#f07b1f; --yellow:#f6c431;
+  --cream:#fbf7ef; --card:#fff; --ink:#15202e; --muted:#566273; --line:#e2dccf;
+  --r:12px; --max:1140px;
+  --stripes:linear-gradient(180deg,var(--red) 0 33.3%,var(--orange) 33.3% 66.6%,var(--yellow) 66.6%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:"Work Sans",system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 18px}
+h1,h2,h3{line-height:1.05}
+h2{font:400 clamp(1.9rem,5.4vw,3rem)/1.05 "Alfa Slab One",Georgia,serif;color:var(--navy)}
+h3{font-weight:800}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;color:var(--red-d);margin-bottom:10px}
+.kicker::before{content:"";width:26px;height:12px;background:var(--stripes);border-radius:2px}
+.lead{color:var(--muted);font-size:1.06rem;max-width:620px;margin-top:12px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+section{padding:72px 0}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:800;font-size:1rem;text-decoration:none;border-radius:999px;padding:15px 24px;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s;font-family:inherit}
+.btn svg{width:19px;height:19px;flex:none}
+.btn:hover{transform:translateY(-1px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 5px 0 var(--red-d)}
+.btn-red:hover{background:#dd3341}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-out{border-color:var(--navy);color:var(--navy);background:#fff}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+
+.demo{background:var(--navy);color:#fff;font-size:.84rem;font-weight:600;text-align:center;padding:8px 14px}
+
+header{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 1px 0 var(--line)}
+header::after{content:"";display:block;height:9px;background:linear-gradient(180deg,var(--red) 0 3px,var(--orange) 3px 6px,var(--yellow) 6px 9px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:62px;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand .e{width:42px;height:42px;border-radius:50%;background:var(--sky);color:#fff;display:grid;place-items:center;font:400 1.5rem/1 "Alfa Slab One",serif;border:3px solid var(--navy)}
+.brand b{display:block;font:400 1.1rem/1.05 "Alfa Slab One",serif;color:var(--navy)}
+.brand small{display:block;font-size:.7rem;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.links{display:flex;gap:24px}
+.links a{text-decoration:none;font-weight:600;font-size:.94rem;color:var(--muted)}
+.links a:hover{color:var(--red)}
+.nav .btn{padding:10px 16px;font-size:.94rem;box-shadow:0 3px 0 var(--red-d)}
+@media(max-width:880px){.links{display:none}}
+@media(max-width:430px){.brand small{display:none}.nav .btn span{display:none}.nav .btn{padding:10px 12px}}
+
+/* hero: blue Fontana sky + their 1981 pole sign */
+.hero{background:linear-gradient(180deg,#174f84 0%,#22649f 55%,#2f7fc8 100%);color:#fff;position:relative;overflow:hidden;padding:0}
+.hero .road{position:absolute;left:0;right:0;bottom:0;height:46px;background:#2b2f36}
+.hero .road::before{content:"";position:absolute;left:0;right:0;top:50%;height:4px;margin-top:-2px;background:repeating-linear-gradient(90deg,var(--yellow) 0 38px,transparent 38px 70px)}
+.hero .wrap{position:relative;display:grid;gap:34px;padding-top:46px;padding-bottom:96px}
+.since{display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--red-d);border-radius:999px;padding:6px 14px 6px 6px;font-weight:800;font-size:.86rem}
+.since i{font:400 .95rem/1 "Alfa Slab One",serif;font-style:normal;background:var(--red);color:#fff;border-radius:999px;padding:6px 10px}
+.hero h1{font:400 clamp(2.4rem,9vw,4.4rem)/1.02 "Alfa Slab One",serif;margin-top:18px;text-shadow:3px 3px 0 var(--navy)}
+.hero .sub{font-size:1.1rem;color:#fff;max-width:540px;margin-top:16px;font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.rate{display:inline-flex;align-items:center;gap:12px;margin-top:26px;background:var(--navy);border-radius:var(--r);padding:10px 16px}
+.rate b{font:400 2.2rem/1 "Alfa Slab One",serif;color:var(--yellow)}
+.rate .s{color:var(--yellow);letter-spacing:2px;display:block}
+.rate small{color:#dce8f5;font-size:.86rem}
+.pole{justify-self:center;width:min(100%,440px);position:relative}
+.pole img{width:100%;height:auto;border-radius:10px;border:6px solid #fff;box-shadow:12px 12px 0 var(--navy)}
+.pole .tag{position:absolute;right:-6px;bottom:-16px;background:var(--yellow);color:var(--navy);font-weight:800;border-radius:8px;padding:8px 14px;font-size:.92rem;transform:rotate(-3deg);box-shadow:0 8px 18px -10px rgba(0,0,0,.6)}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center;padding-top:70px;padding-bottom:120px}}
+@media(max-width:480px){.pole .tag{right:8px}}
+
+/* services */
+.svcs{display:grid;gap:14px;margin-top:32px}
+@media(min-width:620px){.svcs{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.svcs{grid-template-columns:repeat(3,1fr)}}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;position:relative;overflow:hidden}
+.svc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:var(--stripes)}
+.svc svg{width:34px;height:34px;color:var(--sky-d)}
+.svc h3{font-size:1.12rem;color:var(--navy);margin-top:10px}
+.svc p{color:var(--muted);font-size:.96rem;margin-top:4px}
+
+/* why */
+.why{background:var(--navy);color:#fff;position:relative}
+.why h2{color:#fff}
+.why .kicker{color:var(--yellow)}
+.why .lead{color:#c9d6e6}
+.whys{display:grid;gap:14px;margin-top:30px}
+@media(min-width:760px){.whys{grid-template-columns:repeat(3,1fr)}}
+.w{background:rgba(255,255,255,.06);border-radius:var(--r);padding:24px 22px;border:1px solid rgba(255,255,255,.12)}
+.w .big{font:400 2.2rem/1 "Alfa Slab One",serif;color:var(--yellow)}
+.w h3{font-size:1.12rem;margin-top:10px}
+.w p{color:#c9d6e6;margin-top:6px;font-size:.97rem}
+
+/* photos */
+.pics{display:grid;gap:12px;margin-top:30px;grid-template-columns:1fr 1fr}
+.pics figure{position:relative;border-radius:10px;overflow:hidden;background:var(--navy)}
+.pics img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.pics figcaption{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(15,39,71,.92));color:#fff;font-size:.82rem;font-weight:600;padding:22px 10px 8px}
+.pics figure:first-child{grid-column:span 2}
+@media(min-width:860px){.pics{grid-template-columns:repeat(3,1fr)}.pics figure:first-child{grid-column:auto}}
+
+/* reviews */
+.reviews{background:#fff}
+.rhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px}
+.score{display:flex;align-items:center;gap:14px;background:var(--sky-l);border-radius:var(--r);padding:12px 20px;color:var(--navy)}
+.score b{font:400 2.5rem/1 "Alfa Slab One",serif;color:var(--red-d)}
+.score .s{letter-spacing:2px;color:var(--navy)}
+.score small{display:block;font-weight:600;font-size:.86rem}
+.qs{display:grid;gap:16px;margin-top:28px}
+@media(min-width:860px){.qs{grid-template-columns:repeat(3,1fr)}}
+.q{background:var(--cream);border-radius:var(--r);padding:24px 22px;border-top:6px solid var(--sky)}
+.q .s{color:#a04f00;letter-spacing:2px}
+.q p{margin:10px 0 14px;font-size:1.02rem}
+.q cite{font-style:normal;font-weight:800;color:var(--navy)}
+.q cite span{font-weight:400;color:var(--muted)}
+
+/* visit */
+.visit{display:grid;gap:22px}
+@media(min-width:900px){.visit{grid-template-columns:.9fr 1.1fr;align-items:start}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px 22px}
+.card h3{font:400 1.6rem/1.1 "Alfa Slab One",serif;color:var(--navy)}
+.hrs{list-style:none;margin-top:14px}
+.hrs li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}
+.hrs li:last-child{border:0}
+.hrs .off{color:var(--muted)}
+.where{margin-top:18px;padding-top:18px;border-top:3px solid var(--sky)}
+.where p{font-weight:700}
+.where a{display:inline-block;margin-top:8px;font-weight:800;color:var(--sky-d);text-decoration:none}
+.where a:hover{text-decoration:underline}
+.esp{margin-top:14px;display:inline-block;background:var(--sky-l);color:var(--navy);font-weight:700;border-radius:999px;padding:6px 14px;font-size:.9rem}
+form{display:grid;gap:14px;margin-top:16px}
+label{font-weight:700;font-size:.9rem;display:grid;gap:6px}
+input,select,textarea{font:inherit;font-size:1rem;padding:13px 14px;border:2px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sky)}
+textarea{min-height:96px;resize:vertical}
+.two{display:grid;gap:14px}
+@media(min-width:560px){.two{grid-template-columns:1fr 1fr}}
+form .btn{width:100%}
+.done{display:none;background:var(--navy);color:#fff;border-radius:8px;padding:14px 16px;font-weight:600}
+
+footer{background:#0a1a30;color:#c3cfdd;padding:44px 0 112px;font-size:.93rem}
+footer .wrap{display:grid;gap:16px}
+footer b{color:#fff;font:400 1.4rem/1.1 "Alfa Slab One",serif}
+footer a{color:var(--yellow);text-decoration:none}
+footer .credit{border-top:1px solid rgba(255,255,255,.14);padding-top:16px;font-size:.84rem;color:#9fb0c4;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media(min-width:760px){footer{padding-bottom:44px}footer .wrap{grid-template-columns:1fr 1fr}footer .credit{grid-column:1/-1}}
+
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:8px;padding:10px 12px calc(12px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -6px 20px -8px rgba(0,0,0,.35)}
+.callbar::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--red) 0 33.3%,var(--orange) 33.3% 66.6%,var(--yellow) 66.6%)}
+.callbar a{flex:1;padding:13px 8px;font-size:.95rem;white-space:nowrap}
+@media(min-width:760px){.callbar{display:none}}
+</style>
+</head>
+<body>
+<div class="demo">Free website preview built for Eaton's Tire Service by Avyo. Not live yet.</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Eaton's Tire Service home"><span class="e" aria-hidden="true">E</span><span><b>Eaton's Tire Service</b><small>Valley Blvd · Fontana</small></span></a>
+    <nav class="links" aria-label="Sections"><a href="#services">Services</a><a href="#why">Why us</a><a href="#photos">Photos</a><a href="#reviews">Reviews</a><a href="#visit">Hours</a></nav>
+    <a class="btn btn-red" href="tel:+19093509970"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg><span>(909) 350-9970</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="road" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <span class="since"><i>1981</i>Family-owned &amp; operated</span>
+      <h1>Eaton's Tire Service, Fontana</h1>
+      <p class="sub">New and used tires and custom wheels for most cars and trucks. Friendly, knowledgeable tire people who get you back on the road quickly.</p>
+      <div class="cta">
+        <a class="btn btn-red" href="tel:+19093509970"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1z"/></svg>Call (909) 350-9970</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Eaton%27s+Tire+Service+15319+Valley+Blvd+Fontana+CA+92335" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <div><div class="rate"><b>4.6</b><div><span class="s" aria-label="4.6 out of 5 stars">★★★★★</span><small>352 Google reviews</small></div></div></div>
+    </div>
+    <figure class="pole">
+      <img src="photos/sign.jpg" alt="Eaton's Tire Service pole sign: In business since 1981, Se habla español, new and used tires and custom wheels" width="576" height="432">
+      <span class="tag">Se habla español</span>
+    </figure>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <span class="kicker">What we do</span>
+    <h2>Tires &amp; wheels, cars &amp; trucks</h2>
+    <p class="lead">Stop by Valley Blvd or call for an estimate. We'll tell you what we have for your vehicle.</p>
+    <div class="svcs">
+      <div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg><h3>Used tires</h3><p>Ask what we have in your size.</p></div>
+      <div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/></svg><h3>New tires</h3><p>New tires for most cars and trucks.</p></div>
+      <div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 12l6-4M12 12l-6-4M12 12v7"/><circle cx="12" cy="12" r="2"/></svg><h3>Custom wheels</h3><p>Ask us about custom wheels for your ride.</p></div>
+      <div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg><h3>Tire repair</h3><p>Flats and tire repairs, so you're not stuck.</p></div>
+      <div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 16V7h11v9M14 10h4l3 3v3h-7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg><h3>Cars &amp; trucks</h3><p>We fit most cars and trucks.</p></div>
+      <div class="svc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 4h8M9 2v4M15 2v4"/><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 11h8M8 15h5"/></svg><h3>Estimates</h3><p>Call or send the form below to get an estimate.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <span class="kicker">Why Fontana keeps coming back</span>
+    <h2>A family tire shop since 1981</h2>
+    <p class="lead">Eaton's is family-owned and operated. Some of our customers have been coming here for as long as they can remember.</p>
+    <div class="whys">
+      <div class="w"><span class="big">1981</span><h3>Established</h3><p>Family-owned and operated, in business since 1981.</p></div>
+      <div class="w"><span class="big">Fast</span><h3>Back on the road</h3><p>Our mission is quality service that gets you back on the road quickly.</p></div>
+      <div class="w"><span class="big">¡Sí!</span><h3>Se habla español</h3><p>Come in and talk tires in English or Spanish.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="photos">
+  <div class="wrap">
+    <span class="kicker">The shop</span>
+    <h2>Find us on Valley Blvd</h2>
+    <div class="pics">
+      <figure><img src="photos/yard1.jpg" alt="Stacks of tires under the canopy at Eaton's Tire Service" loading="lazy"><figcaption>Tires stacked and ready</figcaption></figure>
+      <figure><img src="photos/brakes.jpg" alt="A vehicle up on a floor jack with a wheel off in the shop" loading="lazy" style="object-position:30% 50%"><figcaption>In the shop</figcaption></figure>
+      <figure><img src="photos/yard2.jpg" alt="Rows of tires in the yard at Eaton's" loading="lazy"><figcaption>Plenty of sizes in the yard</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="rhead">
+      <div><span class="kicker">Reviews</span><h2>What customers say</h2></div>
+      <div class="score"><b>4.6</b><div><span class="s" aria-hidden="true">★★★★★</span><small>352 Google reviews</small></div></div>
+    </div>
+    <div class="qs">
+      <div class="q"><span class="s" aria-hidden="true">★★★★★</span><p>"I love this place, I’ve been coming here for years. Good prices on tires and always great work done. I’ve recommended this place to several friends who are all happy and very satisfied. Great employees as well."</p><cite>Eric <span>· Facebook review</span></cite></div>
+      <div class="q"><span class="s" aria-hidden="true">★★★★★</span><p>"My whole family has been coming here for all of our tire repairs for emergency replacements for as long as I can remember!"</p><cite>Renee <span>· Facebook review</span></cite></div>
+      <div class="q"><span class="s" aria-hidden="true">★★★★★</span><p>"Great service with affordable prices and all done fairly quick"</p><cite>Luis <span>· Facebook review</span></cite></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap visit">
+    <div class="card">
+      <span class="kicker">Hours &amp; location</span>
+      <h3>Come see us</h3>
+      <ul class="hrs">
+        <li><b>Monday – Friday</b><span>7 AM – 5 PM</span></li>
+        <li><b>Saturday</b><span>7 AM – 4 PM</span></li>
+        <li><b>Sunday</b><span class="off">Closed</span></li>
+      </ul>
+      <span class="esp">Se habla español</span>
+      <div class="where">
+        <p>15319 Valley Blvd<br>Fontana, CA 92335</p>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Eaton%27s+Tire+Service+15319+Valley+Blvd+Fontana+CA+92335" target="_blank" rel="noopener">Get directions →</a><br>
+        <a href="tel:+19093509970">Call (909) 350-9970 →</a>
+      </div>
+    </div>
+    <div class="card">
+      <span class="kicker">Request an estimate</span>
+      <h3>Tell us what you need</h3>
+      <form id="f">
+        <div class="two">
+          <label>Your name<input name="name" autocomplete="name" required></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+        </div>
+        <label>Tire size or vehicle<input name="size" placeholder="Example: 265/70R17, or 2015 F-150"></label>
+        <label>What do you need?<textarea name="need" placeholder="Example: two used tires, or a flat repaired" required></textarea></label>
+        <label>Preferred day
+          <select name="day"><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option></select>
+        </label>
+        <button class="btn btn-red" type="submit">Send request</button>
+        <p class="done" id="done" role="status">Preview only: on your live site this goes straight to your phone and email.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Eaton's Tire Service, Inc.</b><p>15319 Valley Blvd, Fontana, CA 92335</p><p><a href="tel:+19093509970">(909) 350-9970</a></p></div>
+    <div><p>Mon – Fri 7 AM – 5 PM · Sat 7 AM – 4 PM · Sun closed</p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Eaton%27s+Tire+Service+15319+Valley+Blvd+Fontana+CA+92335" target="_blank" rel="noopener">Get directions</a></p></div>
+    <div class="credit"><span>© 2026 Eaton's Tire Service, Inc. · Fontana, California</span><span>Demo website by <a href="https://avyo.net" target="_blank" rel="noopener">Avyo</a></span></div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-red" href="tel:+19093509970">Call (909) 350-9970</a>
+  <a class="btn btn-out" href="https://www.google.com/maps/search/?api=1&amp;query=Eaton%27s+Tire+Service+15319+Valley+Blvd+Fontana+CA+92335" target="_blank" rel="noopener">Directions</a>
+</div>
+
+<script>
+document.getElementById('f').addEventListener('submit', function (e) { e.preventDefault(); document.getElementById('done').style.display = 'block'; });
+</script>
+</body>
+</html>
