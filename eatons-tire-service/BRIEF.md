@@ -57,3 +57,6 @@ Result: FIXED (small wording change).
 - **Website:** none. usedtiresfontana.com and other likely domains are NXDOMAIN. eatonstire.com belongs to a different shop in St Helens, OR.
 - **Email:** renatomar@yahoo.com, from the "Email Business" mailto on the *claimed* YP listing "Eaton Tire Repair" (same address and phone): https://www.yellowpages.com/fontana-ca/mip/eaton-tire-repair-30457437. yahoo.com has MX records.
 - **Technical:** noindex is present; all 5 tel: links are +19093509970; no prices; the banner is present; og:image is the absolute URL; og.jpg is 1200x630 (404 live until pushed).
+
+## Audit 2026-12-15 (counts)
+- Google Maps mobile view (Playwright, iPhone 13), searched name + address on 2026-12-15: Google shows 4.6 stars from 345 reviews. Page said 352 (Birdeye tally). Updated every count in index.html (meta description, hero, why-us/reviews text) from 352 to 345; rating 4.6 unchanged. og.jpg re-rendered at 1200x630 with the new count. Note: the facts table above still records the earlier 352 figure; 345 is the current Google count.

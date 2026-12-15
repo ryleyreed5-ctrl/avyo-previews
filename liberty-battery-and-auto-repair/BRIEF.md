@@ -58,3 +58,6 @@ Result: FIXED (several claims removed, photo edited).
 - **Website:** none. libertybatteryco.com is NXDOMAIN (it was live in Sept 2024 per the Wayback index; the archived copy is blocked here). No other site was found.
 - **Email:** carolynmartinez58@yahoo.com, from the "Email Business" mailto on YP https://www.yellowpages.com/compton-ca/mip/liberty-battery-19720129. **This listing is not claimed**, and the address looks personal, so call to check before relying on it. yahoo.com has MX records.
 - **Technical:** noindex is present; all 5 tel: links are +13105372007; no prices; the banner is present; og:image is the absolute URL; og.jpg is 1200x630 (404 live until pushed).
+
+## Audit 2026-12-15 (counts)
+- Google Maps mobile view (Playwright, iPhone 13), searched name + address on 2026-12-15: Google shows 4.4 stars from 288 reviews. Page says "280+", which is consistent with Google's 288 (not the Birdeye 329), so left unchanged; og.jpg not touched.

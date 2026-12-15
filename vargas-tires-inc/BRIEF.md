@@ -57,3 +57,6 @@ Removed / changed:
 Confirmed: name, address, phone (Google, YP, Birdeye); Google 4.3 (Google limited view) and 322 Google reviews (Birdeye tally); open 7 days (YP Mon–Sat 8–7, Sun 9–4:30; Birdeye wider); YP categories; YP payment list, private lot, wheelchair accessible; all three quotes verbatim on Birdeye.
 Website: none. Google lists only facebook.com; MapQuest lists vargastiresandwheels.com, which does not resolve (NXDOMAIN); vargastires.com is an expired NameBright parking page.
 Email: vargastires@yahoo.com, mailto on https://www.yellowpages.com/compton-ca/mip/vargas-tires-6303082 ; yahoo.com MX OK.
+
+## Audit 2026-12-15 (counts)
+- Google Maps mobile view (Playwright, iPhone 13), searched name + address on 2026-12-15: Google shows 4.3 stars from 293 reviews. Page said 322 (Birdeye tally). Updated every count in index.html (meta description, hero, why-us/reviews text) from 322 to 293; rating 4.3 unchanged. og.jpg re-rendered at 1200x630 with the new count. Note: the facts table above still records the earlier 322 figure; 293 is the current Google count.

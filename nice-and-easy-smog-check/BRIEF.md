@@ -56,3 +56,6 @@ Independent fact check against Birdeye, YP (https://www.yellowpages.com/temecula
 
 ## Coordinator edit 2026-12-15
 Removed all STAR wording (title, brand line, hero, ticket, services card, form option, meta description). The BAR report card shows the STAR certification "under review" with a failing current quarter, so STAR is not claimed. Kept the verified license #277194 (Test & Repair).
+
+## Audit 2026-12-15 (counts)
+- Google Maps mobile view (Playwright, iPhone 13), searched name + address on 2026-12-15: Google shows 4.9 stars from 478 reviews. Page said 456 (Birdeye tally). Updated every count in index.html (meta description, hero, why-us/reviews text) from 456 to 478; rating 4.9 unchanged. og.jpg re-rendered at 1200x630 with the new count. Note: the facts table above still records the earlier 456 figure; 478 is the current Google count.

@@ -55,3 +55,6 @@ Independent fact check against Birdeye, YP (https://www.yellowpages.com/moreno-v
 - Verified: name, address, phone, hours, YP categories and payment list, quotes (Edward's has a stray space removed before the final period; otherwise word-for-word).
 - No website: jsfamilyautocenter.com returns 503 "upstream connect error"; jsfamilyauto.com is a different mobile mechanic ((760) number); Birdeye only links Facebook.
 - Email jsfamilyauto1@gmail.com is on the YP page above ("Email Business"); gmail.com has MX.
+
+## Audit 2026-12-15 (counts)
+- Google Maps mobile view (Playwright, iPhone 13), searched name + address on 2026-12-15: Google shows 4.2 stars from 256 reviews. Page already says 256, so no change; og.jpg not touched.

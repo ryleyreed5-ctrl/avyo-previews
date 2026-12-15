@@ -55,3 +55,6 @@ Confirmed: name, 5351 Lincoln Ave Unit B, phone (Google, YP, Birdeye); Google 4.
 Website: none (Google shows "Add website").
 
 **EMAIL PROBLEM, do not send:** gustavo@fasttire.com is listed on the YP page and its localsearch.com mirror, but fasttire.com now serves the site of an unrelated shop, "Fast Tire & Auto Service", 30027 Winter Hawk Rd, Menifee (Goodyear TSN dealer), with no mention of Cypress. The mailbox would land in another business's Google Workspace (or bounce). No other public email found for the Cypress shop.
+
+## Audit 2026-12-15 (counts)
+- Google Maps mobile view (Playwright, iPhone 13), searched name + address on 2026-12-15: Google shows 4.5 stars from 268 reviews. Page said 300 (Birdeye tally). Updated every count in index.html (meta description, hero, why-us/reviews text) from 300 to 268; rating 4.5 unchanged. og.jpg re-rendered at 1200x630 with the new count. Note: the facts table above still records the earlier 300 figure; 268 is the current Google count.

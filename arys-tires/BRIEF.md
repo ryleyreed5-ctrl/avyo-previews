@@ -55,3 +55,6 @@ Result: FIXED (one line removed).
 - **Website:** none working. arystires.localsearch.com is a directory page. **Note:** arystiresshop.com (it matches the email) is a Squarespace "Próximamente / En construcción" parking page, registered 2025-02-14. The owner may already be planning a site, so it is worth knowing before the pitch.
 - **Email:** arystiresshop@gmail.com, from the "Email Business" mailto on the *claimed* YP listing https://www.yellowpages.com/san-bernardino-ca/mip/arys-tires-510130877. gmail.com has MX records.
 - **Technical:** noindex is present; all 5 tel: links are +19093799250; no prices; the top banner is present; og:image is the absolute URL; og.jpg is 1200x630 locally (it returns 404 live until pushed).
+
+## Audit 2026-12-15 (counts)
+- Google Maps mobile view (Playwright, iPhone 13), searched name + address on 2026-12-15: Google shows 4.8 stars from 354 reviews. Page said 378 (Birdeye tally). Updated every count in index.html (meta description, hero, why-us/reviews text) from 378 to 354; rating 4.8 unchanged. og.jpg re-rendered at 1200x630 with the new count. Note: the facts table above still records the earlier 378 figure; 354 is the current Google count.

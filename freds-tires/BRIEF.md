@@ -57,3 +57,6 @@ Independent fact check against Birdeye, YP (https://www.yellowpages.com/yucca-va
 - Verified: name, address, phone, Mon–Fri 8–4 hours, 4.9 / Google (320) on Birdeye, YP payment list, all three quotes word-for-word, "Old Town" and "Morongo Basin" from reviews, "experienced help ... done right, and on time" from June B.'s YP review.
 - No website: freds-tires.business.site is 404; MapQuest lists fredstireyv.com, which does not resolve (NXDOMAIN); fredstire.com is a parked lander; fredstires.com is an unrelated shop in Stillwater, MN.
 - Email tireguy1958@gmail.com is on the YP page above ("Email Business"); gmail.com has MX.
+
+## Audit 2026-12-15 (counts)
+- Google Maps mobile view (Playwright, iPhone 13), searched name + address on 2026-12-15: Google shows 4.9 stars from 311 reviews. Page said 320 (Birdeye tally). Updated every count in index.html (meta description, hero, why-us/reviews text) from 320 to 311; rating 4.9 unchanged. og.jpg re-rendered at 1200x630 with the new count. Note: the facts table above still records the earlier 320 figure; 311 is the current Google count.

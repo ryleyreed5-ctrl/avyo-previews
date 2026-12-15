@@ -51,3 +51,6 @@ Confirmed: name (Google "Desert Tires II"), 12425 Palm Dr, (760) 288-4292; Googl
 Website: none. deserttires2.webstarts.com is 404; Google shows "Add website" and "Claim this business".
 Unverified lead: a BizQuest ad "Tire Shop (Desert Hot Springs)" for sale exists (page blocked, 403), so it may or may not be this shop.
 Email: deserttires@hotmail.com, mailto on https://www.yellowpages.com/desert-hot-springs-ca/mip/desert-tires-2-465260294 ; hotmail.com MX OK.
+
+## Audit 2026-12-15 (counts)
+- Google Maps mobile view (Playwright, iPhone 13), searched name + address on 2026-12-15: Google shows 4.3 stars from 226 reviews. Page said 239 (Birdeye tally). Updated every count in index.html (meta description, hero, why-us/reviews text) from 239 to 226; rating 4.3 unchanged. og.jpg re-rendered at 1200x630 with the new count. Note: the facts table above still records the earlier 239 figure; 226 is the current Google count.

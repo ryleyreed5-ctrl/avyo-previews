@@ -56,3 +56,6 @@ Removed / changed:
 Confirmed: Google name "El Caballo Tire Shop & Auto Repair", 1107 (W) 5th St, (909) 885-1395, Google 4.3 (limited view); 283 Google reviews (Birdeye); hours Mon–Fri 8–6, Sat 8–5 (YP + Birdeye; Google Monday 8–6); YP categories and payment list; quotes verbatim (Carlos trimmed with …).
 Website: none. Old business.site URL is 404; YP "website" ethicalcommunity.org/elcaballoautorepair returns an empty 4-byte page; Google shows "Add website".
 Email: hmorales25@roadrunner.com, mailto on https://www.yellowpages.com/san-bernardino-ca/mip/el-caballo-tire-shop-8138298 ; roadrunner.com MX OK (cloudfilter.net).
+
+## Audit 2026-12-15 (counts)
+- Google Maps mobile view (Playwright, iPhone 13), searched name + address on 2026-12-15: Google shows 4.3 stars from 259 reviews. Page said 283 (Birdeye tally). Updated every count in index.html (meta description, hero, why-us/reviews text) from 283 to 259; rating 4.3 unchanged. og.jpg re-rendered at 1200x630 with the new count. Note: the facts table above still records the earlier 283 figure; 259 is the current Google count.

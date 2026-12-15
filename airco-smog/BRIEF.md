@@ -57,3 +57,6 @@ Result: FIXED (one claim removed, photo edited).
 - **Website:** none. airco-smog.business.site returns 404; aircosmog.com/.net and aircosmoginc.com are NXDOMAIN; YP shows "Add Website".
 - **Email:** aircosmog@outlook.com, from the "Email Business" mailto on YP https://www.yellowpages.com/lake-elsinore-ca/mip/airco-smog-7928995 (listing not marked claimed; the address matches the business name). outlook.com has MX records.
 - **Technical:** noindex is present; all 5 tel: links are +19512459762; no prices; the banner is present; og:image is the absolute URL; og.jpg is 1200x630 (404 live until pushed).
+
+## Audit 2026-12-15 (counts)
+- Google Maps mobile view (Playwright, iPhone 13), searched name + address on 2026-12-15: Google shows 4.8 stars from 215 reviews. Page said 231 (Birdeye tally). Updated every count in index.html (meta description, hero, why-us/reviews text) from 231 to 215; rating 4.8 unchanged. og.jpg re-rendered at 1200x630 with the new count. Note: the facts table above still records the earlier 231 figure; 215 is the current Google count.

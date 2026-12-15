@@ -56,3 +56,6 @@ Removed / changed:
 Confirmed: name, 895 S East St Ste 105, phone (Google, YP, Birdeye); Google 4.9 (limited view), 259 Google reviews (Birdeye); weekday hours 8:30–5:30 (YP + Birdeye); payment and wheelchair access (YP); quotes verbatim.
 Website: none of its own (Google "Add website"). NOTE: another agency already built an unsolicited demo, https://sangs-smog-b6.pages.dev/ ("Built by SiteDone.co, Demo site, not affiliated with the actual business"). Not the shop's site, but they have likely been pitched already.
 Email: sunkistunocal76@gmail.com, mailto on https://www.yellowpages.com/anaheim-ca/mip/sangs-smog-auto-repair-483353388 (also on sangssmogautorepair.localsearch.com); gmail.com MX OK.
+
+## Audit 2026-12-15 (counts)
+- Google Maps mobile view (Playwright, iPhone 13), searched name + address on 2026-12-15: Google shows 4.9 stars from 253 reviews. Page said 259 (Birdeye tally). Updated every count in index.html (meta description, hero, why-us/reviews text) from 259 to 253; rating 4.9 unchanged. og.jpg re-rendered at 1200x630 with the new count. Note: the facts table above still records the earlier 259 figure; 253 is the current Google count.

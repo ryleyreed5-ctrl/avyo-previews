@@ -53,3 +53,6 @@ Result: FIXED (hours detail removed). **Email is weak.**
 - **Website:** none. a1tiresbaseline.com and other likely domains are NXDOMAIN.
 - **Email:** shannondebenedictis@gmail.com, from the "Email Business" mailto on YP https://www.yellowpages.com/san-bernardino-ca/mip/a1-tires-538493464. The **listing is not claimed** ("Is this your business?"), the address is personal, and nothing else ties it to the shop. Phone first.
 - **Technical:** noindex is present; all 5 tel: links are +19094628680; no prices; the banner is present; og:image is the absolute URL; og.jpg is 1200x630 (404 live until pushed) and still matches the page.
+
+## Audit 2026-12-15 (counts)
+- Google Maps mobile view (Playwright, iPhone 13), searched name + address on 2026-12-15: Google shows 4.5 stars from 382 reviews. Page said 410 (Birdeye tally). Updated every count in index.html (meta description, hero, why-us/reviews text) from 410 to 382; rating 4.5 unchanged. og.jpg re-rendered at 1200x630 with the new count. Note: the facts table above still records the earlier 410 figure; 382 is the current Google count.

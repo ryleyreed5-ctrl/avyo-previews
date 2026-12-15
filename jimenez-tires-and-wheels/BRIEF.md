@@ -51,3 +51,6 @@ Removed / changed:
 Confirmed: name, 17061 D St, (442) 327-9487 (Google, YP, Birdeye); Google 4.9 (limited view), 221 Google reviews (Birdeye); services (YP business text); quotes verbatim.
 Website: none (Google "Add website"; YP only a localsearch.com listing page).
 Email: aguayoklawdya@yahoo.com, mailto on https://www.yellowpages.com/victorville-ca/mip/jimenez-tires-and-wheels-542202711 (also on jimeneztiresandwheels.localsearch.com); yahoo.com MX OK.
+
+## Audit 2026-12-15 (counts)
+- Google Maps mobile view (Playwright, iPhone 13), searched name + address on 2026-12-15: Google shows 4.9 stars from 214 reviews. Page said 221 (Birdeye tally). Updated every count in index.html (meta description, hero, why-us/reviews text) from 221 to 214; rating 4.9 unchanged. og.jpg re-rendered at 1200x630 with the new count. Note: the facts table above still records the earlier 221 figure; 214 is the current Google count.
