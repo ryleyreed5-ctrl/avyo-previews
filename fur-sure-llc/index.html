@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fur Sure | Dog Grooming, Day Care &amp; Boarding in Sonora, CA</title>
+<meta name="description" content="Dog grooming, day care, boarding and pet supplies at Mono Village Center in Sonora, CA. Open 7 days.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101616);--ink:light-dark(#173030,#ecf5f4);--soft:light-dark(#eef7f6,#152020);--mute:light-dark(#4d6463,#aac2c0);--acc:#ff7a59;--acc-ink:#1b1010;--dark:#0f4c4c;--bar:#127272}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Baloo 2',Georgia,serif;line-height:1.1;margin:0 0 .4em;font-weight:800}
+h1{font-size:clamp(34px,6vw,56px)}
+h2{font-size:clamp(28px,4vw,40px)}
+h3{font-size:22px}
+a{color:inherit}
+img{max-width:100%;height:auto}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:8px 22px;border-radius:14px;font-weight:700;text-decoration:none;font-size:17px;max-width:100%}
+.acc{background:var(--acc);color:var(--acc-ink)}
+.line{border:2px solid currentColor}
+.bar{background:var(--bar);color:#fff;font-size:14px;text-align:center;padding:8px 12px}
+.bar a{color:#fff}
+nav{background:var(--dark);color:#fff;position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+.logo{font-family:'Baloo 2',Georgia,serif;font-weight:800;font-size:23px;text-decoration:none;line-height:1.15}
+.logo span{color:var(--acc)}
+nav .links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav .links a{text-decoration:none;color:#e6e6e6;font-weight:600}
+@media(max-width:700px){nav .links a.hide{display:none}}
+.hero{background:var(--dark);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:36px;align-items:center;padding-block:48px 56px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:28px 40px}}
+.hero p{color:#e2e2e2;font-size:19px;max-width:34em}
+.hero img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;border-radius:12px;display:block;border:3px solid var(--acc)}
+.stars{color:var(--acc);font-weight:700;margin:0 0 18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+section{padding:64px 0}
+.soft{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
+.card{background:var(--bg);border-radius:12px;padding:22px;border-top:5px solid var(--acc)}
+.soft .card{box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.card p{margin:0;color:var(--mute)}
+.lead{color:var(--mute);max-width:40em;margin:0 0 28px}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.photos img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block}
+.photos img.wide{grid-column:1/-1;aspect-ratio:auto}
+blockquote{margin:0;background:var(--bg);border-radius:12px;padding:22px;border-left:5px solid var(--acc)}
+.soft blockquote{box-shadow:0 1px 3px rgba(0,0,0,.08)}
+blockquote p{margin:0 0 12px;font-size:18px}
+blockquote footer{color:var(--mute);font-size:15px}
+.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+.visit dl{margin:0}
+.visit dt{font-weight:700;margin-top:12px}
+.visit dd{margin:0;color:var(--mute);overflow-wrap:anywhere}
+.avatar{width:120px;height:120px;border-radius:50%;object-fit:cover;display:block;margin:0 0 14px;border:3px solid var(--acc)}
+.big{background:var(--acc);color:var(--acc-ink);text-align:center}
+.big p{max-width:34em;margin:0 auto 20px}
+.big .btn{background:var(--dark);color:#fff}
+footer.site{background:var(--dark);color:#bbb;font-size:14px;padding:26px 0;text-align:center;overflow-wrap:anywhere}
+footer.site a{color:#eee}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="bar">Free example website made for Fur Sure by <a href="https://avyo.net">Avyo</a></div>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Fur <span>Sure</span></a>
+    <div class="links">
+      <a class="hide" href="#services">Services</a>
+      <a class="hide" href="#reviews">Reviews</a>
+      <a class="hide" href="#visit">Visit</a>
+      <a class="btn acc" href="tel:+12096300068">Call (209) 630-0068</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="stars">★ 4.8 from 63 Google reviews</p>
+      <h1>Grooming, day care and boarding in Sonora, all under one roof</h1>
+      <p>Baths, haircuts and nail trims, a safe place to play while you&#x27;re at work, and overnight stays when you&#x27;re away. Open seven days at Mono Village Center.</p>
+      <div class="cta">
+        <a class="btn acc" href="tel:+12096300068">Call to book</a>
+        <a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=14685+Mono+Way+Sonora+CA+95370">Get directions</a>
+      </div>
+    </div>
+    <img src="owners.jpg" alt="Garrett and Conner Wells, the founders of Fur Sure, with two cattle dogs" width="582" height="896">
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Everything your dog needs</h2>
+    <p class="lead">Run by Garrett and Conner Wells, members of the AKC and the California Professional Pet Groomers Association.</p>
+    <div class="grid">
+      <div class="card"><h3>Grooming</h3><p>Baths tailored to your dog&#x27;s coat type, professional haircuts, nail trims, de-shedding, flea and tick treatments, even de-skunking.</p></div>
+      <div class="card"><h3>Day care</h3><p>Large and small play areas with indoor and outdoor access, plus a separate day care area for cats.</p></div>
+      <div class="card"><h3>Boarding</h3><p>Overnight stays with daily activities and time to socialize. Vaccinations are required.</p></div>
+      <div class="card"><h3>Pet supplies</h3><p>Food, treats, toys and accessories in our retail area.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="reviews">
+  <div class="wrap">
+    <h2>What our customers say</h2>
+    <p class="lead">Real reviews from our Google listing.</p>
+    <div class="grid">
+      <blockquote><p>"Garrett is a knowledgable, friendly groomer. He spent the time to discuss grooming ideas and it was easy to see he is a professional groomer."</p><footer>Robert N., Google review</footer></blockquote>
+      <blockquote><p>"My dog, Billie, gets anxious with bath time and grooming, but she did so great today! They were so professional and accommodating to her."</p><footer>Christianna Y., Google review</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Inside Fur Sure</h2>
+    <p class="lead">Our team, our play yard and our grooming room.</p>
+    <div class="photos">
+      <img src="owners.jpg" alt="The Fur Sure founders with two of their dogs" width="582" height="896" loading="lazy">
+      <img src="daycare.jpg" alt="A golden retriever in the day care play area at Fur Sure" width="671" height="896" loading="lazy">
+      <img src="grooming.jpg" alt="A Fur Sure groomer bathing a husky in the grooming tub" width="742" height="896" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="visit">
+  <div class="wrap visit">
+    <div>
+      <h2>Visit or call</h2>
+      <dl>
+        <dt>Address</dt><dd>14685 Mono Way, Sonora, CA 95370<br>Mono Village Center, East Sonora</dd>
+        <dt>Hours</dt><dd>Monday to Saturday, 7 AM to 7 PM<br>Sunday, 9 AM to 5 PM</dd>
+        <dt>Phone</dt><dd><a href="tel:+12096300068">(209) 630-0068</a></dd>
+        <dt>Email</dt><dd><a href="mailto:fursurellc@gmail.com">fursurellc@gmail.com</a></dd>
+      </dl>
+    </div>
+    <div class="card">
+      <h3>New to Fur Sure?</h3>
+      <p>Give us a call to set up a first groom, a day care visit or a boarding stay.</p>
+      <div class="cta"><a class="btn acc" href="tel:+12096300068">Call (209) 630-0068</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="big">
+  <div class="wrap">
+    <h2>Book your dog&#x27;s next groom or stay</h2>
+    <p>Open early and late, seven days a week, right on Mono Way in Sonora.</p>
+    <a class="btn" href="tel:+12096300068">Call (209) 630-0068</a>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">Fur Sure LLC · 14685 Mono Way, Sonora, CA 95370<br>Free example website by <a href="https://avyo.net">Avyo</a> · (209) 801-4891</div>
+</footer>
+</body>
+</html>
