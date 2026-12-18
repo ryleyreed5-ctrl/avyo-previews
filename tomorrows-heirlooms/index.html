@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tomorrow's Heirlooms | Vintage-Inspired Boutique on Main St, Sutter Creek</title>
+<meta name="description" content="Tomorrow's Heirlooms: a vintage-inspired boutique at 49 Main St, Sutter Creek, CA, with home decor, women's and children's clothing, jewelry and gifts. Open daily 10 to 5. (209) 267-5505.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffcf6,#151413);--ink:light-dark(#2b2622,#f1ece6);--soft:light-dark(#eef5f1,#1d2120);--mute:light-dark(#615850,#bdb4ab);--mint:#a9d3c3;--copper:#b4643a;--frame:#22201f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Karla,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.12;margin:0 0 .45em;font-weight:700}
+h1{font-size:clamp(34px,5.4vw,56px)}
+h2{font-size:clamp(29px,3.8vw,40px)}
+h3{font-size:22px;font-weight:600}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:4px;font-weight:700;text-decoration:none;font-size:17px}
+.copper{background:var(--copper);color:#fff}
+.line{border:2px solid currentColor}
+.bar{background:#7a4126;color:#fff;font-size:14px;text-align:center;padding:8px 12px}
+.bar a{color:#fff}
+nav{background:var(--frame);color:#fff;position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+.logo{font-family:"Playfair Display",serif;font-style:italic;font-weight:600;font-size:24px;text-decoration:none}
+.logo span{color:var(--mint)}
+nav .links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav .links a{text-decoration:none;color:#e4ddd5;font-weight:500}
+@media(max-width:720px){nav .links a.hide{display:none}}
+.hero{background:var(--soft)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;padding-block:52px 60px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:30px 42px}}
+.hero p{color:var(--mute);font-size:19px;max-width:34em}
+.hero img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;display:block;border:6px solid var(--bg);box-shadow:0 10px 30px rgba(40,30,20,.18)}
+.stars{color:var(--copper);font-weight:700;margin:0 0 16px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+section{padding:66px 0}
+.soft{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
+.card{background:var(--bg);border-radius:6px;padding:22px;border-top:4px solid var(--mint)}
+.soft .card{box-shadow:0 1px 4px rgba(40,30,20,.09)}
+.card p{margin:0;color:var(--mute)}
+.lead{color:var(--mute);max-width:40em;margin:0 0 28px}
+.photos{display:grid;grid-template-columns:2fr 1fr;gap:14px}
+.photos img{width:100%;height:100%;object-fit:cover;border-radius:6px;display:block}
+.photos img:first-child{grid-row:span 3;aspect-ratio:4/3}
+@media(max-width:720px){.photos{grid-template-columns:minmax(0,1fr)}.photos img:first-child{grid-row:auto}.photos img{aspect-ratio:4/3}}
+blockquote{margin:0;background:var(--bg);border-radius:6px;padding:22px;border-left:4px solid var(--copper)}
+.soft blockquote{box-shadow:0 1px 4px rgba(40,30,20,.09)}
+blockquote p{margin:0 0 12px;font-size:18px}
+blockquote footer{color:var(--mute);font-size:15px}
+.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+.visit dl{margin:0}
+.visit dt{font-weight:700;margin-top:12px}
+.visit dd{margin:0;color:var(--mute)}
+.big{background:var(--frame);color:#fff;text-align:center}
+.big p{max-width:34em;margin:0 auto 22px;color:#ddd5cc}
+footer.site{background:var(--frame);color:#a79e95;font-size:14px;padding:26px 0;text-align:center;border-top:1px solid #3a3634}
+footer.site a{color:#eee7df}
+:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="bar">Free example website made for Tomorrow's Heirlooms by <a href="https://avyo.net">Avyo</a></div>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Tomorrow's <span>Heirlooms</span></a>
+    <div class="links">
+      <a class="hide" href="#shop">Shop</a>
+      <a class="hide" href="#reviews">Reviews</a>
+      <a class="hide" href="#visit">Visit</a>
+      <a class="btn copper" href="tel:+12092675505">Call (209) 267-5505</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="stars">★★★★★ 5.0 from 4 Google reviews</p>
+      <h1>Find something you'll keep for years, right on Main Street in Sutter Creek</h1>
+      <p>A vintage-inspired boutique in the heart of Sierra foothill wine country, with home decor, romantic and fun clothing, jewelry and gifts for women and children. Open every day.</p>
+      <div class="cta">
+        <a class="btn copper" href="https://www.google.com/maps/search/?api=1&query=Tomorrow%27s+Heirlooms+49+Main+St+Sutter+Creek+CA+95685">Get directions</a>
+        <a class="btn line" href="tel:+12092675505">Call the shop</a>
+      </div>
+    </div>
+    <img src="display.jpg" alt="A spring display inside Tomorrow's Heirlooms, with tulips, candles and an embroidered white dress" width="958" height="718">
+  </div>
+</header>
+
+<section id="shop">
+  <div class="wrap">
+    <h2>What you'll find</h2>
+    <p class="lead">Every corner of the shop is styled, so it's easy to lose track of time. Here's a taste of what's on the floor.</p>
+    <div class="grid">
+      <div class="card"><h3>Home decor</h3><p>Vintage-inspired furnishings and pieces that make a room feel lived in and loved.</p></div>
+      <div class="card"><h3>Women's clothing</h3><p>Romantic, fun clothing, plus handbags and shoes.</p></div>
+      <div class="card"><h3>Jewelry and accessories</h3><p>Little finishing touches for yourself or someone else.</p></div>
+      <div class="card"><h3>Kids and baby</h3><p>Clothing, soft toys and baby gifts for the little ones.</p></div>
+      <div class="card"><h3>Gifts</h3><p>Aprons, candles, kitchen tins and treasures for every occasion.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="reviews">
+  <div class="wrap">
+    <h2>What shoppers say</h2>
+    <p class="lead">Real reviews from our Google listing.</p>
+    <div class="grid">
+      <blockquote><p>"Lovely shop. Lovely owner. Great assortment of clothing items, baby items, gifts, handbags, shoes. Bought a couple bags full today! All at reasonable, not overpriced boutique pricing."</p><footer>C. T., Google review</footer></blockquote>
+      <blockquote><p>"Love this adorable boutique! My new go-to place 💕"</p><footer>Cara P., Google review</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="photos">
+  <div class="wrap">
+    <h2>Step inside</h2>
+    <p class="lead">Look for our oval sign with the copper birds at 49 Main St. We've been part of Sutter Creek for over 25 years.</p>
+    <div class="photos">
+      <img src="aprons.jpg" alt="Colorful aprons, dog-themed tins and gifts on display at Tomorrow's Heirlooms" width="1216" height="813">
+      <img src="sign.jpg" alt="The Tomorrow's Heirlooms hanging sign, a mint oval with copper birds and the letters th" width="1018" height="530">
+      <img src="kids.jpg" alt="Plush lions and giraffes with a children's book on a shelf" width="958" height="718">
+      <img src="welcome.jpg" alt="A rustic metal Welcome heart and plaid blankets inside the shop" width="406" height="530">
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="visit">
+  <div class="wrap visit">
+    <div>
+      <h2>Visit or call</h2>
+      <dl>
+        <dt>Address</dt><dd>49 Main St, Sutter Creek, CA 95685</dd>
+        <dt>Hours</dt><dd>Open daily, 10 AM to 5 PM</dd>
+        <dt>Phone</dt><dd><a href="tel:+12092675505">(209) 267-5505</a></dd>
+        <dt>Email</dt><dd><a href="mailto:tomorrowsheirlooms1@gmail.com">tomorrowsheirlooms1@gmail.com</a></dd>
+      </dl>
+    </div>
+    <div class="card">
+      <h3>Looking for something special?</h3>
+      <p>Shopping for a gift or a new piece for your home? Give us a call with any questions before you stop by.</p>
+      <div class="cta"><a class="btn copper" href="tel:+12092675505">Call (209) 267-5505</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="big">
+  <div class="wrap">
+    <h2>Make a stop on Main Street</h2>
+    <p>Browsing Sutter Creek's shops and tasting rooms? Save time for us. We're open 10 to 5, every day.</p>
+    <a class="btn copper" href="https://www.google.com/maps/search/?api=1&query=Tomorrow%27s+Heirlooms+49+Main+St+Sutter+Creek+CA+95685">Get directions</a>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">Tomorrow's Heirlooms · 49 Main St, Sutter Creek, CA<br>Free example website by <a href="https://avyo.net">Avyo</a> · (209) 801-4891</div>
+</footer>
+</body>
+</html>

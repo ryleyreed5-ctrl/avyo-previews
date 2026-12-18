@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery 10 | Artist-Run Fine Art Gallery in Sutter Creek, CA</title>
+<meta name="description" content="Gallery 10: an artist-run gallery of Gold Country fine art, jewelry, photography and pottery since 1995, in a historic 1890s building at 15A Eureka St, Sutter Creek, CA. (209) 267-0203.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#131211);--ink:light-dark(#1f1c19,#f3efe9);--soft:light-dark(#f6f2ec,#1c1a18);--mute:light-dark(#5e5850,#bab2a7);--gold:#c9a24a;--wood:#6b4a2f;--olive:#55613d;--dark:#1a1816}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1;margin:0 0 .45em;font-weight:700}
+h1{font-size:clamp(34px,5.4vw,56px)}
+h2{font-size:clamp(29px,3.8vw,40px)}
+h3{font-size:22px;font-weight:600}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:2px;font-weight:600;text-decoration:none;font-size:17px}
+.gold{background:var(--gold);color:#1a1816}
+.line{border:2px solid currentColor}
+.bar{background:var(--olive);color:#fff;font-size:14px;text-align:center;padding:8px 12px}
+.bar a{color:#fff}
+nav{background:var(--dark);color:#fff;position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+.logo{font-family:Fraunces,serif;font-weight:700;font-size:25px;text-decoration:none}
+.logo span{color:var(--gold)}
+nav .links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav .links a{text-decoration:none;color:#ddd6cc;font-weight:500}
+@media(max-width:720px){nav .links a.hide{display:none}}
+.hero{background:var(--dark);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;padding-block:52px 60px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:30px 42px}}
+.hero p{color:#d9d1c6;font-size:19px;max-width:34em}
+.hero img{width:100%;aspect-ratio:850/813;object-fit:cover;display:block;border:10px solid #f4efe6;box-shadow:0 12px 34px rgba(0,0,0,.45)}
+.stars{color:var(--gold);font-weight:600;margin:0 0 16px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+section{padding:66px 0}
+.soft{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px}
+.card{background:var(--bg);padding:22px;border-top:4px solid var(--gold)}
+.soft .card{box-shadow:0 1px 4px rgba(40,30,20,.09)}
+.card p{margin:0;color:var(--mute)}
+.lead{color:var(--mute);max-width:40em;margin:0 0 28px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}
+@media(max-width:820px){.split{grid-template-columns:minmax(0,1fr)}}
+.split img{width:100%;aspect-ratio:795/813;object-fit:cover;display:block}
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.photos img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+@media(max-width:720px){.photos{grid-template-columns:minmax(0,1fr)}}
+blockquote{margin:0;background:var(--bg);padding:22px;border-left:4px solid var(--gold)}
+.soft blockquote{box-shadow:0 1px 4px rgba(40,30,20,.09)}
+blockquote p{margin:0 0 12px;font-size:18px}
+blockquote footer{color:var(--mute);font-size:15px}
+.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+.visit dl{margin:0}
+.visit dt{font-weight:600;margin-top:12px}
+.visit dd{margin:0;color:var(--mute)}
+.big{background:var(--wood);color:#fff;text-align:center}
+.big p{max-width:34em;margin:0 auto 22px;color:#efe4d6}
+footer.site{background:var(--dark);color:#a9a196;font-size:14px;padding:26px 0;text-align:center}
+footer.site a{color:#eee6db}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="bar">Free example website made for Gallery 10 by <a href="https://avyo.net">Avyo</a></div>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Gallery <span>10</span></a>
+    <div class="links">
+      <a class="hide" href="#art">The art</a>
+      <a class="hide" href="#reviews">Reviews</a>
+      <a class="hide" href="#visit">Visit</a>
+      <a class="btn gold" href="tel:+12092670203">Call (209) 267-0203</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="stars">★★★★★ 5.0 from 4 Google reviews</p>
+      <h1>Original Gold Country art, made by the artists who run the gallery</h1>
+      <p>Paintings, jewelry, photography and pottery in a historic 1890s building in downtown Sutter Creek. An artists' gallery since 1995.</p>
+      <div class="cta">
+        <a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Gallery+10+15+Eureka+St+Sutter+Creek+CA+95685">Get directions</a>
+        <a class="btn line" href="tel:+12092670203">Call the gallery</a>
+      </div>
+    </div>
+    <img src="interior.jpg" alt="Inside Gallery 10, with framed watercolors, ceramics, hanging glass and jewelry cases under wood beams" width="850" height="813">
+  </div>
+</header>
+
+<section id="art">
+  <div class="wrap">
+    <h2>What you'll find</h2>
+    <p class="lead">Gallery 10 is run by a select group of practicing artists who show their own work alongside carefully chosen consignor artists and craftspeople.</p>
+    <div class="grid">
+      <div class="card"><h3>Paintings</h3><p>Oils and watercolors, including landscapes and scenes of the Gold Country.</p></div>
+      <div class="card"><h3>Jewelry</h3><p>Handmade pieces in the gallery's display cases, ready to wear home or give as a gift.</p></div>
+      <div class="card"><h3>Pottery and glass</h3><p>Ceramics, vases and colorful art glass.</p></div>
+      <div class="card"><h3>Photography</h3><p>Fine art photography is part of the collection, too.</p></div>
+      <div class="card"><h3>Featured artists</h3><p>A different artist is featured through the year, so there's always something new on the walls.</p></div>
+      <div class="card"><h3>Golden State Exhibition</h3><p>Our juried group show brings in artwork from across the country, all about California's golden world.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="reviews">
+  <div class="wrap">
+    <h2>What visitors say</h2>
+    <p class="lead">Real reviews from our Google listing.</p>
+    <div class="grid">
+      <blockquote><p>"This is a great medium sized gallery in a cool town with many options for lunch nearby."</p><footer>Jeremy S., Google review</footer></blockquote>
+      <blockquote><p>"Very nice art and a good variety for a fairly small gallery. Love the paintings of local scenery."</p><footer>Mabel M., Google review</footer></blockquote>
+      <blockquote><p>"Really lovely stuff--a little something to please everyone's taste"</p><footer>Gretchen S., Google review</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="history">
+  <div class="wrap split">
+    <img src="building.jpg" alt="The green two-story Gallery 10 building on Eureka Street, with a balcony and a hanging Gallery 10 sign" width="795" height="813">
+    <div>
+      <h2>A gallery with a past</h2>
+      <p class="lead">Gallery 10 was founded in 1995 by eleven established artists from the Gold Country. That same mix of media and vision fills the gallery today.</p>
+      <p class="lead">The gallery lives in a historic building from the 1890s, once a saloon and bordello, just off Main Street on Eureka St.</p>
+      <div class="cta"><a class="btn gold" href="tel:+12092670203">Ask about an artist</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <h2>Step inside</h2>
+    <p class="lead">Walk in, take your time, and ask about any piece that catches your eye.</p>
+    <div class="photos">
+      <img src="open-door.jpg" alt="The open front door of Gallery 10, with an OPEN sign, paintings and art glass inside" width="719" height="813">
+      <img src="interior.jpg" alt="Watercolors, pottery and jewelry cases inside the gallery" width="850" height="813">
+      <img src="building.jpg" alt="Gallery 10's historic building on Eureka Street in Sutter Creek" width="795" height="813">
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap visit">
+    <div>
+      <h2>Visit or call</h2>
+      <dl>
+        <dt>Address</dt><dd>15A Eureka St, Sutter Creek, CA 95685</dd>
+        <dt>Hours</dt><dd>Thursday to Monday, 11 AM to 5 PM (April to December)<br>January to March, open until 4 PM<br>Closed Tuesday and Wednesday</dd>
+        <dt>Phone</dt><dd><a href="tel:+12092670203">(209) 267-0203</a></dd>
+        <dt>Follow us</dt><dd><a href="https://www.facebook.com/Gallery10SutterCreek">Facebook</a> · <a href="https://www.instagram.com/gallery10suttercreek/">Instagram</a></dd>
+      </dl>
+    </div>
+    <div class="card">
+      <h3>Questions about a piece?</h3>
+      <p>We'd love to hear from you. If you have any questions about the gallery or any of our artists, give us a call.</p>
+      <div class="cta"><a class="btn gold" href="tel:+12092670203">Call (209) 267-0203</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="big">
+  <div class="wrap">
+    <h2>Make Gallery 10 part of your Sutter Creek day</h2>
+    <p>Wander downtown, grab lunch, then come find a piece of the Gold Country to take home.</p>
+    <a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Gallery+10+15+Eureka+St+Sutter+Creek+CA+95685">Get directions</a>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">Gallery 10 · 15A Eureka St, Sutter Creek, CA<br>Free example website by <a href="https://avyo.net">Avyo</a> · (209) 801-4891</div>
+</footer>
+</body>
+</html>
