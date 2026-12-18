@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angels Camp Body Shop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141414);--ink:light-dark(#161616,#f2efeb);--soft:light-dark(#f3f3f1,#1e1c1b);--mute:light-dark(#555,#b9b4ae);--acc:#ff6b3d;--acc-ink:#111111;--dark:#111111;--bar:#a8391a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Oswald,Impact,sans-serif;line-height:1.1;margin:0 0 .4em;font-weight:700}
+h1{font-size:clamp(36px,5.6vw,58px)}
+h2{font-size:clamp(28px,3.8vw,40px)}
+h3{font-size:23px}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;font-size:17px;text-align:center}
+.acc{background:var(--acc);color:var(--acc-ink)}
+.line{border:2px solid currentColor}
+.bar{background:var(--bar);color:#fff;font-size:14px;text-align:center;padding:8px 12px}
+.bar a{color:#fff}
+nav{background:var(--dark);color:#fff;position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+.logo{font-family:Oswald,Impact,sans-serif;font-weight:700;font-size:24px;text-decoration:none}
+.logo span{color:var(--acc)}
+nav .links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav .links a{text-decoration:none;color:#e6e2dd;font-weight:500}
+@media(max-width:700px){nav .links a.hide{display:none}}
+.hero{background:var(--dark);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:36px;align-items:center;padding-block:48px 56px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:28px 40px}}
+.hero p{color:#ddd8d2;font-size:19px;max-width:34em}
+.hero img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:10px;display:block;border:3px solid var(--acc)}
+.stars{color:var(--acc);font-weight:600;margin:0 0 18px}
+.hero .stars{color:var(--acc)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+section{padding:64px 0}
+.soft{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
+.card{background:var(--bg);border-radius:10px;padding:22px;border-top:5px solid var(--acc)}
+.soft .card{box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.card p{margin:0;color:var(--mute)}
+.lead{color:var(--mute);max-width:40em;margin:0 0 28px}
+.photos{display:grid;grid-template-columns:2fr 1fr;gap:14px}
+.photos img{width:100%;height:100%;object-fit:cover;border-radius:10px;display:block;aspect-ratio:4/3}
+.photos img:first-child{grid-row:span 2;aspect-ratio:auto;min-height:360px}
+.photos.two{grid-template-columns:1fr 1fr}
+.photos.two img,.photos.two img:first-child{grid-row:auto;aspect-ratio:4/5;min-height:0}
+.photos img.tall{object-position:50% 25%}
+@media(max-width:700px){.photos,.photos.two{grid-template-columns:minmax(0,1fr)}.photos img:first-child{grid-row:auto;min-height:0;aspect-ratio:4/5}}
+blockquote{margin:0;background:var(--bg);border-radius:10px;padding:22px}
+.soft blockquote{box-shadow:0 1px 3px rgba(0,0,0,.08)}
+blockquote p{margin:0 0 12px;font-size:18px}
+blockquote footer{color:var(--mute);font-size:15px}
+.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+.visit dl{margin:0}
+.visit dt{font-weight:600;margin-top:12px}
+.visit dd{margin:0;color:var(--mute);overflow-wrap:anywhere}
+.big{background:var(--acc);color:var(--acc-ink);text-align:center}
+.big p{max-width:34em;margin:0 auto 20px}
+.big .btn{background:var(--dark);color:#fff}
+footer.site{background:var(--dark);color:#b8b3ad;font-size:14px;padding:26px 0;text-align:center}
+footer.site a{color:#eee}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="bar">Free example website made for Angels Camp Body Shop by <a href="https://avyo.net">Avyo</a></div>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Angels Camp <span>Body Shop</span></a>
+    <div class="links">
+      <a class="hide" href="#services">Classes</a>
+      <a class="hide" href="#reviews">Reviews</a>
+      <a class="hide" href="#visit">Visit</a>
+      <a class="btn acc" href="tel:+12092139753">Call (209) 213-9753</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="stars">★★★★★ 5.0 from 2 Google reviews</p>
+      <h1>Get stronger and have fun doing it, in Angels Camp</h1>
+      <p>Small-group lift, cardio, core, TRX and stretch classes for every level. Drop in for $18, no contract.</p>
+      <div class="cta">
+        <a class="btn acc" href="tel:+12092139753">Call or text</a>
+        <a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=1270+S+Main+St+Angels+Camp+CA+95222">Get directions</a>
+      </div>
+    </div>
+    <img src="stretch.jpg" alt="A TRX stretch class at Angels Camp Body Shop" width="1022" height="681">
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Classes and training</h2>
+    <p class="lead">Challenging, fun classes at times that fit your day. Prices are from our 2026 rates.</p>
+    <div class="grid">
+      <div class="card"><h3>Lift * Cardio * Core</h3><p>Monday and Wednesday at 6:00 AM, 8:30 AM and 4:30 PM.</p></div>
+      <div class="card"><h3>Cardio * Core * Stretch</h3><p>Tuesday and Thursday at 8:30 AM.</p></div>
+      <div class="card"><h3>Lift * Cardio * Core LITE</h3><p>Tuesday and Thursday at 10:00 AM.</p></div>
+      <div class="card"><h3>Aloha Friday Core * Stretch</h3><p>Friday at 6:00 AM and 8:30 AM.</p></div>
+      <div class="card"><h3>TRX, yoga and personal training</h3><p>TRX and circuit training, Buti Yoga, Slow Flow Yoga and one-on-one personal training.</p></div>
+      <div class="card"><h3>Class passes</h3><p>Drop-in $18, student drop-in $10, 4 classes $68, unlimited $190. No contract.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="reviews">
+  <div class="wrap">
+    <h2>What our clients say</h2>
+    <p class="lead">Real reviews from our Google listing.</p>
+    <div class="grid">
+      <blockquote><p>"Jen is a great instructor, well educated on fitness and her exercise routines and the TRX. The classes are not only challenging but fun and many different classes and times to choose from to meet your needs. Reasonably priced!!"</p><footer>Maria P., Google review</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="photos">
+  <div class="wrap">
+    <h2>Inside the studio</h2>
+    <p class="lead">Classes have been running in Angels Camp since 2012.</p>
+    <div class="photos">
+      <img src="storefront.jpg" alt="Outside Angels Camp Body Shop, beside the studio sign" width="403" height="813" class=tall loading="lazy">
+      <img src="trx-class.jpg" alt="A TRX class working out together at Angels Camp Body Shop" width="1022" height="681" loading="lazy">
+      <img src="stretch.jpg" alt="Members stretching on TRX straps at Angels Camp Body Shop" width="1022" height="681" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="visit">
+  <div class="wrap visit">
+    <div>
+      <h2>Visit or call</h2>
+      <dl>
+        <dt>Address</dt><dd>1270 S Main St, Angels Camp, CA 95222</dd>
+        <dt>Class times</dt><dd>Monday and Wednesday: 6:00 AM, 8:30 AM, 4:30 PM<br>Tuesday and Thursday: 8:30 AM, 10:00 AM<br>Friday: 6:00 AM, 8:30 AM<br>Closed December 25 to January 1, back Monday, January 4</dd>
+        <dt>Phone (call or text)</dt><dd><a href="tel:+12092139753">(209) 213-9753</a></dd>
+        <dt>Email</dt><dd><a href="mailto:jen@angelscampbodyshop.com">jen@angelscampbodyshop.com</a></dd>
+      </dl>
+    </div>
+    <div class="card">
+      <h3>New to the studio?</h3>
+      <p>Call or text to ask which class fits your level, then drop in for $18. No contract to sign.</p>
+      <div class="cta"><a class="btn acc" href="tel:+12092139753">Call (209) 213-9753</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="big">
+  <div class="wrap">
+    <h2>Your first class is one call away</h2>
+    <p>Challenging, fun and reasonably priced classes in Angels Camp.</p>
+    <a class="btn" href="tel:+12092139753">Call (209) 213-9753</a>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">Angels Camp Body Shop · 1270 S Main St, Angels Camp, CA<br>Free example website by <a href="https://avyo.net">Avyo</a> · (209) 801-4891</div>
+</footer>
+</body>
+</html>

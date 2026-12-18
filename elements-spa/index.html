@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elements Spa &amp; Wellness</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141414);--ink:light-dark(#1d2a29,#f2efeb);--soft:light-dark(#eef3f1,#1e1c1b);--mute:light-dark(#555,#b9b4ae);--acc:#d4a865;--acc-ink:#173b39;--dark:#173b39;--bar:#2c6460}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;line-height:1.1;margin:0 0 .4em;font-weight:400}
+h1{font-size:clamp(36px,5.6vw,58px)}
+h2{font-size:clamp(28px,3.8vw,40px)}
+h3{font-size:23px}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:600;text-decoration:none;font-size:17px;text-align:center}
+.acc{background:var(--acc);color:var(--acc-ink)}
+.line{border:2px solid currentColor}
+.bar{background:var(--bar);color:#fff;font-size:14px;text-align:center;padding:8px 12px}
+.bar a{color:#fff}
+nav{background:var(--dark);color:#fff;position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+.logo{font-family:Marcellus,Georgia,serif;font-weight:400;font-size:24px;text-decoration:none}
+.logo span{color:var(--acc)}
+nav .links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav .links a{text-decoration:none;color:#e6e2dd;font-weight:500}
+@media(max-width:700px){nav .links a.hide{display:none}}
+.hero{background:var(--dark);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:36px;align-items:center;padding-block:48px 56px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:28px 40px}}
+.hero p{color:#ddd8d2;font-size:19px;max-width:34em}
+.hero img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px;display:block;border:3px solid var(--acc)}
+.stars{color:var(--acc);font-weight:600;margin:0 0 18px}
+.hero .stars{color:var(--acc)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+section{padding:64px 0}
+.soft{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
+.card{background:var(--bg);border-radius:12px;padding:22px;border-top:5px solid var(--acc)}
+.soft .card{box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.card p{margin:0;color:var(--mute)}
+.lead{color:var(--mute);max-width:40em;margin:0 0 28px}
+.photos{display:grid;grid-template-columns:2fr 1fr;gap:14px}
+.photos img{width:100%;height:100%;object-fit:cover;border-radius:12px;display:block;aspect-ratio:4/3}
+.photos img:first-child{grid-row:span 2;aspect-ratio:auto;min-height:360px}
+.photos.two{grid-template-columns:1fr 1fr}
+.photos.two img,.photos.two img:first-child{grid-row:auto;aspect-ratio:4/5;min-height:0}
+.photos img.tall{object-position:50% 25%}
+@media(max-width:700px){.photos,.photos.two{grid-template-columns:minmax(0,1fr)}.photos img:first-child{grid-row:auto;min-height:0;aspect-ratio:4/5}}
+blockquote{margin:0;background:var(--bg);border-radius:12px;padding:22px}
+.soft blockquote{box-shadow:0 1px 3px rgba(0,0,0,.08)}
+blockquote p{margin:0 0 12px;font-size:18px}
+blockquote footer{color:var(--mute);font-size:15px}
+.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+.visit dl{margin:0}
+.visit dt{font-weight:600;margin-top:12px}
+.visit dd{margin:0;color:var(--mute);overflow-wrap:anywhere}
+.big{background:var(--acc);color:var(--acc-ink);text-align:center}
+.big p{max-width:34em;margin:0 auto 20px}
+.big .btn{background:var(--dark);color:#fff}
+footer.site{background:var(--dark);color:#b8b3ad;font-size:14px;padding:26px 0;text-align:center}
+footer.site a{color:#eee}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="bar">Free example website made for Elements Spa &amp; Wellness by <a href="https://avyo.net">Avyo</a></div>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top"><span>Elements</span> Spa &amp; Wellness</a>
+    <div class="links">
+      <a class="hide" href="#services">Services</a>
+      <a class="hide" href="#reviews">Reviews</a>
+      <a class="hide" href="#visit">Visit</a>
+      <a class="btn acc" href="tel:+12097285515">Call (209) 728-5515</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="stars">★★★★★ 4.9 from 24 Google reviews</p>
+      <h1>Come in, exhale, and leave feeling lighter in Murphys</h1>
+      <p>Massage, far infrared sauna, Reiki and facials in a calm studio on Tom Bell Road. More than a day spa since 2013.</p>
+      <div class="cta">
+        <a class="btn acc" href="tel:+12097285515">Call to book</a>
+        <a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=245+Tom+Bell+Rd+Suite+C+Murphys+CA+95247">Get directions</a>
+      </div>
+    </div>
+    <img src="lounge.jpg" alt="The relaxation room at Elements Spa &amp; Wellness" width="935" height="530">
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Treatments</h2>
+    <p class="lead">Prices are from our current menu.</p>
+    <div class="grid">
+      <div class="card"><h3>Signature Blended Massage</h3><p>60 minutes for $125 or 90 minutes for $150.</p></div>
+      <div class="card"><h3>Couples Spa Experience</h3><p>Side by side, 60 minutes for $245 or 90 minutes for $275 per guest.</p></div>
+      <div class="card"><h3>Massage and sauna</h3><p>Far infrared sauna on its own for $55, or paired with massage from $195.</p></div>
+      <div class="card"><h3>Reiki and energy work</h3><p>Reiki + Intuitive Energy Session for $150, or Massage + Intuitive Chakra Reading for $175.</p></div>
+      <div class="card"><h3>Facials</h3><p>Signature Facial, 75 minutes for $120, or a 30-minute Mini Facial for $60.</p></div>
+      <div class="card"><h3>Detox and more</h3><p>Ionic detox foot bath ($75), ear candling ($75) and fire cupping ($105).</p></div>
+      <div class="card"><h3>Private spa gatherings</h3><p>For 2 to 10 guests from $245 per guest, with massage, sauna, a mimosa bar and a grazing platter.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="reviews">
+  <div class="wrap">
+    <h2>What our clients say</h2>
+    <p class="lead">Real reviews from our Google listing.</p>
+    <div class="grid">
+      <blockquote><p>"Maura was amazing! Beautiful space and the ambiance was very nice. She has strong hands and a soft touch. One of the best massages I&#x27;ve ever received."</p><footer>Jennifer W., Google review</footer></blockquote>
+      <blockquote><p>"I booked a couples massage for my boyfriend&#x27;s birthday and we had the absolute best experience! The environment was so relaxing and the staff was extremely nice."</p><footer>Karla G., Google review</footer></blockquote>
+      <blockquote><p>"Walking in to the calm and serene atmosphere of Elements immediately sets the mood for healing and relaxation."</p><footer>Alitia D., Google review</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="photos">
+  <div class="wrap">
+    <h2>Inside Elements</h2>
+    <p class="lead">Find us at 245 Tom Bell Rd, Suite C, in Murphys.</p>
+    <div class="photos">
+      <img src="treatment-room.jpg" alt="A massage treatment room at Elements with a salt lamp and statue" width="740" height="585" loading="lazy">
+      <img src="lobby.jpg" alt="The hallway at Elements with calligraphy art and a statue" width="800" height="600" loading="lazy">
+      <img src="lounge.jpg" alt="The relaxation room at Elements" width="935" height="530" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="visit">
+  <div class="wrap visit">
+    <div>
+      <h2>Visit or call</h2>
+      <dl>
+        <dt>Address</dt><dd>245 Tom Bell Rd, Suite C, Murphys, CA 95247</dd>
+        <dt>Hours</dt><dd>Monday to Friday, 9 AM to 6 PM<br>Saturday 11 AM to 4 PM<br>Closed Sunday</dd>
+        <dt>Phone</dt><dd><a href="tel:+12097285515">(209) 728-5515</a></dd>
+        <dt>Email</dt><dd><a href="mailto:maura@elements-murphys.com">maura@elements-murphys.com</a></dd>
+        <dt>Payment</dt><dd>Cash, check or Venmo</dd>
+      </dl>
+    </div>
+    <div class="card">
+      <h3>Booking for two, or a group?</h3>
+      <p>Call us to plan a couples visit or a private spa gathering for up to 10 guests.</p>
+      <div class="cta"><a class="btn acc" href="tel:+12097285515">Call (209) 728-5515</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="big">
+  <div class="wrap">
+    <h2>Come in. Exhale. Experience Elements.</h2>
+    <p>Massage, sauna and energy work from a team that has cared for Murphys since 2013.</p>
+    <a class="btn" href="tel:+12097285515">Call (209) 728-5515</a>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">Elements Spa &amp; Wellness · 245 Tom Bell Rd, Suite C, Murphys, CA<br>Free example website by <a href="https://avyo.net">Avyo</a> · (209) 801-4891</div>
+</footer>
+</body>
+</html>

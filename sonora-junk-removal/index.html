@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sonora Junk Removal</title>
+<meta name="description" content="Junk removal, cleanouts and fire-prevention clearing in Sonora and across Tuolumne and Calaveras counties. Same-day service in most cases.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1410);--ink:light-dark(#142019,#edf3ee);--soft:light-dark(#f0f5f1,#152019);--mute:light-dark(#4a5a50,#adbcb2);--hi:#ffd21f;--pine:#173d2b;--deep:#0d2419}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Impact,sans-serif;line-height:1.05;margin:0 0 .4em;letter-spacing:-.01em}
+h1{font-size:clamp(36px,5.8vw,60px);font-weight:900}
+h2{font-size:clamp(30px,4vw,42px);font-weight:800}
+h3{font-size:22px;font-weight:800}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:700;text-decoration:none;font-size:17px}
+.hi{background:var(--hi);color:#161300}
+.line{border:2px solid currentColor}
+.bar{background:#8a6d00;color:#fff;font-size:14px;text-align:center;padding:8px 12px}
+.bar a{color:#fff}
+nav{background:var(--deep);color:#fff;position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+.logo{font-family:Archivo,sans-serif;font-weight:900;font-size:23px;text-decoration:none}
+.logo span{color:var(--hi)}
+nav .links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav .links a{text-decoration:none;color:#d3e3d8;font-weight:600}
+@media(max-width:760px){nav .links a.hide{display:none}}
+.hero{background:var(--pine);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:36px;align-items:center;padding-block:50px 58px}
+@media(max-width:840px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:30px 42px}}
+.hero p{color:#d6e5db;font-size:19px;max-width:34em}
+.hero img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;border:4px solid var(--hi)}
+.stars{color:var(--hi);font-weight:700;margin:0 0 18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.awards{background:var(--hi);color:#161300;font-weight:700;font-size:16px;text-align:center;padding:12px 20px}
+section{padding:64px 0}
+.soft{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
+.card{background:var(--bg);border-radius:10px;padding:22px;border-top:5px solid var(--pine)}
+.soft .card{box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.card p{margin:0;color:var(--mute)}
+.lead{color:var(--mute);max-width:42em;margin:0 0 28px}
+.items{margin-top:26px;color:var(--mute)}
+.items strong{color:var(--ink)}
+.photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}
+blockquote{margin:0;background:var(--bg);border-radius:10px;padding:22px}
+.soft blockquote{box-shadow:0 1px 3px rgba(0,0,0,.08)}
+blockquote p{margin:0 0 12px;font-size:18px}
+blockquote footer{color:var(--mute);font-size:15px}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.towns li{background:var(--bg);border:1px solid light-dark(#cfdcd3,#2a3a30);border-radius:999px;padding:6px 14px;font-weight:600}
+.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px;align-items:start}
+.visit dl{margin:0}
+.visit dt{font-weight:700;margin-top:12px}
+.visit dd{margin:0;color:var(--mute);overflow-wrap:anywhere}
+.big{background:var(--hi);color:#161300;text-align:center}
+.big p{max-width:34em;margin:0 auto 20px}
+footer.site{background:var(--deep);color:#a7b9ad;font-size:14px;padding:26px 0;text-align:center}
+footer.site a{color:#e1ece5}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="bar">Free example website made for Sonora Junk Removal by <a href="https://avyo.net">Avyo</a></div>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Sonora <span>Junk Removal</span></a>
+    <div class="links">
+      <a class="hide" href="#services">Services</a>
+      <a class="hide" href="#reviews">Reviews</a>
+      <a class="hide" href="#area">Area</a>
+      <a class="btn hi" href="tel:+12095886642">Call (209) 588-6642</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="stars">★★★★★ 5.0 from 105 Google reviews</p>
+      <h1>Your junk gone, often the same day, anywhere around Sonora</h1>
+      <p>Cleanouts, hauling and fire-prevention clearing from a locally owned crew. Text us a photo and we'll send a free, no-obligation quote.</p>
+      <div class="cta">
+        <a class="btn hi" href="tel:+12095886642">Call for a quote</a>
+        <a class="btn line" href="sms:+12095886642">Text us a photo</a>
+      </div>
+    </div>
+    <img src="hot-tub-removal.jpg" alt="An old hot tub tipped on its side and ready to load onto the Sonora Junk Removal trailer" width="796" height="596">
+  </div>
+</header>
+
+<div class="awards">2024 Best Hauler · 2025 and 2026 Best Hauling Service · 2025 Nextdoor Neighborhood Fave</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>We haul it so you don't have to</h2>
+    <p class="lead">Homes, businesses and properties across the Mother Lode. We repurpose and donate items when we can.</p>
+    <div class="grid">
+      <div class="card"><h3>Home cleanouts</h3><p>Evictions, foreclosures, trash and debris, and spring or fall clean-ups.</p></div>
+      <div class="card"><h3>Commercial cleanouts</h3><p>Offices, warehouses, restaurants and storage units.</p></div>
+      <div class="card"><h3>Fire prevention</h3><p>Defensible space clearing and upkeep, leaf removal and yard debris.</p></div>
+      <div class="card"><h3>Light demolition</h3><p>Sheds, fences, hot tubs and construction debris, broken down and hauled off.</p></div>
+      <div class="card"><h3>Hoarder &amp; senior homes</h3><p>Hoarder cleanouts and senior living home clean-ups.</p></div>
+      <div class="card"><h3>Property cleanouts</h3><p>New-tenant clean-ups and full property cleanouts.</p></div>
+    </div>
+    <p class="items"><strong>Common pickups:</strong> appliances, furniture, mattresses, pianos, hot tubs, pop-up campers, carpet, fences, sheds, waterbeds and more.</p>
+  </div>
+</section>
+
+<section class="soft" id="reviews">
+  <div class="wrap">
+    <h2>What our neighbors say</h2>
+    <p class="lead">Real reviews from our Google listing.</p>
+    <div class="grid">
+      <blockquote><p>"Phil does a great job of organizing his crew to timely and efficiently handle the task at hand. He's exceptional at customer service."</p><footer>Reta M., Google review</footer></blockquote>
+      <blockquote><p>"Phil responded very quickly and quoted a fair price. The communication is great!"</p><footer>Carol G., Google review</footer></blockquote>
+      <blockquote><p>"We called him in the evening, in a bind to get large items moved within 24 hours and he showed up, early, ready to go"</p><footer>Michelle D., Google review</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Real jobs, real piles</h2>
+    <p class="lead">A few of the loads we've cleared for Sonora-area homes and job sites.</p>
+    <div class="photos">
+      <img src="construction-debris.jpg" alt="A large pile of construction debris and boxes at a job site" width="796" height="596">
+      <img src="defensible-space.jpg" alt="A cleared hillside lot after fire-prevention work, with brush removed around a cabin" width="796" height="596">
+      <img src="house-cleanout.jpg" alt="Bags, boxes and an old recliner gathered for a house cleanout" width="796" height="596">
+      <img src="hot-tub-removal.jpg" alt="A hot tub removal in progress beside a pickup truck" width="796" height="596">
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="area">
+  <div class="wrap visit">
+    <div>
+      <h2>Where we work</h2>
+      <p class="lead">Based in Sonora and serving the surrounding towns.</p>
+      <ul class="towns">
+        <li>Sonora</li><li>Angels Camp</li><li>Murphys</li><li>Arnold</li><li>Dorrington</li><li>Copperopolis</li><li>Groveland</li><li>Oakdale</li><li>Strawberry</li><li>Mi-Wuk</li><li>Long Barn</li><li>Sierra Village</li><li>Tuolumne</li><li>Twain Harte</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Call or text</h2>
+      <dl>
+        <dt>Phone and text</dt><dd><a href="tel:+12095886642">(209) 588-6642</a></dd>
+        <dt>Email</dt><dd><a href="mailto:sonorajunkremoval@gmail.com">sonorajunkremoval@gmail.com</a></dd>
+        <dt>Hours</dt><dd>Open 24 hours. Same-day service in most cases.</dd>
+        <dt>Quotes</dt><dd>Free and no-obligation. Text a photo of what needs to go.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="big">
+  <div class="wrap">
+    <h2>Got a pile? Send us a picture</h2>
+    <p>Locally owned, eco-minded and usually there the same day.</p>
+    <a class="btn" style="background:#0d2419;color:#fff" href="tel:+12095886642">Call (209) 588-6642</a>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">Sonora Junk Removal · Sonora, CA and surrounding areas<br>Free example website by <a href="https://avyo.net">Avyo</a> · (209) 801-4891</div>
+</footer>
+</body>
+</html>
