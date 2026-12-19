@@ -224,3 +224,8 @@ textarea{min-height:120px;resize:vertical}
 @media (max-width:560px){.strip .wrap{flex-direction:column;align-items:flex-start}.strip svg{flex:none;max-width:220px}}
 .hours{display:grid;gap:4px}
 .preview-note{font-size:.85rem;color:var(--muted)}
+
+/* stronger hero shade so text reads on any photo */
+.hero::after{background:linear-gradient(90deg,rgba(10,6,16,.86) 0%,rgba(10,6,16,.68) 55%,rgba(10,6,16,.38) 100%),linear-gradient(0deg,rgba(10,6,16,.5),transparent 45%)}
+@media (max-width:760px){.hero::after{background:rgba(10,6,16,.66)}}
+.hero h1,.hero .lede,.hero .eyebrow,.hero .proof,.hero .crumb{text-shadow:0 1px 3px rgba(0,0,0,.55),0 0 18px rgba(0,0,0,.35)}
