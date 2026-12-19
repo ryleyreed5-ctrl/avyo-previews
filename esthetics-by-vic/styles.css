@@ -53,7 +53,8 @@ section{padding-block:clamp(56px,8vw,96px)}
 .menu nav a[aria-current="page"]{background:var(--leaf)}
 .top-cta{display:flex;align-items:center;gap:10px}
 @media (max-width:1180px){.nav{display:none}.menu{display:block}}
-@media (max-width:470px){.top .btn{display:none}}
+@media (max-width:560px){.top .btn{display:none}}
+.mark span{min-width:0}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:999px;font:700 .95rem var(--body);text-decoration:none;border:2px solid var(--forest);background:var(--forest);color:var(--on-forest);cursor:pointer;transition:transform .15s,background .15s}
 .btn:hover{transform:translateY(-1px)}

@@ -1,166 +1,21 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Haight Family Ravioli Company | Jackson, CA</title>
-<meta name="description" content="Ravioli, soups, sauces and bread to take home from Haight Family Ravioli Company at 225 Sutter St in Jackson, CA.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#2a2420,#f2f2f2);--soft:light-dark(#fbf6ec,#1e1c19);--mute:light-dark(#555,#b8b8b8);--acc:#c8372d;--acc-ink:#ffffff;--char:#1f4d36}
-*{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Work Sans",system-ui,sans-serif;overflow-x:clip}
-img{max-width:100%;height:auto}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1;margin:0 0 .4em;overflow-wrap:break-word}
-h1{font-size:clamp(34px,6vw,58px);font-weight:700}
-h2{font-size:clamp(28px,4vw,42px);font-weight:700}
-h3{font-size:22px;font-weight:700}
-a{color:inherit}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:10px;font-weight:600;text-decoration:none;font-size:17px;text-align:center;line-height:1.2}
-.accb{background:var(--acc);color:var(--acc-ink)}
-.line{border:2px solid currentColor}
-.bar{background:#8f241d;color:#fff;font-size:14px;text-align:center;padding:8px 12px}
-.bar a{color:#fff}
-nav{background:var(--char);color:#fff;position:sticky;top:0;z-index:5}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px 12px;min-height:64px;flex-wrap:wrap;padding-block:8px}
-.logo{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:24px;text-decoration:none;line-height:1.1}
-.logo span{color:var(--acc)}
-nav .links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
-nav .links a{text-decoration:none;color:#ddd;font-weight:500}
-nav .links a.btn{color:var(--acc-ink)}
-@media(max-width:700px){nav .links a.hide{display:none}}
-.hero{background:var(--char);color:#fff}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:36px;align-items:center;padding-block:48px 56px}
-@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:28px 40px}}
-.hero p{color:#dcdcdc;font-size:19px;max-width:34em}
-.hero img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px;display:block;border:3px solid var(--acc)}
-.stars{color:var(--acc);font-weight:600;margin:0 0 16px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
-section{padding:64px 0}
-.soft{background:var(--soft)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
-.card{background:var(--bg);border-radius:12px;padding:22px;border-top:5px solid var(--acc)}
-.soft .card{box-shadow:0 1px 3px rgba(0,0,0,.08)}
-.card p{margin:0;color:var(--mute)}
-.lead{color:var(--mute);max-width:40em;margin:0 0 28px}
-.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
-.photos figure{margin:0}
-.photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
-.photos img.wide{aspect-ratio:auto}
-.photos figcaption{font-size:14px;color:var(--mute);margin-top:6px}
-blockquote{margin:0;background:var(--bg);border-radius:12px;padding:22px}
-.soft blockquote{box-shadow:0 1px 3px rgba(0,0,0,.08)}
-blockquote p{margin:0 0 12px;font-size:18px}
-blockquote footer{color:var(--mute);font-size:15px}
-.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
-.visit dl{margin:0}
-.visit dt{font-weight:600;margin-top:12px}
-.visit dd{margin:0;color:var(--mute);overflow-wrap:anywhere}
-.big{background:var(--acc);color:var(--acc-ink);text-align:center}
-.big p{max-width:34em;margin:0 auto 20px}
-.big .btn{background:var(--char);color:#fff}
-footer.site{background:var(--char);color:#b5b5b5;font-size:14px;padding:26px 0;text-align:center}
-footer.site a{color:#e5e5e5}
-:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-</style>
-</head>
-<body>
-<div class="bar">Free example website made for Haight Family Ravioli Company by <a href="https://avyo.net">Avyo</a></div>
-<nav>
-  <div class="wrap">
-    <a class="logo" href="#top">Haight Family <span>Ravioli</span></a>
-    <div class="links">
-      <a class="hide" href="#services">Menu</a>
-      <a class="hide" href="#reviews">Reviews</a>
-      <a class="hide" href="#photos">Photos</a>
-      <a class="hide" href="#visit">Visit</a>
-      <a class="btn accb" href="tel:+12092178186">Call (209) 217-8186</a>
-    </div>
-  </div>
-</nav>
-
-<header class="hero" id="top">
-  <div class="wrap">
-    <div>
-      <p class="stars">★★★★☆ 4.0 from 7 Google reviews</p>
-      <h1>Ravioli, soups and sauces for an easy Italian dinner in Jackson</h1>
-      <p>Stop by 225 Sutter St for ravioli, soups, sauces and local bread to take home, or order ahead online.</p>
-      <div class="cta">
-        <a class="btn accb" href="tel:+12092178186">Call the shop</a>
-        <a class="btn line" href="https://www.toasttab.com/local/order/haight-family-ravioli/r-48ad8fe4-6e3a-47f2-bec2-41432bae90f6">Order online</a>
-        <a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=225+Sutter+St+Jackson+CA+95642">Get directions</a>
-      </div>
-    </div>
-    <img src="storefront.jpg" alt="The Haight Family Ravioli Company sign and storefront on Sutter St in Jackson" width="599" height="528">
-  </div>
-</header>
-
-<section id="services">
-  <div class="wrap">
-    <h2>On the menu</h2>
-    <p class="lead">Pick up dinner on your way home.</p>
-    <div class="grid">
-      <div class="card"><h3>Ravioli</h3><p>Meat, cheese, spinach, mushroom, pumpkin, and ricotta &amp; sun-dried tomato.</p></div>
-      <div class="card"><h3>Soups</h3><p>Minestrone, creamy tomato basil, Italian sausage gnocchi and zesty white bean.</p></div>
-      <div class="card"><h3>Sauces</h3><p>Marinara, spicy marinara, creamy alfredo, pesto and steak sauce.</p></div>
-      <div class="card"><h3>Bread &amp; olive oil</h3><p>Breads from Knead Moore Dough, plus olive oil.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="soft" id="reviews">
-  <div class="wrap">
-    <h2>What customers say</h2>
-    <p class="lead">A real review from our Google listing.</p>
-    <div class="grid">
-      <blockquote><p>"Very delicious Italian food, had to try the ravioli and was impressed by both the full flavor, and al dente texture. A++"</p><footer>Steve H., Google review</footer></blockquote>
-    </div>
-  </div>
-</section>
-
-<section id="photos">
-  <div class="wrap">
-    <h2>Come see us</h2>
-    <p class="lead">Look for the heart sign on Sutter St.</p>
-    <div class="photos">
-      <figure><img src="storefront.jpg" alt="Haight Family Ravioli Company storefront and heart sign" width="599" height="528" loading="lazy"><figcaption>Our shop at 225 Sutter St</figcaption></figure>
-      <figure><img src="ravioli-marinara.jpg" alt="Ravioli in marinara with grated cheese, served in a paper tray" width="672" height="590" loading="lazy"><figcaption>Ravioli with marinara, photo by a customer</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section class="soft" id="visit">
-  <div class="wrap visit">
-    <div>
-      <h2>Visit or call</h2>
-      <dl>
-        <dt>Address</dt><dd>225 Sutter St, Jackson, CA 95642</dd>
-        <dt>Hours</dt><dd>Wednesday to Friday, 11 AM to 6 PM<br>Saturday and Sunday, 12 PM to 5 PM<br>Closed Monday and Tuesday</dd>
-        <dt>Phone</dt><dd><a href="tel:+12092178186">(209) 217-8186</a></dd>
-      </dl>
-    </div>
-    <div class="card">
-      <h3>Order ahead</h3>
-      <p>Call the shop or order online for pickup, so dinner is ready when you get here.</p>
-      <div class="cta"><a class="btn accb" href="tel:+12092178186">Call (209) 217-8186</a></div>
-    </div>
-  </div>
-</section>
-
-<section class="big">
-  <div class="wrap">
-    <h2>Dinner&#x27;s easy tonight</h2>
-    <p>Grab ravioli, a sauce and a loaf of bread, and you&#x27;re set.</p>
-    <a class="btn" href="tel:+12092178186">Call (209) 217-8186</a>
-  </div>
-</section>
-
-<footer class="site">
-  <div class="wrap">Haight Family Ravioli Company · 225 Sutter St, Jackson, CA 95642<br>Free example website by <a href="https://avyo.net">Avyo</a> · (209) 801-4891</div>
-</footer>
-</body>
-</html>
+<meta name="description" content="Ravioli, soups, sauces and local bread to take home at 225 Sutter St in Jackson, CA. Order online for pickup or call (209) 217-8186.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Haight Family Ravioli Company | Jackson, CA"><meta property="og:description" content="Ravioli, soups, sauces and local bread to take home at 225 Sutter St in Jackson, CA. Order online for pickup or call (209) 217-8186.">
+<meta property="og:image" content="https://ryleyreed5-ctrl.github.io/avyo-previews/haight-family-ravioli/storefront.jpg"><meta property="og:type" content="website">
+<meta name="theme-color" content="#1f4d36">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Crect width='34' height='34' rx='9' fill='%23c8372d'/%3E%3Ctext x='17' y='23' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='17' fill='white'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700;800&family=Work+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head><body><div class="ex-bar">Free example website made for Haight Family Ravioli Company by <a href="https://avyo.net">Avyo</a></div><header class="top"><div class="wrap">
+<a class="mark" href="./"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="9" fill="var(--forest)"/><text x="17" y="23" text-anchor="middle" font-family="var(--display)" font-weight="700" font-size="17" fill="var(--on-forest)">H</text></svg><span><b>HAIGHT</b><small>FAMILY RAVIOLI</small></span></a>
+<nav class="nav" aria-label="Pages"><a href="./" aria-current="page">Home</a><a href="services.html">Food</a><a href="gallery.html">Gallery</a><a href="contact.html">Visit</a></nav>
+<div class="top-cta"><a class="btn" href="tel:+12092178186">Call (209) 217-8186</a>
+<details class="menu"><summary>Menu</summary><nav aria-label="Pages"><a href="./" aria-current="page">Home</a><a href="services.html">Food</a><a href="gallery.html">Gallery</a><a href="contact.html">Visit</a></nav></details></div></div></header><main><section class="hero home"><img src="storefront.jpg" alt="The Haight Family Ravioli Company sign and storefront on Sutter St in Jackson" style="object-position:center"><div class="wrap"><div class="inner"><p class="eyebrow">Jackson, California · 225 Sutter St</p><h1>Ravioli, soups and sauces for an easy Italian dinner.</h1><p class="lede">Stop by for ravioli, soups, sauces and local bread to take home, or order ahead online.</p><div class="cta"><a class="btn lime" href="tel:+12092178186">Call the shop</a><a class="btn light" href="https://www.toasttab.com/local/order/haight-family-ravioli/r-48ad8fe4-6e3a-47f2-bec2-41432bae90f6">Order online</a></div><p class="proof"><span>Open Wednesday to Sunday</span><span>Order online for pickup</span></p></div></div></section><div class="strip"><div class="wrap"><p>Look for the heart sign on Sutter St<small>Open Wednesday to Sunday in Jackson.</small></p><svg viewBox="0 0 260 70" aria-hidden="true"><path class="star" d="M30 20l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path class="star" d="M80 38l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path class="star" d="M130 14l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path class="star" d="M180 40l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path class="star" d="M230 20l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></svg></div></div><div class="facts"><div class="wrap"><div class="fact"><strong>6 kinds</strong><span>of ravioli</span></div><div class="fact"><strong>5 sauces</strong><span>to go with them</span></div><div class="fact"><strong>5 days</strong><span>open Wednesday to Sunday</span></div></div></div><section><div class="wrap"><div class="head"><p class="eyebrow">On the menu</p><h2>Pick up dinner on your way home.</h2><p class="lede">Ravioli, soups, sauces and bread, ready to take home.</p></div><div class="cards"><a class="card" href="services.html"><div class="pic"><img src="ravioli-marinara.jpg" alt="Ravioli in marinara with grated cheese" loading="lazy"></div><div class="body"><span class="tag">Favorite</span><h3>Ravioli</h3><p>Meat, cheese, spinach, mushroom, pumpkin, and ricotta &amp; sun-dried tomato.</p><span class="more">See all food →</span></div></a></div></div></section><section class="deep"><div class="wrap deep-grid"><div class="deep-copy"><p class="eyebrow">Order ahead</p><h2>Dinner ready when you get here.</h2><p>Call the shop or order online for pickup.</p><ul class="ticks"><li>Ravioli in six flavors</li><li>Soups and sauces</li><li>Bread from Knead Moore Dough</li></ul><div class="cta"><a class="btn lime" href="gallery.html">See the gallery</a></div></div><figure><img src="ravioli-marinara.jpg" alt="Ravioli with marinara and cheese" loading="lazy"></figure></div></section><section class="leaf" id="reviews"><div class="wrap"><div class="head"><p class="eyebrow">Reviews</p><h2>What customers say.</h2><p class="lede">A real review from our Google listing.</p></div><div class="rev"><blockquote><p>“Very delicious Italian food, had to try the ravioli and was impressed by both the full flavor, and al dente texture. A++”</p><footer>Steve H. · Google review</footer></blockquote></div></div></section><section><div class="wrap"><div class="head"><p class="eyebrow">Visit</p><h2>Find us on Sutter St.</h2></div><ul class="chips"><li>225 Sutter St, Jackson</li><li>Wed–Fri 11–6</li><li>Sat–Sun 12–5</li><li>Closed Mon and Tue</li><li>(209) 217-8186</li></ul><div class="cta" style="margin-top:22px"><a class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query=225+Sutter+St+Jackson+CA+95642">Get directions</a></div></div></section><section class="deep endcta"><div class="wrap"><div style="display:grid;gap:12px;min-width:0"><h2>Dinner&#x27;s easy tonight.</h2><p>Grab ravioli, a sauce and a loaf of bread, and you&#x27;re set.</p></div><div class="cta"><a class="btn lime" href="tel:+12092178186">Call the shop</a><a class="btn ghost" href="https://www.toasttab.com/local/order/haight-family-ravioli/r-48ad8fe4-6e3a-47f2-bec2-41432bae90f6">Order online</a></div></div></section></main><footer class="foot"><div class="wrap">
+<div style="display:grid;gap:12px"><b>HAIGHT FAMILY RAVIOLI COMPANY</b><p>Ravioli, soups, sauces and local bread to take home, on Sutter St in Jackson, California.</p></div>
+<div><p class="h">Explore</p> <ul><li><a href="services.html">Food</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="./#reviews">Reviews</a></li><li><a href="contact.html">Visit</a></li></ul></div>
+<div><p class="h">Reach us</p><ul><li><a href="tel:+12092178186">(209) 217-8186</a></li><li>225 Sutter St</li><li>Jackson, CA 95642</li><li><a href="https://www.toasttab.com/local/order/haight-family-ravioli/r-48ad8fe4-6e3a-47f2-bec2-41432bae90f6">Order online</a></li></ul></div>
+<div class="base"><span>© 2026 Haight Family Ravioli Company · Jackson, California</span><span>Free example website by <a href="https://avyo.net">Avyo</a> · (209) 801-4891</span></div></div></footer><script src="site.js"></script></body></html>

@@ -1,150 +1,21 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Monarch Essentials | Handmade Herbal Body Care, Twain Harte CA</title>
-<meta name="description" content="Handcrafted herbal night cream, day cream and lip balm made in Twain Harte with herbs from the Sierra Nevada foothills.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#fffaf4,#151113);--ink:light-dark(#2b1d26,#f5ecef);--soft:light-dark(#fbefe2,#1e171b);--mute:light-dark(#6a5560,#c6b4bc);--acc:#f39c1f;--acc-ink:#24140a;--dark:#3d1f37;--bar:#6b2f5f}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Lato,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.1;margin:0 0 .4em;font-weight:700}
-h1{font-size:clamp(34px,6vw,56px)}
-h2{font-size:clamp(28px,4vw,40px)}
-h3{font-size:22px}
-a{color:inherit}
-img{max-width:100%;height:auto}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:8px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:17px;max-width:100%}
-.acc{background:var(--acc);color:var(--acc-ink)}
-.line{border:2px solid currentColor}
-.bar{background:var(--bar);color:#fff;font-size:14px;text-align:center;padding:8px 12px}
-.bar a{color:#fff}
-nav{background:var(--dark);color:#fff;position:sticky;top:0;z-index:5}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap;padding-block:8px}
-.logo{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:23px;text-decoration:none;line-height:1.15}
-.logo span{color:var(--acc)}
-nav .links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
-nav .links a{text-decoration:none;color:#e6e6e6;font-weight:600}
-@media(max-width:700px){nav .links a.hide{display:none}}
-.hero{background:var(--dark);color:#fff}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:36px;align-items:center;padding-block:48px 56px}
-@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:28px 40px}}
-.hero p{color:#e2e2e2;font-size:19px;max-width:34em}
-.hero img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center;border-radius:12px;display:block;border:3px solid var(--acc)}
-.stars{color:var(--acc);font-weight:700;margin:0 0 18px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
-section{padding:64px 0}
-.soft{background:var(--soft)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
-.card{background:var(--bg);border-radius:12px;padding:22px;border-top:5px solid var(--acc)}
-.soft .card{box-shadow:0 1px 3px rgba(0,0,0,.08)}
-.card p{margin:0;color:var(--mute)}
-.lead{color:var(--mute);max-width:40em;margin:0 0 28px}
-.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
-.photos img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;display:block}
-.photos img.wide{grid-column:1/-1;aspect-ratio:auto}
-blockquote{margin:0;background:var(--bg);border-radius:12px;padding:22px;border-left:5px solid var(--acc)}
-.soft blockquote{box-shadow:0 1px 3px rgba(0,0,0,.08)}
-blockquote p{margin:0 0 12px;font-size:18px}
-blockquote footer{color:var(--mute);font-size:15px}
-.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
-.visit dl{margin:0}
-.visit dt{font-weight:700;margin-top:12px}
-.visit dd{margin:0;color:var(--mute);overflow-wrap:anywhere}
-.avatar{width:120px;height:120px;border-radius:50%;object-fit:cover;display:block;margin:0 0 14px;border:3px solid var(--acc)}
-.big{background:var(--acc);color:var(--acc-ink);text-align:center}
-.big p{max-width:34em;margin:0 auto 20px}
-.big .btn{background:var(--dark);color:#fff}
-footer.site{background:var(--dark);color:#bbb;font-size:14px;padding:26px 0;text-align:center;overflow-wrap:anywhere}
-footer.site a{color:#eee}
-:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-nav .btn.acc{color:var(--acc-ink)!important}
-</style>
-</head>
-<body>
-<div class="bar">Free example website made for Monarch Essentials by <a href="https://avyo.net">Avyo</a></div>
-<nav>
-  <div class="wrap">
-    <a class="logo" href="#top">Monarch <span>Essentials</span></a>
-    <div class="links">
-      <a class="hide" href="#services">Products</a>
-      <a class="hide" href="#visit">Contact</a>
-      <a class="btn acc" href="tel:+12094800814">Call (209) 480-0814</a>
-    </div>
-  </div>
-</nav>
-
-<header class="hero" id="top">
-  <div class="wrap">
-    <div>
-      <h1>Handmade herbal skin care from the Sierra foothills</h1>
-      <p>Creams and lip balms made in small batches in Twain Harte, with herbs we grow ourselves, gather in the wild, or buy from local Sierra Nevada foothills growers.</p>
-      <div class="cta">
-        <a class="btn acc" href="tel:+12094800814">Call or text to order</a>
-        <a class="btn line" href="sms:+12094800814">Send a text</a>
-      </div>
-    </div>
-    <img src="night-cream.jpg" alt="Monarch Essentials Metamorphosis Night Cream in blue glass jars and a tin" width="992" height="896">
-  </div>
-</header>
-
-<section id="services">
-  <div class="wrap">
-    <h2>Our products</h2>
-    <p class="lead">Every cream comes in a 4 oz or 2 oz glass jar, or a travel-size .5 oz tin.</p>
-    <div class="grid">
-      <div class="card"><h3>Metamorphosis Night Cream</h3><p>Our herbal night cream. From $8.</p></div>
-      <div class="card"><h3>Take Flight Day Cream</h3><p>Our herbal day cream. From $8.</p></div>
-      <div class="card"><h3>Butterfly Kisses Lip Balm</h3><p>$6.50. Vanilla Spearmint, Peppermint, or Vegan Chamomile.</p></div>
-      <div class="card"><h3>Herbs from close to home</h3><p>Grown on site, wildcrafted, or sourced from local suppliers in the Sierra Nevada foothills.</p></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2>Made by hand</h2>
-    <p class="lead">Blue glass jars and tins with our monarch label.</p>
-    <div class="photos">
-      <img src="night-cream.jpg" alt="Metamorphosis Night Cream in two sizes of blue glass jar and a tin" width="992" height="896" loading="lazy">
-      <img src="day-cream.jpg" alt="Take Flight Day Cream in a 4 oz jar, an open jar and a tin" width="896" height="896" loading="lazy">
-    </div>
-  </div>
-</section>
-
-<section class="soft" id="visit">
-  <div class="wrap visit">
-    <div>
-      <h2>Call, text or email</h2>
-      <dl>
-        <dt>Phone and text</dt><dd><a href="tel:+12094800814">(209) 480-0814</a></dd>
-        <dt>Email</dt><dd><a href="mailto:maggie@monarchessentials.care">maggie@monarchessentials.care</a><br><a href="mailto:monarch.essentials@yahoo.com">monarch.essentials@yahoo.com</a></dd>
-        <dt>Mail</dt><dd>P.O. Box 1515, Twain Harte, CA 95383</dd>
-      </dl>
-    </div>
-    <div class="card">
-      <h3>Not sure which cream is right?</h3>
-      <p>Text us with any questions about our creams, sizes and prices.</p>
-      <div class="cta"><a class="btn acc" href="tel:+12094800814">Call (209) 480-0814</a></div>
-    </div>
-  </div>
-</section>
-
-<section class="big">
-  <div class="wrap">
-    <h2>Treat your skin to something handmade</h2>
-    <p>Small-batch herbal creams and balms, made in Twain Harte.</p>
-    <a class="btn" href="tel:+12094800814">Call (209) 480-0814</a>
-  </div>
-</section>
-
-<footer class="site">
-  <div class="wrap">Monarch Essentials, LLC · P.O. Box 1515, Twain Harte, CA 95383<br>Free example website by <a href="https://avyo.net">Avyo</a> · (209) 801-4891</div>
-</footer>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Monarch Essentials | Handmade Herbal Skin Care from Twain Harte, CA</title>
+<meta name="description" content="Herbal night cream, day cream and lip balm made by hand in small batches in Twain Harte, with herbs from the Sierra foothills. Call or text (209) 480-0814 to order.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Monarch Essentials | Handmade Herbal Skin Care from Twain Harte, CA"><meta property="og:description" content="Herbal night cream, day cream and lip balm made by hand in small batches in Twain Harte, with herbs from the Sierra foothills. Call or text (209) 480-0814 to order.">
+<meta property="og:image" content="https://ryleyreed5-ctrl.github.io/avyo-previews/monarch-essentials/night-cream.jpg"><meta property="og:type" content="website">
+<meta name="theme-color" content="#3d1f37">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Crect width='34' height='34' rx='9' fill='%236b2f5f'/%3E%3Ctext x='17' y='23' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='17' fill='white'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Lato:wght@400;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head><body><div class="ex-bar">Free example website made for Monarch Essentials by <a href="https://avyo.net">Avyo</a></div><header class="top"><div class="wrap">
+<a class="mark" href="./"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="9" fill="var(--forest)"/><text x="17" y="23" text-anchor="middle" font-family="var(--display)" font-weight="700" font-size="17" fill="var(--on-forest)">M</text></svg><span><b>MONARCH ESSENTIALS</b><small>TWAIN HARTE, CA</small></span></a>
+<nav class="nav" aria-label="Pages"><a href="./" aria-current="page">Home</a><a href="services.html">Products</a><a href="gallery.html">Gallery</a><a href="contact.html">Order</a></nav>
+<div class="top-cta"><a class="btn" href="tel:+12094800814">Call (209) 480-0814</a>
+<details class="menu"><summary>Menu</summary><nav aria-label="Pages"><a href="./" aria-current="page">Home</a><a href="services.html">Products</a><a href="gallery.html">Gallery</a><a href="contact.html">Order</a></nav></details></div></div></header><main><section class="hero home"><img src="night-cream.jpg" alt="Monarch Essentials Metamorphosis Night Cream in blue glass jars and a tin" style="object-position:center 55%"><div class="wrap"><div class="inner"><p class="eyebrow">Twain Harte, California · Sierra foothills</p><h1>Handmade herbal skin care from the Sierra foothills.</h1><p class="lede">Creams and lip balms made in small batches in Twain Harte, with herbs we grow ourselves, gather in the wild, or buy from local Sierra Nevada foothills growers.</p><div class="cta"><a class="btn lime" href="sms:+12094800814">Text to order</a><a class="btn light" href="tel:+12094800814">Call (209) 480-0814</a></div></div></div></section><div class="strip"><div class="wrap"><p>Made by hand in Twain Harte<small>Small batches of herbal creams and lip balms.</small></p><svg viewBox="0 0 260 70" aria-hidden="true"><path class="star" d="M30 20l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path class="star" d="M80 38l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path class="star" d="M130 14l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path class="star" d="M180 40l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path class="star" d="M230 20l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></svg></div></div><div class="facts"><div class="wrap"><div class="fact"><strong>3 sizes</strong><span>4 oz and 2 oz jars, or a .5 oz tin</span></div><div class="fact"><strong>From $8</strong><span>for our night and day creams</span></div><div class="fact"><strong>$6.50</strong><span>for a lip balm</span></div></div></div><section><div class="wrap"><div class="head"><p class="eyebrow">Our products</p><h2>Creams and balms made in small batches.</h2><p class="lede">Every cream comes in a 4 oz or 2 oz glass jar, or a travel-size .5 oz tin.</p></div><div class="cards"><a class="card" href="services.html"><div class="pic"><img src="night-cream.jpg" alt="Metamorphosis Night Cream in two sizes of blue glass jar and a tin" loading="lazy"></div><div class="body"><span class="tag">From $8</span><h3>Metamorphosis Night Cream</h3><p>Our herbal night cream, in a 4 oz or 2 oz glass jar or a .5 oz tin.</p><span class="more">See all products →</span></div></a><a class="card" href="services.html"><div class="pic"><img src="day-cream.jpg" alt="Take Flight Day Cream in a 4 oz jar, an open jar and a tin" loading="lazy"></div><div class="body"><span class="tag">From $8</span><h3>Take Flight Day Cream</h3><p>Our herbal day cream, in a 4 oz or 2 oz glass jar or a .5 oz tin.</p><span class="more">See all products →</span></div></a><a class="card" href="services.html"><div class="pic"><img src="lip-balm.jpg" alt="Rows of Butterfly Kisses Lip Balm tins with the Monarch Essentials label" loading="lazy"></div><div class="body"><span class="tag">$6.50</span><h3>Butterfly Kisses Lip Balm</h3><p>Made with calendula infused oil, sweet almond oil and beeswax, in a .5 oz reusable tin. Vanilla Spearmint, Peppermint, or Vegan Chamomile.</p><span class="more">See all products →</span></div></a></div></div></section><section class="split sky"><div class="wrap"><figure><img src="day-cream.jpg" alt="An open jar of Take Flight Day Cream" loading="lazy" style="object-position:center"></figure><div class="split-copy"><p class="eyebrow">Who we are</p><h2>Herbs from close to home.</h2><p>We make our creams and lip balms by hand in small batches in Twain Harte.</p><p>Our herbs are grown on site, wildcrafted, or bought from local growers in the Sierra Nevada foothills. We grow many of them ourselves, and harvest, dry and process them on site.</p><a class="textlink" href="contact.html">Ask us a question</a></div></div></section><section class="deep"><div class="wrap deep-grid"><div class="deep-copy"><p class="eyebrow">Not sure which to try?</p><h2>Text us your questions.</h2><p>Text us with any questions about our creams, sizes and prices.</p><ul class="ticks"><li>Night cream from $8</li><li>Day cream from $8</li><li>Lip balm for $6.50</li></ul><div class="cta"><a class="btn lime" href="gallery.html">See the gallery</a></div></div><figure><img src="lip-balm.jpg" alt="Butterfly Kisses Lip Balm tins, some open" loading="lazy"></figure></div></section><section class="deep endcta"><div class="wrap"><div style="display:grid;gap:12px;min-width:0"><h2>Treat your skin to something handmade.</h2><p>Small-batch herbal creams and balms, made in Twain Harte.</p></div><div class="cta"><a class="btn lime" href="sms:+12094800814">Text to order</a><a class="btn ghost" href="tel:+12094800814">Call (209) 480-0814</a></div></div></section></main><footer class="foot"><div class="wrap">
+<div style="display:grid;gap:12px"><b>MONARCH ESSENTIALS</b><p>Handmade herbal creams and lip balms, made in small batches in Twain Harte, California.</p></div>
+<div><p class="h">Explore</p> <ul><li><a href="services.html">Products</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Order</a></li></ul></div>
+<div><p class="h">Reach us</p><ul><li><a href="tel:+12094800814">(209) 480-0814</a> (call or text)</li><li><a href="mailto:maggie@monarchessentials.care">maggie@monarchessentials.care</a></li><li>P.O. Box 1515</li><li>Twain Harte, CA 95383</li></ul></div>
+<div class="base"><span>© 2026 Monarch Essentials · Twain Harte, California</span><span>Free example website by <a href="https://avyo.net">Avyo</a> · (209) 801-4891</span></div></div></footer><script src="site.js"></script></body></html>

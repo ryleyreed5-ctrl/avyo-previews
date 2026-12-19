@@ -1,164 +1,21 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Music Box Company · Sutter Creek, CA</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Lato:wght@400;700&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#fffdf8,#151012);--ink:light-dark(#2a1a1d,#f3ece6);--soft:light-dark(#f6eee3,#21181a);--mute:light-dark(#5d4c4f,#c3b5b0);--gold:#c9a24a;--wine:#5e1a26}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-img{max-width:100%;height:auto}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Lato,system-ui,sans-serif;overflow-x:clip;overflow-wrap:anywhere}
-h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.12;margin:0 0 .45em}
-h1{font-size:clamp(34px,5.6vw,56px);font-weight:800}
-h2{font-size:clamp(28px,4vw,40px);font-weight:800}
-h3{font-size:22px;font-weight:700}
-a{color:inherit}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:17px}
-.gold{background:var(--gold);color:#2a1a1d}
-.line{border:2px solid currentColor}
-.bar{background:#3d0f18;color:#fff;font-size:14px;text-align:center;padding:8px 12px}
-.bar a{color:#fff}
-nav{background:var(--wine);color:#fff;position:sticky;top:0;z-index:5}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap;padding-block:8px}
-.logo{font-family:"Playfair Display",serif;font-weight:800;font-size:23px;text-decoration:none}
-.logo span{color:var(--gold)}
-nav .links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
-nav .links a{text-decoration:none;color:#f1e3e5;font-weight:700}
-nav .links a.btn{color:#2a1a1d}
-@media(max-width:700px){nav .links a.hide{display:none}}
-.hero{background:var(--wine);color:#fff}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:36px;align-items:center;padding-block:48px 56px}
-@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:28px 40px}}
-.hero p{color:#f1e3e5;font-size:19px;max-width:34em}
-.hero img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:14px;display:block;border:3px solid var(--gold)}
-.stars{color:var(--gold);font-weight:700;margin:0 0 18px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
-section{padding:64px 0}
-.soft{background:var(--soft)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
-.card{background:var(--bg);border-radius:14px;padding:22px;border-top:5px solid var(--gold)}
-.soft .card{box-shadow:0 1px 3px rgba(0,0,0,.08)}
-.card p{margin:0;color:var(--mute)}
-.lead{color:var(--mute);max-width:40em;margin:0 0 28px}
-.photos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
-.photos img{width:100%;height:100%;object-fit:cover;border-radius:14px;display:block;aspect-ratio:3/4}
-.photos img.wide{grid-column:1/-1;aspect-ratio:3/2}
-@media(max-width:560px){.photos{grid-template-columns:minmax(0,1fr)}}
-blockquote{margin:0;background:var(--bg);border-radius:14px;padding:22px;border-left:5px solid var(--gold)}
-.soft blockquote{box-shadow:0 1px 3px rgba(0,0,0,.08)}
-blockquote p{margin:0 0 12px;font-size:18px}
-blockquote footer{color:var(--mute);font-size:15px}
-.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
-.visit dl{margin:0}
-.visit dt{font-weight:700;margin-top:12px}
-.visit dd{margin:0;color:var(--mute)}
-.big{background:var(--gold);color:#2a1a1d;text-align:center}
-.big p{max-width:34em;margin:0 auto 20px}
-footer.site{background:#3d0f18;color:#d8c4c7;font-size:14px;padding:26px 0;text-align:center}
-footer.site a{color:#fff}
-:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-</style>
-</head>
-<body>
-<div class="bar">Free example website made for The Music Box Company by <a href="https://avyo.net">Avyo</a></div>
-<nav>
-  <div class="wrap">
-    <a class="logo" href="#top">The Music Box <span>Company</span></a>
-    <div class="links">
-      <a class="hide" href="#services">Shop</a>
-      <a class="hide" href="#reviews">Reviews</a>
-      <a class="hide" href="#visit">Visit</a>
-      <a class="btn gold" href="tel:+18005881712">Call us</a>
-    </div>
-  </div>
-</nav>
-
-<header class="hero" id="top">
-  <div class="wrap">
-    <div>
-      <p class="stars">★★★★★ 4.8 from 26 Google reviews</p>
-      <h1>Find the music box or clock they'll treasure, right on Main Street in Sutter Creek</h1>
-      <p>Music boxes, animated and musical clocks, Disney pieces, Italian imports and a whole Christmas room. Free gift wrap, and we can ship it for you.</p>
-      <div class="cta">
-        <a class="btn gold" href="tel:+18005881712">Call (800) 588-1712</a>
-        <a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=The+Music+Box+Company+64+Main+St+Sutter+Creek+CA+95685">Get directions</a>
-      </div>
-    </div>
-    <img src="clock-wall.jpg" alt="Inside The Music Box Company, with a wall of musical clocks behind the counter" width="1198" height="796">
-  </div>
-</header>
-
-<section id="services">
-  <div class="wrap">
-    <h2>What you'll find inside</h2>
-    <p class="lead">Every corner of the shop is full of things that play, chime and move.</p>
-    <div class="grid">
-      <div class="card"><h3>Music boxes</h3><p>Contemporary and one-of-a-kind music boxes, from tiny pianos to classic Italian imports.</p></div>
-      <div class="card"><h3>Musical clocks</h3><p>The shop is known for its unusual animated and musical clocks.</p></div>
-      <div class="card"><h3>Disney collection</h3><p>A large collection of Disney music boxes and collectibles.</p></div>
-      <div class="card"><h3>Christmas room</h3><p>Snow globes, animated trains and holiday villages, all year round.</p></div>
-      <div class="card"><h3>Gifts for every age</h3><p>Baby gifts, rock and roll memorabilia, ornaments and collectibles.</p></div>
-      <div class="card"><h3>Gift wrap and shipping</h3><p>We wrap your gift for free and can ship it for you.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="soft" id="reviews">
-  <div class="wrap">
-    <h2>What our customers say</h2>
-    <p class="lead">Real reviews from our Google listing.</p>
-    <div class="grid">
-      <blockquote><p>"This shop was a dream!"</p><footer>Gina D., Google review</footer></blockquote>
-      <blockquote><p>"Great communication! Kind, honest, fair. I purchased and received a beautiful 35 year old ceramic music box in excellent condition. Thank you!"</p><footer>ArinMichelle C., Google review</footer></blockquote>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2>Our shop</h2>
-    <p class="lead">Look for the white Victorian at 64 Main St in Sutter Creek.</p>
-    <div class="photos">
-      <img src="storefront.jpg" alt="The Music Box Company's white two-story Victorian building on Main St, with a blue vintage car out front" width="658" height="878">
-      <img src="inside-display.jpg" alt="A glass case of snow globes and music boxes inside the shop" width="658" height="878">
-      <img class="wide" src="clock-wall.jpg" alt="Customers at the counter in front of the musical clock wall" width="1198" height="796">
-    </div>
-  </div>
-</section>
-
-<section class="soft" id="visit">
-  <div class="wrap visit">
-    <div>
-      <h2>Visit or call</h2>
-      <dl>
-        <dt>Address</dt><dd>64 Main St, Sutter Creek, CA 95685</dd>
-        <dt>Hours</dt><dd>Thursday to Tuesday, 11 AM to 5 PM<br>Closed Wednesday</dd>
-        <dt>Phone</dt><dd><a href="tel:+18005881712">(800) 588-1712</a><br>Shop line: (209) 267-5317</dd>
-      </dl>
-    </div>
-    <div class="card">
-      <h3>Looking for something special?</h3>
-      <p>Call and tell us who it's for. We'll help you find the right piece, wrap it for free and ship it if you need us to.</p>
-      <div class="cta"><a class="btn gold" href="tel:+18005881712">Call (800) 588-1712</a></div>
-    </div>
-  </div>
-</section>
-
-<section class="big">
-  <div class="wrap">
-    <h2>Give a gift that plays a song</h2>
-    <p>Stop in on Main Street in Sutter Creek, or call us to find the perfect music box.</p>
-    <a class="btn" style="background:#5e1a26;color:#fff" href="tel:+18005881712">Call (800) 588-1712</a>
-  </div>
-</section>
-
-<footer class="site">
-  <div class="wrap">The Music Box Company · 64 Main St, Sutter Creek, CA<br>Free example website by <a href="https://avyo.net">Avyo</a> · (209) 801-4891</div>
-</footer>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Music Box Company | Music Boxes &amp; Clocks in Sutter Creek, CA</title>
+<meta name="description" content="The Music Box Company at 64 Main St in Sutter Creek: music boxes, animated and musical clocks, Disney pieces and a Christmas room. Free gift wrap and shipping help. Call (800) 588-1712.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="The Music Box Company | Music Boxes &amp; Clocks in Sutter Creek, CA"><meta property="og:description" content="The Music Box Company at 64 Main St in Sutter Creek: music boxes, animated and musical clocks, Disney pieces and a Christmas room. Free gift wrap and shipping help. Call (800) 588-1712.">
+<meta property="og:image" content="https://ryleyreed5-ctrl.github.io/avyo-previews/music-box-company/clock-wall.jpg"><meta property="og:type" content="website">
+<meta name="theme-color" content="#3d0f18">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Crect width='34' height='34' rx='9' fill='%235e1a26'/%3E%3Ctext x='17' y='23' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='17' fill='white'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Lato:wght@400;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head><body><div class="ex-bar">Free example website made for The Music Box Company by <a href="https://avyo.net">Avyo</a></div><header class="top"><div class="wrap">
+<a class="mark" href="./"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="9" fill="var(--forest)"/><text x="17" y="23" text-anchor="middle" font-family="var(--display)" font-weight="700" font-size="17" fill="var(--on-forest)">M</text></svg><span><b>THE MUSIC BOX CO.</b><small>SUTTER CREEK, CA</small></span></a>
+<nav class="nav" aria-label="Pages"><a href="./" aria-current="page">Home</a><a href="services.html">Shop</a><a href="gallery.html">Gallery</a><a href="contact.html">Visit</a></nav>
+<div class="top-cta"><a class="btn" href="tel:+18005881712">Call (800) 588-1712</a>
+<details class="menu"><summary>Menu</summary><nav aria-label="Pages"><a href="./" aria-current="page">Home</a><a href="services.html">Shop</a><a href="gallery.html">Gallery</a><a href="contact.html">Visit</a></nav></details></div></div></header><main><section class="hero home"><img src="clock-wall.jpg" alt="Inside The Music Box Company, with a wall of musical clocks behind the counter" style="object-position:center"><div class="wrap"><div class="inner"><p class="eyebrow">Sutter Creek, California · Main Street</p><h1>Find the music box or clock they&#x27;ll treasure.</h1><p class="lede">Music boxes, animated and musical clocks, Disney pieces, Italian imports and a whole Christmas room. Free gift wrap, and we can ship it for you.</p><div class="cta"><a class="btn lime" href="tel:+18005881712">Call (800) 588-1712</a><a class="btn light" href="https://www.google.com/maps/search/?api=1&amp;query=The+Music+Box+Company+64+Main+St%2C+Sutter+Creek%2C+CA+95685">Get directions</a></div><p class="proof"><span><span class="stars" aria-hidden="true">★</span> <b>4.8</b> on Google</span><span><b>26</b> reviews</span><span>Free gift wrap</span></p></div></div></section><div class="strip"><div class="wrap"><p>Free gift wrap, and we can ship it<small>Tell us who it&#x27;s for and we&#x27;ll help you find the right piece.</small></p><svg viewBox="0 0 260 70" aria-hidden="true"><path class="star" d="M30 20l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path class="star" d="M80 38l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path class="star" d="M130 14l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path class="star" d="M180 40l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path class="star" d="M230 20l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></svg></div></div><div class="facts"><div class="wrap"><div class="fact"><strong>4.8 / 5</strong><span>from 26 Google reviews</span></div><div class="fact"><strong>Free</strong><span>gift wrap on every gift</span></div><div class="fact"><strong>6 days</strong><span>open every week but Wednesday</span></div></div></div><section><div class="wrap"><div class="head"><p class="eyebrow">What you&#x27;ll find inside</p><h2>Things that play, chime and move.</h2><p class="lede">Every corner of the shop is full of them.</p></div><div class="cards"><a class="card" href="services.html"><div class="pic"><img src="inside-display.jpg" alt="A glass case of snow globes and music boxes inside the shop" loading="lazy"></div><div class="body"><span class="tag">One of a kind</span><h3>Music boxes</h3><p>Contemporary and one-of-a-kind music boxes, from tiny pianos to classic Italian imports.</p><span class="more">See all shop →</span></div></a><a class="card" href="services.html"><div class="pic"><img src="clock-wall.jpg" alt="The wall of musical clocks behind the counter" loading="lazy"></div><div class="body"><span class="tag">Known for</span><h3>Musical clocks</h3><p>The shop is known for its unusual animated and musical clocks.</p><span class="more">See all shop →</span></div></a><a class="card" href="services.html"><div class="pic"><img src="storefront.jpg" alt="The Music Box Company&#x27;s white Victorian building on Main St" loading="lazy"></div><div class="body"><span class="tag">We wrap and ship</span><h3>Gift wrap and shipping</h3><p>We wrap your gift for free and can ship it for you.</p><span class="more">See all shop →</span></div></a></div></div></section><section class="split sky"><div class="wrap"><figure><img src="storefront.jpg" alt="The Music Box Company&#x27;s white two-story Victorian building on Main St, with a blue vintage car out front" loading="lazy" style="object-position:center"></figure><div class="split-copy"><p class="eyebrow">Our shop</p><h2>Look for the white Victorian on Main Street.</h2><p>You&#x27;ll find us at 64 Main St in Sutter Creek, in a white two-story Victorian.</p><p>Inside are music boxes, musical clocks, a Disney collection and a Christmas room that&#x27;s open all year.</p><a class="textlink" href="contact.html">Plan your visit</a></div></div></section><section class="deep"><div class="wrap deep-grid"><div class="deep-copy"><p class="eyebrow">Looking for something special?</p><h2>Tell us who it&#x27;s for.</h2><p>We&#x27;ll help you find the right piece, wrap it for free and ship it if you need us to.</p><ul class="ticks"><li>Help finding the right piece</li><li>Free gift wrap</li><li>We can ship it for you</li></ul><div class="cta"><a class="btn lime" href="gallery.html">See the gallery</a></div></div><figure><img src="inside-display.jpg" alt="Snow globes and music boxes in a glass case" loading="lazy"></figure></div></section><section class="leaf" id="reviews"><div class="wrap"><div class="head"><p class="eyebrow">Reviews</p><h2>4.8 stars from 26 Google reviews.</h2><p class="lede">Real words from our Google listing.</p></div><div class="rev"><blockquote><p>“This shop was a dream!”</p><footer>Gina D. · Google review</footer></blockquote><blockquote><p>“Great communication! Kind, honest, fair. I purchased and received a beautiful 35 year old ceramic music box in excellent condition. Thank you!”</p><footer>ArinMichelle C. · Google review</footer></blockquote></div></div></section><section><div class="wrap"><div class="head"><p class="eyebrow">Visit</p><h2>Find us on Main Street in Sutter Creek.</h2></div><ul class="chips"><li>64 Main St</li><li>Sutter Creek</li><li>Thu–Tue 11–5</li><li>Closed Wed</li><li>(800) 588-1712</li></ul><div class="cta" style="margin-top:22px"><a class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query=The+Music+Box+Company+64+Main+St%2C+Sutter+Creek%2C+CA+95685">Get directions</a></div></div></section><section class="deep endcta"><div class="wrap"><div style="display:grid;gap:12px;min-width:0"><h2>Give a gift that plays a song.</h2><p>Stop in on Main Street in Sutter Creek, or call us to find the perfect music box.</p></div><div class="cta"><a class="btn lime" href="tel:+18005881712">Call (800) 588-1712</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=The+Music+Box+Company+64+Main+St%2C+Sutter+Creek%2C+CA+95685">Get directions</a></div></div></section></main><footer class="foot"><div class="wrap">
+<div style="display:grid;gap:12px"><b>THE MUSIC BOX COMPANY</b><p>Music boxes, musical clocks and gifts on Main Street in Sutter Creek, California.</p></div>
+<div><p class="h">Explore</p> <ul><li><a href="services.html">Shop</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="./#reviews">Reviews</a></li><li><a href="contact.html">Visit</a></li></ul></div>
+<div><p class="h">Reach us</p><ul><li><a href="tel:+18005881712">(800) 588-1712</a></li><li>64 Main St, Sutter Creek</li><li>Shop line: (209) 267-5317</li></ul></div>
+<div class="base"><span>© 2026 The Music Box Company · Sutter Creek, California</span><span>Free example website by <a href="https://avyo.net">Avyo</a> · (209) 801-4891</span></div></div></footer><script src="site.js"></script></body></html>
