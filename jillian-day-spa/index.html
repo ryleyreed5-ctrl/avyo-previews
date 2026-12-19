@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jillian Day Spa &amp; Salon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141414);--ink:light-dark(#2b2523,#f2efeb);--soft:light-dark(#f6efe9,#1e1c1b);--mute:light-dark(#555,#b9b4ae);--acc:#e0b09c;--acc-ink:#2e2724;--dark:#2e2724;--bar:#7a4f40}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.1;margin:0 0 .4em;font-weight:700}
+h1{font-size:clamp(36px,5.6vw,58px)}
+h2{font-size:clamp(28px,3.8vw,40px)}
+h3{font-size:23px}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:17px;text-align:center}
+.acc{background:var(--acc);color:var(--acc-ink)}
+.line{border:2px solid currentColor}
+.bar{background:var(--bar);color:#fff;font-size:14px;text-align:center;padding:8px 12px}
+.bar a{color:#fff}
+nav{background:var(--dark);color:#fff;position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+.logo{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:24px;text-decoration:none}
+.logo span{color:var(--acc)}
+nav .links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav .links a{text-decoration:none;color:#e6e2dd;font-weight:500}
+@media(max-width:700px){nav .links a.hide{display:none}}
+.hero{background:var(--dark);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:36px;align-items:center;padding-block:48px 56px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:28px 40px}}
+.hero p{color:#ddd8d2;font-size:19px;max-width:34em}
+.hero img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:14px;display:block;border:3px solid var(--acc)}
+.stars{color:var(--acc);font-weight:600;margin:0 0 18px}
+.hero .stars{color:var(--acc)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+section{padding:64px 0}
+.soft{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
+.card{background:var(--bg);border-radius:14px;padding:22px;border-top:5px solid var(--acc)}
+.soft .card{box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.card p{margin:0;color:var(--mute)}
+.lead{color:var(--mute);max-width:40em;margin:0 0 28px}
+.photos{display:grid;grid-template-columns:2fr 1fr;gap:14px}
+.photos img{width:100%;height:100%;object-fit:cover;border-radius:14px;display:block;aspect-ratio:4/3}
+.photos img:first-child{grid-row:span 2;aspect-ratio:auto;min-height:360px}
+.photos.two{grid-template-columns:1fr 1fr}
+.photos.two img,.photos.two img:first-child{grid-row:auto;aspect-ratio:4/5;min-height:0}
+.photos img.tall{object-position:50% 25%}
+@media(max-width:700px){.photos,.photos.two{grid-template-columns:minmax(0,1fr)}.photos img:first-child{grid-row:auto;min-height:0;aspect-ratio:4/5}}
+blockquote{margin:0;background:var(--bg);border-radius:14px;padding:22px}
+.soft blockquote{box-shadow:0 1px 3px rgba(0,0,0,.08)}
+blockquote p{margin:0 0 12px;font-size:18px}
+blockquote footer{color:var(--mute);font-size:15px}
+.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+.visit dl{margin:0}
+.visit dt{font-weight:600;margin-top:12px}
+.visit dd{margin:0;color:var(--mute);overflow-wrap:anywhere}
+.big{background:var(--acc);color:var(--acc-ink);text-align:center}
+.big p{max-width:34em;margin:0 auto 20px}
+.big .btn{background:var(--dark);color:#fff}
+footer.site{background:var(--dark);color:#b8b3ad;font-size:14px;padding:26px 0;text-align:center}
+footer.site a{color:#eee}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="bar">Free example website made for Jillian Day Spa &amp; Salon by <a href="https://avyo.net">Avyo</a></div>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Jillian <span>Day Spa</span></a>
+    <div class="links">
+      <a class="hide" href="#services">Services</a>
+      <a class="hide" href="#reviews">Reviews</a>
+      <a class="hide" href="#visit">Visit</a>
+      <a class="btn acc" href="tel:+12097283939">Call (209) 728-3939</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="stars">★★★★★ 4.9 from 249 Google reviews</p>
+      <h1>Leave relaxed, restored and looking your best, right here in Murphys</h1>
+      <p>Massage, Eminence Organics facials, hair design, waxing and bridal beauty on East Highway 4. Relax. Restore. Rejuvenate.</p>
+      <div class="cta">
+        <a class="btn acc" href="tel:+12097283939">Call to book</a>
+        <a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=7+East+Highway+4+Murphys+CA+95247">Get directions</a>
+      </div>
+    </div>
+    <img src="interior.jpg" alt="The reception and retail area inside Jillian Day Spa &amp; Salon" width="935" height="530">
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Spa and salon services</h2>
+    <p class="lead">Book a single treatment or make a day of it. Prices are from our current service menu.</p>
+    <div class="grid">
+      <div class="card"><h3>Spa packages</h3><p>The Jillian Getaway runs about 3.5 hours ($291). The Spa Sampler ($231) and Mother-To-Be ($184) packages are shorter.</p></div>
+      <div class="card"><h3>Facials</h3><p>Eminence Organics facials, from the Results facial at $89 to the 75-minute Euro facial and DermaTech Advanced ($180).</p></div>
+      <div class="card"><h3>Massage</h3><p>Relax Swedish massage from $59 and Remedy deep tissue from $72, plus prenatal, hot stone and Glow treatments.</p></div>
+      <div class="card"><h3>Hair design</h3><p>Cuts and styling from $48, color, balayage and extensions by our stylists.</p></div>
+      <div class="card"><h3>Waxing</h3><p>Waxing services to keep you smooth between visits.</p></div>
+      <div class="card"><h3>Makeup and bridal</h3><p>Makeup and bridal packages to get you and your wedding party ready for the big day.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="reviews">
+  <div class="wrap">
+    <h2>What our clients say</h2>
+    <p class="lead">Real reviews from our Google listing.</p>
+    <div class="grid">
+      <blockquote><p>"I absolutely love my hair!!! Tears of happiness! Jamie did a fantastic job."</p><footer>Tara T., Google review</footer></blockquote>
+      <blockquote><p>"Jamie is an amazing hairstylist. So talented. So professional. So fast."</p><footer>Marilyn H., Google review</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="photos">
+  <div class="wrap">
+    <h2>Inside the spa</h2>
+    <p class="lead">Find us at 7 East Highway 4 in Murphys.</p>
+    <div class="photos">
+      <img src="stylist.jpg" alt="A stylist at Jillian Day Spa pinning a bride&#x27;s updo" width="541" height="813" class=tall loading="lazy">
+      <img src="bridal.jpg" alt="A bride and her bridesmaids after getting ready at Jillian Day Spa" width="996" height="664" loading="lazy">
+      <img src="interior.jpg" alt="The front desk and product shelves at Jillian Day Spa" width="935" height="530" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="visit">
+  <div class="wrap visit">
+    <div>
+      <h2>Visit or call</h2>
+      <dl>
+        <dt>Address</dt><dd>7 East Highway 4, Murphys, CA 95247</dd>
+        <dt>Hours</dt><dd>Monday 10 AM to 5 PM<br>Tuesday and Wednesday 9 AM to 5 PM<br>Thursday and Friday 9 AM to 6:30 PM<br>Saturday 9 AM to 5 PM<br>Closed Sunday</dd>
+        <dt>Phone</dt><dd><a href="tel:+12097283939">(209) 728-3939</a></dd>
+        <dt>Email</dt><dd><a href="mailto:guestservices@jilliandayspa.com">guestservices@jilliandayspa.com</a></dd>
+      </dl>
+    </div>
+    <div class="card">
+      <h3>Planning a wedding or a spa day?</h3>
+      <p>Call us and we&#x27;ll help you pick the right package and find a time that works for you or your whole group.</p>
+      <div class="cta"><a class="btn acc" href="tel:+12097283939">Call (209) 728-3939</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="big">
+  <div class="wrap">
+    <h2>Treat yourself to a day at Jillian</h2>
+    <p>Massage, facials, hair and makeup under one roof in Murphys.</p>
+    <a class="btn" href="tel:+12097283939">Call (209) 728-3939</a>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">Jillian Day Spa &amp; Salon · 7 East Highway 4, Murphys, CA<br>Free example website by <a href="https://avyo.net">Avyo</a> · (209) 801-4891</div>
+</footer>
+</body>
+</html>

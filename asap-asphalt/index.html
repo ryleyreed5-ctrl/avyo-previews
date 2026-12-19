@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASAP Asphalt Sealing &amp; Patching</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#1b1b1b,#f2f2f2);--soft:light-dark(#f3f1ee,#1c1b1a);--mute:light-dark(#555,#b5b5b5);--acc:#ff7a1a;--char:#1a1a1a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Roboto,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(36px,5.6vw,58px);font-weight:400}
+h2{font-size:clamp(28px,4vw,40px);font-weight:400}
+h3{font-size:22px;font-weight:700}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:4px;font-weight:600;text-decoration:none;font-size:17px;text-align:center}
+.acc{background:var(--acc);color:#111}
+.line{border:2px solid currentColor}
+.bar{background:#8f3f00;color:#fff;font-size:14px;text-align:center;padding:8px 12px}
+.bar a{color:#fff}
+nav{background:var(--char);color:#fff;position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+.logo{font-family:Anton,sans-serif;font-weight:400;font-size:23px;letter-spacing:.3px;text-decoration:none}
+.logo span{color:var(--acc)}
+nav .links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav .links a{text-decoration:none;color:#ddd;font-weight:500}
+@media(max-width:700px){nav .links a.hide{display:none}}
+.hero{background:var(--char);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:36px;align-items:center;padding-block:48px 56px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:28px 40px}}
+.hero p{color:#d6d6d6;font-size:19px;max-width:34em}
+.hero img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;border:3px solid var(--acc)}
+.stars{color:var(--acc);font-weight:600;margin:0 0 18px}
+.hero p.stars{color:var(--acc)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+section{padding:64px 0}
+.soft{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
+.card{background:var(--bg);border-radius:10px;padding:22px;border-top:5px solid var(--acc)}
+.soft .card{box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.card p{margin:0;color:var(--mute)}
+.lead{color:var(--mute);max-width:40em;margin:0 0 28px}
+.photos{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:auto auto;gap:14px}
+.photos img{width:100%;height:100%;object-fit:cover;border-radius:10px;display:block}
+.photos img:first-child{grid-row:span 2;aspect-ratio:4/3}
+@media(max-width:700px){.photos{grid-template-columns:minmax(0,1fr)}.photos img:first-child{grid-row:auto}.photos img{aspect-ratio:4/3;height:auto}}
+blockquote{margin:0;background:var(--bg);border-radius:10px;padding:22px}
+.soft blockquote{box-shadow:0 1px 3px rgba(0,0,0,.08)}
+blockquote p{margin:0 0 12px;font-size:18px}
+blockquote footer{color:var(--mute);font-size:15px}
+.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+.visit dl{margin:0}
+.visit dt{font-weight:600;margin-top:12px}
+.visit dd{margin:0;color:var(--mute);overflow-wrap:anywhere}
+.big{background:var(--acc);color:#111;text-align:center}
+.big p{max-width:34em;margin:0 auto 20px}
+footer.site{background:var(--char);color:#aaa;font-size:14px;padding:26px 0;text-align:center}
+footer.site a{color:#ddd}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="bar">Free example website made for ASAP Asphalt Sealing &amp; Patching by <a href="https://avyo.net">Avyo</a></div>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">ASAP <span>Asphalt</span></a>
+    <div class="links">
+      <a class="hide" href="#services">Services</a>
+      <a class="hide" href="#reviews">Reviews</a>
+      <a class="hide" href="#visit">Contact</a>
+      <a class="btn acc" href="tel:+12097708937">Call (209) 770-8937</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="stars">★★★★★ 5.0 from 4 Google reviews</p>
+      <h1>Asphalt paving and sealing that keeps San Andreas driveways smooth and dry</h1>
+      <p>Family-owned, licensed, bonded and insured. Paving, sealcoating, patching, chip seal, grading and drainage work across Calaveras, Amador and Tuolumne Counties.</p>
+      <div class="cta">
+        <a class="btn acc" href="tel:+12097708937">Call for a quote</a>
+        <a class="btn line" href="https://www.google.com/maps/search/?api=1&query=144+Truck+Rd+San+Andreas+CA+95249">Get directions</a>
+      </div>
+    </div>
+    <img src="crew-sawcut.jpg" alt="Two ASAP crew members in orange shirts saw-cutting a damaged driveway section" width="608" height="572">
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <p class="lead">From a single cracked driveway to private roads and parking lots.</p>
+    <div class="grid">
+      <div class="card"><h3>Asphalt paving</h3><p>Driveways, parking lots and private roads.</p></div>
+      <div class="card"><h3>Asphalt sealing</h3><p>Sealcoating to protect your asphalt.</p></div>
+      <div class="card"><h3>Patching</h3><p>Buckled and broken sections cut out and filled with new asphalt.</p></div>
+      <div class="card"><h3>Chip seal</h3><p>Chip seal surfacing.</p></div>
+      <div class="card"><h3>Grading and excavation</h3><p>Grading and excavation to get the ground right first.</p></div>
+      <div class="card"><h3>Water management</h3><p>Culverts, French drains and ditch grading.</p></div>
+      <div class="card"><h3>Fire management</h3><p>Land clearing and fire management.</p></div>
+      <div class="card"><h3>Rock delivery</h3><p>Rock, gravel and asphalt delivered.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="reviews">
+  <div class="wrap">
+    <h2>What customers say</h2>
+    <p class="lead">Real reviews from the Google listing.</p>
+    <div class="grid">
+      <blockquote><p>"Carson&#x27;s team at Asap came in and regraded and paved in under a week, first rain has come and it is working great"</p><footer>Matthew B., Google review</footer></blockquote>
+      <blockquote><p>"They were here on time, answered all of my questions and also made some additional work that I wanted fit into the schedule. The results are beautiful and I am so grateful."</p><footer>Juliet G., Google review</footer></blockquote>
+      <blockquote><p>"They cut out the buckled areas, filled those with asphalt, sealed the other driveway cracks and the alligatored areas"</p><footer>Doug C., Google review</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Real driveway jobs</h2>
+    <p class="lead">Photos from ASAP jobs around the foothills.</p>
+    <div class="photos">
+      <img src="sealed-driveway.jpg" alt="A freshly sealed blacktop driveway in front of a home and white garage" width="608" height="572" loading="lazy">
+      <img src="patch-work.jpg" alt="A crew member working on a driveway with fresh patches" width="608" height="572" loading="lazy">
+      <img src="crew-sawcut.jpg" alt="ASAP crew cutting out a damaged section of driveway" width="608" height="572" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="visit">
+  <div class="wrap visit">
+    <div>
+      <h2>Call or visit the yard</h2>
+      <dl>
+        <dt>Address</dt><dd>144 Truck Rd, San Andreas, CA 95249</dd>
+        <dt>Phone</dt><dd><a href="tel:+12097708937">(209) 770-8937</a></dd>
+        <dt>License</dt><dd>CA Contractors License #1093742</dd>
+        <dt>Service area</dt><dd>Calaveras, Amador and Tuolumne Counties</dd>
+      </dl>
+    </div>
+    <div class="card">
+      <h3>Driveway falling apart?</h3>
+      <p>Call and tell us about the job to get a quote for paving, patching or sealing.</p>
+      <div class="cta"><a class="btn acc" href="tel:+12097708937">Call (209) 770-8937</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="big">
+  <div class="wrap">
+    <h2>Get a driveway you can be proud of</h2>
+    <p>Paving Northern California with pride, one driveway at a time.</p>
+    <a class="btn" style="background:#111;color:#fff" href="tel:+12097708937">Call (209) 770-8937</a>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">ASAP Asphalt Sealing &amp; Patching · 144 Truck Rd, San Andreas, CA<br>Free example website by <a href="https://avyo.net">Avyo</a> · (209) 801-4891</div>
+</footer>
+</body>
+</html>

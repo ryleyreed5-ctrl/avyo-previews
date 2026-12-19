@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nick Chase Pest Control</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#1b1b1b,#f2f2f2);--soft:light-dark(#eef4ea,#1a1f1a);--mute:light-dark(#555,#b5b5b5);--acc:#9ccc3d;--char:#13251a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Oswald,Impact,sans-serif;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(36px,5.6vw,58px);font-weight:700}
+h2{font-size:clamp(28px,4vw,40px);font-weight:700}
+h3{font-size:22px;font-weight:700}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;font-size:17px;text-align:center}
+.acc{background:var(--acc);color:#111}
+.line{border:2px solid currentColor}
+.bar{background:#2f5a1f;color:#fff;font-size:14px;text-align:center;padding:8px 12px}
+.bar a{color:#fff}
+nav{background:var(--char);color:#fff;position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+.logo{font-family:Oswald,sans-serif;font-weight:700;font-size:23px;letter-spacing:.3px;text-decoration:none}
+.logo span{color:var(--acc)}
+nav .links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav .links a{text-decoration:none;color:#ddd;font-weight:500}
+@media(max-width:700px){nav .links a.hide{display:none}}
+.hero{background:var(--char);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:36px;align-items:center;padding-block:48px 56px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:28px 40px}}
+.hero p{color:#d6d6d6;font-size:19px;max-width:34em}
+.hero img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block;border:3px solid var(--acc)}
+.stars{color:var(--acc);font-weight:600;margin:0 0 18px}
+.hero p.stars{color:var(--acc)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+section{padding:64px 0}
+.soft{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
+.card{background:var(--bg);border-radius:10px;padding:22px;border-top:5px solid var(--acc)}
+.soft .card{box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.card p{margin:0;color:var(--mute)}
+.lead{color:var(--mute);max-width:40em;margin:0 0 28px}
+.photos{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:auto auto;gap:14px}
+.photos img{width:100%;height:100%;object-fit:cover;border-radius:10px;display:block}
+.photos img:first-child{grid-row:span 2;aspect-ratio:4/3}
+@media(max-width:700px){.photos{grid-template-columns:minmax(0,1fr)}.photos img:first-child{grid-row:auto}.photos img{aspect-ratio:4/3;height:auto}}
+blockquote{margin:0;background:var(--bg);border-radius:10px;padding:22px}
+.soft blockquote{box-shadow:0 1px 3px rgba(0,0,0,.08)}
+blockquote p{margin:0 0 12px;font-size:18px}
+blockquote footer{color:var(--mute);font-size:15px}
+.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+.visit dl{margin:0}
+.visit dt{font-weight:600;margin-top:12px}
+.visit dd{margin:0;color:var(--mute);overflow-wrap:anywhere}
+.big{background:var(--acc);color:#111;text-align:center}
+.big p{max-width:34em;margin:0 auto 20px}
+footer.site{background:var(--char);color:#aaa;font-size:14px;padding:26px 0;text-align:center}
+footer.site a{color:#ddd}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="bar">Free example website made for Nick Chase Pest Control by <a href="https://avyo.net">Avyo</a></div>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Nick Chase <span>Pest Control</span></a>
+    <div class="links">
+      <a class="hide" href="#services">Services</a>
+      <a class="hide" href="#reviews">Reviews</a>
+      <a class="hide" href="#visit">Contact</a>
+      <a class="btn acc" href="tel:+12095910184">Call (209) 591-0184</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <p class="stars">★★★★★ 5.0 from 61 Google reviews</p>
+      <h1>Pest control in Sonora that keeps your home bug and spider free</h1>
+      <p>Local, licensed pest control for homes and businesses across Tuolumne, Calaveras, Amador, Stanislaus and San Joaquin Counties. Estimates are free, with no obligation.</p>
+      <div class="cta">
+        <a class="btn acc" href="tel:+12095910184">Call for a free estimate</a>
+        <a class="btn line" href="https://www.google.com/maps/search/?api=1&query=18955+Hess+Ave+Sonora+CA+95370">Get directions</a>
+      </div>
+    </div>
+    <img src="truck.jpg" alt="The black Nick Chase Pest Control truck with the company phone number on the door" width="785" height="572">
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <h2>What we take care of</h2>
+    <p class="lead">Residential and commercial service, with green, all-natural product options if you want them.</p>
+    <div class="grid">
+      <div class="card"><h3>Home and business pest control</h3><p>Residential and commercial pest control service.</p></div>
+      <div class="card"><h3>Rodent control</h3><p>Help with mice, rats and other rodents.</p></div>
+      <div class="card"><h3>Bed bug remediation</h3><p>Treatment for bed bug problems, even at hard-to-reach cabins.</p></div>
+      <div class="card"><h3>Bat and bird exclusion</h3><p>Keep bats and birds out of your home or building.</p></div>
+      <div class="card"><h3>Gopher control</h3><p>P.E.R.C. control for gophers and other burrowing rodents.</p></div>
+      <div class="card"><h3>Firebreaks and weed control</h3><p>Weed control and firebreaks around your property.</p></div>
+      <div class="card"><h3>Lawn care</h3><p>Lawn care services for your yard.</p></div>
+      <div class="card"><h3>Tree injections</h3><p>Tree injection treatments.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="reviews">
+  <div class="wrap">
+    <h2>What customers say</h2>
+    <p class="lead">Real reviews from the Google listing.</p>
+    <div class="grid">
+      <blockquote><p>"My house has been bug and spider free ever since they started. I highly recommend them!"</p><footer>Ed R., Google review</footer></blockquote>
+      <blockquote><p>"They had to hike everything into the cabin to treat a bed bug problem"</p><footer>Tim T., Google review</footer></blockquote>
+      <blockquote><p>"Nick and his crew did a fantastic job dealing with woodpecker damage and deterrents. Nick was communicative and kind. Highly recommended."</p><footer>Brian M., Google review</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Our trucks and gear</h2>
+    <p class="lead">Look for the black NC Pest Control truck and the orange UTV.</p>
+    <div class="photos">
+      <img src="owner-utv.jpg" alt="A Nick Chase Pest Control team member on the orange UTV with the company spray rig" width="785" height="572" loading="lazy">
+      <img src="spray-rig.jpg" alt="Spray equipment and hose reel in the bed of a company pickup" width="606" height="597" loading="lazy">
+      <img src="truck.jpg" alt="The Nick Chase Pest Control truck parked by a garage" width="785" height="572" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="visit">
+  <div class="wrap visit">
+    <div>
+      <h2>Call or stop by</h2>
+      <dl>
+        <dt>Address</dt><dd>18955 Hess Ave, Sonora, CA 95370</dd>
+        <dt>Hours</dt><dd>Open 24 hours</dd>
+        <dt>Phone</dt><dd><a href="tel:+12095910184">(209) 591-0184</a></dd>
+        <dt>Email</dt><dd><a href="mailto:NickChasePestControl@gmail.com">NickChasePestControl@gmail.com</a></dd>
+        <dt>Service area</dt><dd>Tuolumne, Calaveras, Amador, Stanislaus and San Joaquin Counties</dd>
+      </dl>
+    </div>
+    <div class="card">
+      <h3>Seeing pests?</h3>
+      <p>Call for a thorough inspection and a no-cost, no-obligation estimate. Our work is backed by a satisfaction guarantee.</p>
+      <div class="cta"><a class="btn acc" href="tel:+12095910184">Call (209) 591-0184</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="big">
+  <div class="wrap">
+    <h2>Get your home pest free</h2>
+    <p>Owner Nick Chase was born and raised in the foothills outside Sonora and is a licensed pest management professional.</p>
+    <a class="btn" style="background:#111;color:#fff" href="tel:+12095910184">Call (209) 591-0184</a>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">Nick Chase Pest Control Inc. · 18955 Hess Ave, Sonora, CA<br>Free example website by <a href="https://avyo.net">Avyo</a> · (209) 801-4891</div>
+</footer>
+</body>
+</html>
