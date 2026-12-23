@@ -80,3 +80,14 @@ No hero text changed, so og.jpg was not re-made (checked: it shows the current n
 ## What was checked
 - Name/phone/address match Google. Open. No website on Google; YP website = localsearch microsite; amigosautorepairperris.com NXDOMAIN. Hours Mon-Fri 8:30-6, Sat 9-3, Sun closed match Google, labeled call to confirm (YP differs). Quotes CJ, Eber, Dylan verbatim. Polite staff 6 / honest owner 3 = Google chips. Engines/transmissions = YP categories; brakes (Eber), oil/spark plugs (CJ), leaking work trucks (Alexander), father & son (Dylan, Alexander), help near closing (Eber, Dylan, Google Know-before-you-go), free lot + wheelchair = YP, cards = YP.
 - Page rules (Playwright, 390x844 mobile): robots noindex,nofollow; og:image = https://ryleyreed5-ctrl.github.io/avyo-previews/amigos-auto-repair/og.jpg; no "$" in the HTML; every tel: link equals the Google phone; form does not navigate and shows "This is a preview. Call us at ..."; scrollWidth 390 (no horizontal scroll); no console errors.
+
+---
+
+# Multi-page version (2026-12-23)
+
+Rebuilt as 12 pages in the same "Santa Fe depot" look Jaime saw: index, services, 7 service pages (engines, transmissions, brakes, oil-changes-tune-ups, ac-cooling, shocks-struts, trucks), gallery (lightbox), quote (photo quote form with photo picker), contact (hours, map, appointment form). Built by /mnt/project-files/avyo-free-examples/amigos-multipage/build.py.
+
+- Photos: 11 real photos from the shop's Google listing (uploaded by Jaime Villasenor, 2016-2023). License plates blurred. Sources in amigos-multipage/photo-sources.txt.
+- New service facts come from the services painted on the shop's own windows in its 2016 storefront and bay photos (rebuilt engines, transmission service, rebuilding transmissions & engines, oil changes/tune-ups, 30K/60K/90K service, brakes, turned rotors, shocks/struts, A/C service, radiators, water pumps). Added review: Benjamin (Google, first three sentences, "Good pricing" left out).
+- Forms are preview-only (show "This is a preview. Call us at ...", no submit). No prices, robots noindex.
+- QA: Playwright at 390x844 mobile and 1280x800 on all 12 pages: no horizontal scroll, all images load, every tel: is +19516575642, no dead internal links, no "$", menu, dropdown, lightbox, forms and photo picker work, call bar phones only.
