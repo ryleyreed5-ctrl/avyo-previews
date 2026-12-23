@@ -226,3 +226,6 @@ footer .credit{border-top:1px solid rgba(255,255,255,.16);padding-top:16px;font-
 @media(min-width:760px){.callbar{display:none}}
 @media(max-width:520px){.strip ul{gap:6px 14px;font-size:.84rem;padding:0 4px}}
 @media(max-width:759px){.gal span{display:none}}
+@media(max-width:640px){.nav .btn span{display:none}.nav .btn{padding:10px 11px}.brand small{display:block}}
+@media(max-width:380px){.brand small{display:none}}
+@media(max-width:899px){.phero .wrap{padding-top:30px}}
